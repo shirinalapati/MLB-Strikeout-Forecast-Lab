@@ -2,7 +2,7 @@
 // the two worked cases were picked by the rule fixed in the evaluation protocol before scoring.
 import type { ReactNode } from "react";
 import type { Data } from "../data";
-import { k1, int, pct, signed, longDate } from "../format";
+import { k0, k1, int, pct, signed, longDate } from "../format";
 import { COLORS, Dumbbell, RangeBar } from "../components/charts";
 
 export interface Slide {
@@ -282,23 +282,36 @@ export function buildSlides(data: Data): Slide[] {
       notes: (
         <>
           <p>
-            "Here's the test. <strong>Mean absolute error</strong> is the average size of a miss in strikeouts, ignoring direction. Repeating last season
-            missed by {k1(t.A.mae)} strikeouts on average. The model missed by {k1(t.D.mae)}: about {k1(p.mean_improvement_k)} fewer per pitcher, and the 95%
-            interval, {k1(p.bootstrap95[0])} to {k1(p.bootstrap95[1])}, doesn't come close to zero. It was closer for {p.model_closer} of {int(t.n)} pitchers."
+            "This is the test. For every pitcher, I took how far the forecast was from his real 2026 total, in strikeouts, and averaged those misses. That's
+            the <strong>average miss</strong>. Smaller is better."
           </p>
           <p>
-            "The right side shows the gain by role: clear for starters and relievers, too uncertain to call for mixed roles, and only {nOpeners} openers."
+            "Repeating last season missed by {k1(t.A.mae)} strikeouts per pitcher. The model missed by {k1(t.D.mae)}. So the model was about{" "}
+            {k1(p.mean_improvement_k)} strikeouts closer per pitcher. The 95% range for that gap is {k1(p.bootstrap95[0])} to {k1(p.bootstrap95[1])},
+            {p.bootstrap95[0] > 0 ? " well above zero, so it isn't luck" : " which includes zero, so it could be luck"}. The model was closer for{" "}
+            {p.model_closer} of the {int(t.n)} pitchers."
           </p>
           <p>
-            "Where does the gain come from? Mostly from the {int(dnp.n)} eligible pitchers who didn't pitch at all in 2026. Repeating last season predicted
-            their usual totals; the model expected less playing time. For the {int(pitched.n)} who did pitch, the model was only {k1(pitched.mean_improvement)}{" "}
-            strikeouts closer, and that interval, {pitchedCi}, {pitched.improvement_ci95[0] <= 0 ? "includes zero" : "is above zero"}."
+            "The chart on the right splits this by role. The model clearly helped starters and relievers. There are too few mixed-role pitchers to tell, and
+            only {nOpeners} openers."
           </p>
           <p>
-            "Two typical cases, picked by a rule I fixed in advance: the starter and the reliever whose misses were closest to their role's median.{" "}
-            {st.name}'s forecast was {k1(st.D)}; he finished with {int(st.actualK)}. Most of that miss, {signed(st.missWorkload)}, came from facing fewer
-            batters than expected. {rl.name} went the other way: {signed(rl.missWorkload)} from extra workload, partly offset by a lower rate. Misses are
-            mostly about playing time."
+            "Here's the honest part. Most of the gain comes from one group: the {int(dnp.n)} pitchers who didn't pitch at all in 2026. Repeating last
+            season assumed they'd have a normal year, so it missed them by {k1(dnp.mae_A)}. The model expected less playing time and missed by only{" "}
+            {k1(dnp.mae_D)}. For the {int(pitched.n)} who did pitch, the two were almost tied: {k1(pitched.mae_A)} versus {k1(pitched.mae_D)}.
+            {pitched.improvement_ci95[0] <= 0 ? " That small difference could be chance." : " The model was still a little better for them."}"
+          </p>
+          <p>
+            "Two examples, picked by a rule I set in advance: the typical starter and the typical reliever. {st.name}, a starter: the model said{" "}
+            {k1(st.D)}, and he finished with {int(st.actualK)}. He faced {int(st.actualBf)} batters instead of the {int(st.bfHat)} the model expected,
+            and that alone explains {k0(Math.abs(st.missWorkload))} of the {k0(Math.abs(st.miss))}-strikeout miss."
+          </p>
+          <p>
+            "{rl.name}, a reliever, went the other way: the model said {k1(rl.D)}, and he finished with {int(rl.actualK)}, because he faced{" "}
+            {int(rl.actualBf)} batters instead of {int(rl.bfHat)}."
+          </p>
+          <p>
+            "So the takeaway: the misses are mostly about how much a pitcher plays, not how well he strikes people out."
           </p>
         </>
       ),
