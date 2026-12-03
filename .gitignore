@@ -62,3 +62,7 @@ Thumbs.db
 
 # Full tables that contain values copied from the MLB Stats API (class use only; see docs/data_sources.md)
 data/private/
+
+# Playwright output
+web/test-results/
+web/playwright-report/

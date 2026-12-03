@@ -1,0 +1,3 @@
+period,workload_mae_model_bf,workload_mae_previous_bf,rate_rows,rate_bf_weighted_mae_model,rate_bf_weighted_mae_previous,rate_denominator
+2026 test,109.3324,134.2766,576,0.0322,0.0385,sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)
+2023-2025 earlier held-out,108.5836,135.2922,1687,0.0297,0.0364,sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)

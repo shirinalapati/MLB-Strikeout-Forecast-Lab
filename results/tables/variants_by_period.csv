@@ -1,0 +1,16 @@
+period,variant,label,n,mae,median_ae,bias,rmse
+2026 test,A,A: previous-season strikeouts (baseline),875,30.7737,22.0,11.5874,42.9391
+2026 test,A0,A0: baseline with literal zero after a missed season,875,27.1897,18.0,5.992,41.0639
+2026 test,B,B: new workload x previous rate,875,24.8712,15.17,-3.2776,38.7412
+2026 test,C,C: previous workload x new rate,875,31.1958,23.1,11.7695,43.1325
+2026 test,D,D: full model (new workload x new rate),875,25.1614,15.63,-3.3977,39.0306
+2023-2025 earlier held-out,A,A: previous-season strikeouts (baseline),2625,30.8465,21.0,12.7177,43.4868
+2023-2025 earlier held-out,A0,A0: baseline with literal zero after a missed season,2625,27.0168,17.0,7.0556,41.5043
+2023-2025 earlier held-out,B,B: new workload x previous rate,2625,24.8548,14.27,-2.2789,38.7395
+2023-2025 earlier held-out,C,C: previous workload x new rate,2625,31.1835,21.81,13.0658,43.5761
+2023-2025 earlier held-out,D,D: full model (new workload x new rate),2625,25.0952,14.39,-2.3045,38.8848
+"development (2010-2019, 2021-2022)",A,A: previous-season strikeouts (baseline),8787,29.5163,20.0,8.2242,42.249
+"development (2010-2019, 2021-2022)",A0,A0: baseline with literal zero after a missed season,8787,26.172,16.0,3.3362,40.182
+"development (2010-2019, 2021-2022)",B,B: new workload x previous rate,8787,25.0477,14.87,-5.8034,39.3621
+"development (2010-2019, 2021-2022)",C,C: previous workload x new rate,8787,29.9287,20.96,8.2809,42.1494
+"development (2010-2019, 2021-2022)",D,D: full model (new workload x new rate),8787,25.2988,15.12,-6.0983,39.4908
