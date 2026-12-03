@@ -1,0 +1,3168 @@
+{
+ "meta.cutoff": {
+  "source": "web/public/data/meta.json#forecastCutoff",
+  "kind": "s",
+  "value": "2026-12-02",
+  "text": "2026-12-02",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.n": {
+  "source": "results/evaluation.json#test_2026/n",
+  "kind": "i",
+  "value": 875,
+  "text": "875",
+  "docs": [
+   "docs/report/report.md",
+   "docs/usability/test_script.md"
+  ]
+ },
+ "t.n_played": {
+  "source": "results/evaluation.json#test_2026/n_played",
+  "kind": "i",
+  "value": 576,
+  "text": "576",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.n_zero": {
+  "source": "results/evaluation.json#test_2026/n_verified_zero",
+  "kind": "i",
+  "value": 299,
+  "text": "299",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.A.mae": {
+  "source": "results/evaluation.json#test_2026/A/mae",
+  "kind": "f1",
+  "value": 30.773714285714284,
+  "text": "30.8",
+  "docs": [
+   "docs/report/report.md",
+   "docs/usability/test_script.md"
+  ]
+ },
+ "t.D.mae": {
+  "source": "results/evaluation.json#test_2026/D/mae",
+  "kind": "f1",
+  "value": 25.161360000000002,
+  "text": "25.2",
+  "docs": [
+   "docs/report/report.md",
+   "docs/usability/test_script.md"
+  ]
+ },
+ "t.B.mae": {
+  "source": "results/evaluation.json#test_2026/B/mae",
+  "kind": "f1",
+  "value": 24.87121142857143,
+  "text": "24.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.paired.mean": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/mean_improvement_k",
+  "kind": "f1",
+  "value": 5.612354285714285,
+  "text": "5.6",
+  "docs": [
+   "docs/report/report.md",
+   "docs/usability/test_script.md"
+  ]
+ },
+ "t.paired.lo": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/bootstrap95/0",
+  "kind": "f1",
+  "value": 4.262873999999999,
+  "text": "4.3",
+  "docs": [
+   "docs/report/report.md",
+   "docs/usability/test_script.md"
+  ]
+ },
+ "t.paired.hi": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/bootstrap95/1",
+  "kind": "f1",
+  "value": 6.977215714285712,
+  "text": "7.0",
+  "docs": [
+   "docs/report/report.md",
+   "docs/usability/test_script.md"
+  ]
+ },
+ "t.paired.win": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/model_closer",
+  "kind": "i",
+  "value": 571,
+  "text": "571",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.paired.loss": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/baseline_closer",
+  "kind": "i",
+  "value": 296,
+  "text": "296",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.paired.tie": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/ties",
+  "kind": "i",
+  "value": 8,
+  "text": "8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.cov": {
+  "source": "results/evaluation.json#test_2026/interval80/coverage",
+  "kind": "p1",
+  "value": 0.8045714285714286,
+  "text": "80.5%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.level": {
+  "source": "config#INTERVAL_LEVEL",
+  "kind": "p0",
+  "value": 0.8,
+  "text": "80%",
+  "docs": [
+   "docs/report/report.md",
+   "docs/usability/test_script.md"
+  ]
+ },
+ "f27.n": {
+  "source": "web/public/data/summary.json#forecast2027/n",
+  "kind": "i",
+  "value": 867,
+  "text": "867",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.zero.A": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=verified_zero]/mae_A",
+  "kind": "f1",
+  "value": 26.8763,
+  "text": "26.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.zero.D": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=verified_zero]/mae_D",
+  "kind": "f1",
+  "value": 12.4146,
+  "text": "12.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.imp": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/mean_improvement",
+  "kind": "f1",
+  "value": 1.0187,
+  "text": "1.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.lo": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/improvement_ci95/0",
+  "kind": "f1",
+  "value": -0.4671,
+  "text": "-0.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.hi": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/improvement_ci95/1",
+  "kind": "f1",
+  "value": 2.5084,
+  "text": "2.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.pool_lookback": {
+  "source": "config#POOL_LOOKBACK",
+  "kind": "i",
+  "value": 2,
+  "text": "2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.elig": {
+  "source": "config#ELIGIBILITY_BF",
+  "kind": "i",
+  "value": 100,
+  "text": "100",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "manifest.n": {
+  "source": "data/raw/MANIFEST.csv#count",
+  "kind": "i",
+  "value": 121,
+  "text": "121",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "manifest.mlb": {
+  "source": "data/raw/MANIFEST.csv#count:source=MLB Stats API (MLBAM)",
+  "kind": "i",
+  "value": 100,
+  "text": "100",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "manifest.lahman_version": {
+  "source": "data/raw/MANIFEST.csv#path=data/raw/lahman/2026-12-02/Pitching.csv/version",
+  "kind": "s",
+  "value": "Version 2025 (seasons 1871-2025), released January 2, 2026",
+  "text": "Version 2025 (seasons 1871-2025), released January 2, 2026",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.rows": {
+  "source": "results/data_audit.json#rows",
+  "kind": "i",
+  "value": 19749,
+  "text": "19,749",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.cols": {
+  "source": "results/data_audit.json#columns",
+  "kind": "i",
+  "value": 66,
+  "text": "66",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.dup": {
+  "source": "results/data_audit.json#duplicate_keys",
+  "kind": "i",
+  "value": 0,
+  "text": "0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.st_rows": {
+  "source": "results/data_audit.json#season_table/rows",
+  "kind": "i",
+  "value": 53821,
+  "text": "53,821",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.st_lahman": {
+  "source": "results/data_audit.json#season_table/by_source/lahman",
+  "kind": "i",
+  "value": 52953,
+  "text": "52,953",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.st_mlb": {
+  "source": "results/data_audit.json#season_table/by_source/mlb",
+  "kind": "i",
+  "value": 868,
+  "text": "868",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.linked": {
+  "source": "results/data_audit.json#id_mapping/lahman_pitchers_active_since_2002",
+  "kind": "i",
+  "value": 4154,
+  "text": "4,154",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.unlinked_active": {
+  "source": "results/data_audit.json#id_mapping/of_which_unlinked",
+  "kind": "i",
+  "value": 0,
+  "text": "0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.shared": {
+  "source": "results/data_audit.json#id_mapping/register_ids_shared_by_two_lahman_players",
+  "kind": "i",
+  "value": 19,
+  "text": "19",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.shared_unl": {
+  "source": "results/data_audit.json#id_mapping/lahman_players_unlinked_by_shared_id_rule",
+  "kind": "i",
+  "value": 24,
+  "text": "24",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.r08.so_mismatch": {
+  "source": "results/data_audit.json#reconciliation/[season=2008]/so_mismatch",
+  "kind": "i",
+  "value": 2,
+  "text": "2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.r08.k_diff": {
+  "source": "results/data_audit.json#reconciliation/[season=2008]/abs_so_diff_total",
+  "kind": "i",
+  "value": 2,
+  "text": "2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.r08.bf_diff": {
+  "source": "results/data_audit.json#reconciliation/[season=2008]/abs_bf_diff_total",
+  "kind": "i",
+  "value": 2,
+  "text": "2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.r26.k": {
+  "source": "results/data_audit.json#reconciliation/[season=2026]/mlb_player_so",
+  "kind": "i",
+  "value": 40700,
+  "text": "40,700",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.r26.bf": {
+  "source": "results/data_audit.json#reconciliation/[season=2026]/mlb_player_bf",
+  "kind": "i",
+  "value": 183849,
+  "text": "183,849",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.pool26": {
+  "source": "results/data_audit.json#by_season/[target_season=2026]/pool",
+  "kind": "i",
+  "value": 1113,
+  "text": "1,113",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.elig26": {
+  "source": "results/data_audit.json#by_season/[target_season=2026]/eligible",
+  "kind": "i",
+  "value": 875,
+  "text": "875",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.pool27": {
+  "source": "results/data_audit.json#by_season/[target_season=2027]/pool",
+  "kind": "i",
+  "value": 1130,
+  "text": "1,130",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.elig27": {
+  "source": "results/data_audit.json#by_season/[target_season=2027]/eligible",
+  "kind": "i",
+  "value": 867,
+  "text": "867",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.fb26": {
+  "source": "results/data_audit.json#by_season/[target_season=2026]/baseline_fallback",
+  "kind": "i",
+  "value": 173,
+  "text": "173",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.missing26": {
+  "source": "results/data_audit.json#by_season/[target_season=2026]/missing",
+  "kind": "i",
+  "value": 0,
+  "text": "0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "aud.zero26": {
+  "source": "results/data_audit.json#by_season/[target_season=2026]/verified_zero",
+  "kind": "i",
+  "value": 299,
+  "text": "299",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cov26.k100": {
+  "source": "results/tables/coverage_by_threshold.csv#target_season=2026/k_share_100",
+  "kind": "p1",
+  "value": 0.8467,
+  "text": "84.7%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cov26.k50": {
+  "source": "results/tables/coverage_by_threshold.csv#target_season=2026/k_share_50",
+  "kind": "p1",
+  "value": 0.8819,
+  "text": "88.2%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cov26.k200": {
+  "source": "results/tables/coverage_by_threshold.csv#target_season=2026/k_share_200",
+  "kind": "p1",
+  "value": 0.7665,
+  "text": "76.6%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cov26.pool": {
+  "source": "results/tables/coverage_by_threshold.csv#target_season=2026/pool_k_share",
+  "kind": "p1",
+  "value": 0.8981,
+  "text": "89.8%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.thr50": {
+  "source": "config#COVERAGE_THRESHOLDS/0",
+  "kind": "i",
+  "value": 50,
+  "text": "50",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.thr200": {
+  "source": "config#COVERAGE_THRESHOLDS/2",
+  "kind": "i",
+  "value": 200,
+  "text": "200",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.starter_share": {
+  "source": "config#STARTER_SHARE_MIN",
+  "kind": "f2",
+  "value": 0.8,
+  "text": "0.80",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.reliever_share": {
+  "source": "config#RELIEVER_SHARE_MAX",
+  "kind": "f2",
+  "value": 0.2,
+  "text": "0.20",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.opener_starts": {
+  "source": "config#OPENER_MIN_STARTS",
+  "kind": "i",
+  "value": 5,
+  "text": "5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.opener_bf": {
+  "source": "config#OPENER_MAX_BF_PER_START",
+  "kind": "i",
+  "value": 9.0,
+  "text": "9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual K.count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual K/count",
+  "kind": "i",
+  "value": 258,
+  "text": "258",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual K.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual K/mean",
+  "kind": "f1",
+  "value": 73.1163,
+  "text": "73.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual K.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual K/median",
+  "kind": "f1",
+  "value": 67.5,
+  "text": "67.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual K.sd": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual K/sd",
+  "kind": "f1",
+  "value": 66.5218,
+  "text": "66.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual K.max": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual K/max",
+  "kind": "i",
+  "value": 252.0,
+  "text": "252",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual BF.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual BF/mean",
+  "kind": "i",
+  "value": 335.9729,
+  "text": "336",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual BF.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual BF/median",
+  "kind": "i",
+  "value": 325.0,
+  "text": "325",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual K rate (BF > 0).count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual K rate (BF > 0)/count",
+  "kind": "i",
+  "value": 201,
+  "text": "201",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual K rate (BF > 0).median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual K rate (BF > 0)/median",
+  "kind": "r1",
+  "value": 0.2033,
+  "text": "20.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual K rate (BF > 0).q25": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual K rate (BF > 0)/q25",
+  "kind": "r1",
+  "value": 0.1714,
+  "text": "17.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.starter.actual K rate (BF > 0).q75": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=starter&variable=actual K rate (BF > 0)/q75",
+  "kind": "r1",
+  "value": 0.2473,
+  "text": "24.7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual K.count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual K/count",
+  "kind": "i",
+  "value": 541,
+  "text": "541",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual K.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual K/mean",
+  "kind": "f1",
+  "value": 23.2384,
+  "text": "23.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual K.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual K/median",
+  "kind": "f1",
+  "value": 7.0,
+  "text": "7.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual K.sd": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual K/sd",
+  "kind": "f1",
+  "value": 30.2492,
+  "text": "30.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual K.max": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual K/max",
+  "kind": "i",
+  "value": 211.0,
+  "text": "211",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual BF.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual BF/mean",
+  "kind": "i",
+  "value": 101.2255,
+  "text": "101",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual BF.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual BF/median",
+  "kind": "i",
+  "value": 43.0,
+  "text": "43",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual K rate (BF > 0).count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual K rate (BF > 0)/count",
+  "kind": "i",
+  "value": 323,
+  "text": "323",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual K rate (BF > 0).median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual K rate (BF > 0)/median",
+  "kind": "r1",
+  "value": 0.2148,
+  "text": "21.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual K rate (BF > 0).q25": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual K rate (BF > 0)/q25",
+  "kind": "r1",
+  "value": 0.1739,
+  "text": "17.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.reliever.actual K rate (BF > 0).q75": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=reliever&variable=actual K rate (BF > 0)/q75",
+  "kind": "r1",
+  "value": 0.2602,
+  "text": "26.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual K.count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual K/count",
+  "kind": "i",
+  "value": 72,
+  "text": "72",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual K.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual K/mean",
+  "kind": "f1",
+  "value": 40.1806,
+  "text": "40.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual K.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual K/median",
+  "kind": "f1",
+  "value": 17.0,
+  "text": "17.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual K.sd": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual K/sd",
+  "kind": "f1",
+  "value": 49.8783,
+  "text": "49.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual K.max": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual K/max",
+  "kind": "i",
+  "value": 185.0,
+  "text": "185",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual BF.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual BF/mean",
+  "kind": "i",
+  "value": 180.1944,
+  "text": "180",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual BF.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual BF/median",
+  "kind": "i",
+  "value": 81.0,
+  "text": "81",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual K rate (BF > 0).count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual K rate (BF > 0)/count",
+  "kind": "i",
+  "value": 49,
+  "text": "49",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual K rate (BF > 0).median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual K rate (BF > 0)/median",
+  "kind": "r1",
+  "value": 0.2157,
+  "text": "21.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual K rate (BF > 0).q25": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual K rate (BF > 0)/q25",
+  "kind": "r1",
+  "value": 0.1712,
+  "text": "17.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.mixed.actual K rate (BF > 0).q75": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=mixed&variable=actual K rate (BF > 0)/q75",
+  "kind": "r1",
+  "value": 0.2489,
+  "text": "24.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual K.count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual K/count",
+  "kind": "i",
+  "value": 4,
+  "text": "4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual K.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual K/mean",
+  "kind": "f1",
+  "value": 33.0,
+  "text": "33.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual K.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual K/median",
+  "kind": "f1",
+  "value": 29.5,
+  "text": "29.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual K.sd": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual K/sd",
+  "kind": "f1",
+  "value": 36.5787,
+  "text": "36.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual K.max": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual K/max",
+  "kind": "i",
+  "value": 73.0,
+  "text": "73",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual BF.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual BF/mean",
+  "kind": "i",
+  "value": 148.5,
+  "text": "148",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual BF.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual BF/median",
+  "kind": "i",
+  "value": 146.5,
+  "text": "146",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual K rate (BF > 0).count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual K rate (BF > 0)/count",
+  "kind": "i",
+  "value": 3,
+  "text": "3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual K rate (BF > 0).median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual K rate (BF > 0)/median",
+  "kind": "r1",
+  "value": 0.1827,
+  "text": "18.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual K rate (BF > 0).q25": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual K rate (BF > 0)/q25",
+  "kind": "r1",
+  "value": 0.1538,
+  "text": "15.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.opener.actual K rate (BF > 0).q75": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=opener&variable=actual K rate (BF > 0)/q75",
+  "kind": "r1",
+  "value": 0.2312,
+  "text": "23.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual K.count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual K/count",
+  "kind": "i",
+  "value": 875,
+  "text": "875",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual K.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual K/mean",
+  "kind": "f1",
+  "value": 39.384,
+  "text": "39.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual K.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual K/median",
+  "kind": "f1",
+  "value": 17.0,
+  "text": "17.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual K.sd": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual K/sd",
+  "kind": "f1",
+  "value": 50.7025,
+  "text": "50.7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual K.max": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual K/max",
+  "kind": "i",
+  "value": 252.0,
+  "text": "252",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual BF.mean": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual BF/mean",
+  "kind": "i",
+  "value": 177.1566,
+  "text": "177",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual BF.median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual BF/median",
+  "kind": "i",
+  "value": 93.0,
+  "text": "93",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual K rate (BF > 0).count": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual K rate (BF > 0)/count",
+  "kind": "i",
+  "value": 576,
+  "text": "576",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual K rate (BF > 0).median": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual K rate (BF > 0)/median",
+  "kind": "r1",
+  "value": 0.2117,
+  "text": "21.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual K rate (BF > 0).q25": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual K rate (BF > 0)/q25",
+  "kind": "r1",
+  "value": 0.1714,
+  "text": "17.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "d26.all.actual K rate (BF > 0).q75": {
+  "source": "results/tables/descriptive_2026_by_role.csv#role=all&variable=actual K rate (BF > 0)/q75",
+  "kind": "r1",
+  "value": 0.2564,
+  "text": "25.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dsr.lk.2002": {
+  "source": "results/tables/descriptive_by_season_role.csv#season=2002&role=all&variable=league K rate (BF-weighted)/mean",
+  "kind": "p1",
+  "value": 0.1682,
+  "text": "16.8%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dsr.lk.2026": {
+  "source": "results/tables/descriptive_by_season_role.csv#season=2026&role=all&variable=league K rate (BF-weighted)/mean",
+  "kind": "p1",
+  "value": 0.2214,
+  "text": "22.1%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dsr.n.2002": {
+  "source": "results/tables/descriptive_by_season_role.csv#season=2002&role=all&variable=BF/count",
+  "kind": "i",
+  "value": 609,
+  "text": "609",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dsr.n.2026": {
+  "source": "results/tables/descriptive_by_season_role.csv#season=2026&role=all&variable=BF/count",
+  "kind": "i",
+  "value": 868,
+  "text": "868",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dsr.sbf.2002": {
+  "source": "results/tables/descriptive_by_season_role.csv#season=2002&role=starter&variable=BF/mean",
+  "kind": "i",
+  "value": 543.6303,
+  "text": "544",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dsr.sbf.2026": {
+  "source": "results/tables/descriptive_by_season_role.csv#season=2026&role=starter&variable=BF/mean",
+  "kind": "i",
+  "value": 467.1508,
+  "text": "467",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dsr.rbf.2002": {
+  "source": "results/tables/descriptive_by_season_role.csv#season=2002&role=reliever&variable=BF/mean",
+  "kind": "i",
+  "value": 162.4476,
+  "text": "162",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dsr.rbf.2026": {
+  "source": "results/tables/descriptive_by_season_role.csv#season=2026&role=reliever&variable=BF/mean",
+  "kind": "i",
+  "value": 117.4408,
+  "text": "117",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "fig1.finding": {
+  "source": "results/figures_meta.json#[file=fig1_eligibility_coverage]/finding",
+  "kind": "s",
+  "value": "For 2027, 867 of 1130 pool pitchers are eligible. In 2026, the 875 eligible pitchers threw 84.7% of all 40,700 strikeouts; the whole pool threw 89.8%. A 50-BF rule would have covered 88.2%, a 200-BF rule 76.6%.",
+  "text": "For 2027, 867 of 1130 pool pitchers are eligible. In 2026, the 875 eligible pitchers threw 84.7% of all 40,700 strikeouts; the whole pool threw 89.8%. A 50-BF rule would have covered 88.2%, a 200-BF rule 76.6%.",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "fig2.finding": {
+  "source": "results/figures_meta.json#[file=fig2_rate_by_role]/finding",
+  "kind": "s",
+  "value": "In 2026, the median reliever (n = 366) struck out 22.5% of batters faced (middle half 18.5\u201326.5%), the median starter (n = 187) 21.4% (17.9\u201325.2%). League rates rose from 16.1% (starters) and 18.9% (relievers) in 2002 to 22.2% and 22.8% in 2026. This is why the rate model shrinks toward a role-specific league average from the previous season.",
+  "text": "In 2026, the median reliever (n = 366) struck out 22.5% of batters faced (middle half 18.5\u201326.5%), the median starter (n = 187) 21.4% (17.9\u201325.2%). League rates rose from 16.1% (starters) and 18.9% (relievers) in 2002 to 22.2% and 22.8% in 2026. This is why the rate model shrinks toward a role-specific league average from the previous season.",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "fig3.finding": {
+  "source": "results/figures_meta.json#[file=fig3_workload_vs_k]/finding",
+  "kind": "s",
+  "value": "Across the 868 pitchers who appeared in 2026, the middle half faced between 47 and 289 batters (a 6.2-fold range), while the middle half of K rates among pitchers with 50+ batters faced ran from 17.9% to 25.8% (a 1.4-fold range). The correlation between batters faced and strikeouts was 0.95. Forecasting workload well matters more for the season total than fine-tuning the rate.",
+  "text": "Across the 868 pitchers who appeared in 2026, the middle half faced between 47 and 289 batters (a 6.2-fold range), while the middle half of K rates among pitchers with 50+ batters faced ran from 17.9% to 25.8% (a 1.4-fold range). The correlation between batters faced and strikeouts was 0.95. Forecasting workload well matters more for the season total than fine-tuning the rate.",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.n": {
+  "source": "web/public/data/summary.json#largestMisses/n",
+  "kind": "i",
+  "value": 50,
+  "text": "50",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.change": {
+  "source": "web/public/data/summary.json#largestMisses/roleChange",
+  "kind": "i",
+  "value": 12,
+  "text": "12",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.dnp": {
+  "source": "web/public/data/summary.json#largestMisses/didNotPitch",
+  "kind": "i",
+  "value": 7,
+  "text": "7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "frozen.run": {
+  "source": "results/frozen/2026/config.json#run_id",
+  "kind": "s",
+  "value": "02a2a13748d5",
+  "text": "02a2a13748d5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "frozen.code": {
+  "source": "results/frozen/2026/config.json#code_commit_at_run",
+  "kind": "sha7",
+  "value": "36af771e0d7d1edd36ab2afa0e70400d0eb32b5d",
+  "text": "36af771",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "meta.frozen_commit": {
+  "source": "web/public/data/meta.json#frozenCommit",
+  "kind": "s",
+  "value": "7f653b9",
+  "text": "7f653b9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "sel.rate.m": {
+  "source": "results/selection.json#rate/chosen_spec/m",
+  "kind": "i",
+  "value": 100,
+  "text": "100",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "sel.rate.w2": {
+  "source": "results/selection.json#rate/chosen_spec/w2",
+  "kind": "f2",
+  "value": 0.5,
+  "text": "0.50",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "sel.rate.w3": {
+  "source": "results/selection.json#rate/chosen_spec/w3",
+  "kind": "f2",
+  "value": 0.25,
+  "text": "0.25",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "sel.2020": {
+  "source": "results/selection.json#treatment_2020/chosen",
+  "kind": "s",
+  "value": "raw counts",
+  "text": "raw counts",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.seed": {
+  "source": "config#BOOTSTRAP_SEED",
+  "kind": "s",
+  "value": 20261202,
+  "text": "20261202",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "cfg.nboot": {
+  "source": "config#BOOTSTRAP_RESAMPLES",
+  "kind": "i",
+  "value": 10000,
+  "text": "10,000",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.dev.A.mae": {
+  "source": "results/tables/variants_by_period.csv#period=development (2010-2019, 2021-2022)&variant=A/mae",
+  "kind": "f1",
+  "value": 29.5163,
+  "text": "29.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.ho.A.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2023-2025 earlier held-out&variant=A/mae",
+  "kind": "f1",
+  "value": 30.8465,
+  "text": "30.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.A.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=A/mae",
+  "kind": "f1",
+  "value": 30.7737,
+  "text": "30.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.A.median_ae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=A/median_ae",
+  "kind": "f1",
+  "value": 22.0,
+  "text": "22.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.A.bias": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=A/bias",
+  "kind": "+f1",
+  "value": 11.5874,
+  "text": "+11.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.A.rmse": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=A/rmse",
+  "kind": "f1",
+  "value": 42.9391,
+  "text": "42.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.dev.A0.mae": {
+  "source": "results/tables/variants_by_period.csv#period=development (2010-2019, 2021-2022)&variant=A0/mae",
+  "kind": "f1",
+  "value": 26.172,
+  "text": "26.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.ho.A0.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2023-2025 earlier held-out&variant=A0/mae",
+  "kind": "f1",
+  "value": 27.0168,
+  "text": "27.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.A0.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=A0/mae",
+  "kind": "f1",
+  "value": 27.1897,
+  "text": "27.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.A0.median_ae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=A0/median_ae",
+  "kind": "f1",
+  "value": 18.0,
+  "text": "18.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.A0.bias": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=A0/bias",
+  "kind": "+f1",
+  "value": 5.992,
+  "text": "+6.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.A0.rmse": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=A0/rmse",
+  "kind": "f1",
+  "value": 41.0639,
+  "text": "41.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.dev.B.mae": {
+  "source": "results/tables/variants_by_period.csv#period=development (2010-2019, 2021-2022)&variant=B/mae",
+  "kind": "f1",
+  "value": 25.0477,
+  "text": "25.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.ho.B.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2023-2025 earlier held-out&variant=B/mae",
+  "kind": "f1",
+  "value": 24.8548,
+  "text": "24.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.B.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=B/mae",
+  "kind": "f1",
+  "value": 24.8712,
+  "text": "24.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.B.median_ae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=B/median_ae",
+  "kind": "f1",
+  "value": 15.17,
+  "text": "15.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.B.bias": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=B/bias",
+  "kind": "+f1",
+  "value": -3.2776,
+  "text": "-3.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.B.rmse": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=B/rmse",
+  "kind": "f1",
+  "value": 38.7412,
+  "text": "38.7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.dev.C.mae": {
+  "source": "results/tables/variants_by_period.csv#period=development (2010-2019, 2021-2022)&variant=C/mae",
+  "kind": "f1",
+  "value": 29.9287,
+  "text": "29.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.ho.C.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2023-2025 earlier held-out&variant=C/mae",
+  "kind": "f1",
+  "value": 31.1835,
+  "text": "31.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.C.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=C/mae",
+  "kind": "f1",
+  "value": 31.1958,
+  "text": "31.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.C.median_ae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=C/median_ae",
+  "kind": "f1",
+  "value": 23.1,
+  "text": "23.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.C.bias": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=C/bias",
+  "kind": "+f1",
+  "value": 11.7695,
+  "text": "+11.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.C.rmse": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=C/rmse",
+  "kind": "f1",
+  "value": 43.1325,
+  "text": "43.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.dev.D.mae": {
+  "source": "results/tables/variants_by_period.csv#period=development (2010-2019, 2021-2022)&variant=D/mae",
+  "kind": "f1",
+  "value": 25.2988,
+  "text": "25.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.ho.D.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2023-2025 earlier held-out&variant=D/mae",
+  "kind": "f1",
+  "value": 25.0952,
+  "text": "25.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.D.mae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=D/mae",
+  "kind": "f1",
+  "value": 25.1614,
+  "text": "25.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.D.median_ae": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=D/median_ae",
+  "kind": "f1",
+  "value": 15.63,
+  "text": "15.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.D.bias": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=D/bias",
+  "kind": "+f1",
+  "value": -3.3977,
+  "text": "-3.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.D.rmse": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=D/rmse",
+  "kind": "f1",
+  "value": 39.0306,
+  "text": "39.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.dev.n": {
+  "source": "results/tables/variants_by_period.csv#period=development (2010-2019, 2021-2022)&variant=A/n",
+  "kind": "i",
+  "value": 8787,
+  "text": "8,787",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.ho.n": {
+  "source": "results/tables/variants_by_period.csv#period=2023-2025 earlier held-out&variant=A/n",
+  "kind": "i",
+  "value": 2625,
+  "text": "2,625",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "vb.t.n": {
+  "source": "results/tables/variants_by_period.csv#period=2026 test&variant=A/n",
+  "kind": "i",
+  "value": 875,
+  "text": "875",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.paired.median": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/median_difference_k",
+  "kind": "f1",
+  "value": 4.62,
+  "text": "4.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.paired.z": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/wilcoxon_wilcox/z",
+  "kind": "f1",
+  "value": -9.105032872301667,
+  "text": "-9.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.paired.p": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/wilcoxon_wilcox/p_value",
+  "kind": "sci",
+  "value": 8.624031681757143e-20,
+  "text": "8.6 \u00d7 10<sup>\u221220</sup>",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.pz.mean": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A0_literal_zero/mean_improvement_k",
+  "kind": "f1",
+  "value": 2.0283542857142858,
+  "text": "2.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.pz.lo": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A0_literal_zero/bootstrap95/0",
+  "kind": "f1",
+  "value": 1.1806457142857145,
+  "text": "1.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.pz.hi": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A0_literal_zero/bootstrap95/1",
+  "kind": "f1",
+  "value": 2.887237714285714,
+  "text": "2.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.pz.median": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A0_literal_zero/median_difference_k",
+  "kind": "f1",
+  "value": 0.7200000000000002,
+  "text": "0.7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.pz.win": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A0_literal_zero/model_closer",
+  "kind": "i",
+  "value": 461,
+  "text": "461",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.pz.tie": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A0_literal_zero/ties",
+  "kind": "i",
+  "value": 79,
+  "text": "79",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.pz.loss": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A0_literal_zero/baseline_closer",
+  "kind": "i",
+  "value": 335,
+  "text": "335",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.pz.z": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A0_literal_zero/wilcoxon_wilcox/z",
+  "kind": "f1",
+  "value": -5.3022356692706065,
+  "text": "-5.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.pz.p": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A0_literal_zero/wilcoxon_wilcox/p_value",
+  "kind": "sci",
+  "value": 1.1439303236721353e-07,
+  "text": "1.1 \u00d7 10<sup>\u22127</sup>",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.starter.n": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=starter]/n",
+  "kind": "i",
+  "value": 258,
+  "text": "258",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.starter.A": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=starter]/mae_A",
+  "kind": "f1",
+  "value": 49.275193798449614,
+  "text": "49.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.starter.D": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=starter]/mae_D",
+  "kind": "f1",
+  "value": 42.40906976744186,
+  "text": "42.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.starter.imp": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=starter]/mean_improvement",
+  "kind": "+f1",
+  "value": 6.866124031007752,
+  "text": "+6.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.starter.lo": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=starter]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": 3.4871676356589147,
+  "text": "+3.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.starter.hi": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=starter]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 10.39431589147287,
+  "text": "+10.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.starter.wl_prev": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=starter]/workload_mae_previous",
+  "kind": "i",
+  "value": 215.6124031007752,
+  "text": "216",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.starter.wl_model": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=starter]/workload_mae_model",
+  "kind": "i",
+  "value": 187.6775968992248,
+  "text": "188",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.reliever.n": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=reliever]/n",
+  "kind": "i",
+  "value": 541,
+  "text": "541",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.reliever.A": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=reliever]/mae_A",
+  "kind": "f1",
+  "value": 21.86506469500924,
+  "text": "21.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.reliever.D": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=reliever]/mae_D",
+  "kind": "f1",
+  "value": 16.391719038817005,
+  "text": "16.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.reliever.imp": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=reliever]/mean_improvement",
+  "kind": "+f1",
+  "value": 5.473345656192236,
+  "text": "+5.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.reliever.lo": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=reliever]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": 4.208482902033272,
+  "text": "+4.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.reliever.hi": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=reliever]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 6.778249999999999,
+  "text": "+6.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.reliever.wl_prev": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=reliever]/workload_mae_previous",
+  "kind": "i",
+  "value": 93.43253234750462,
+  "text": "93",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.reliever.wl_model": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=reliever]/workload_mae_model",
+  "kind": "i",
+  "value": 69.0813493530499,
+  "text": "69",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.mixed.n": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=mixed]/n",
+  "kind": "i",
+  "value": 72,
+  "text": "72",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.mixed.A": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=mixed]/mae_A",
+  "kind": "f1",
+  "value": 31.59722222222222,
+  "text": "31.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.mixed.D": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=mixed]/mae_D",
+  "kind": "f1",
+  "value": 29.88791666666667,
+  "text": "29.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.mixed.imp": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=mixed]/mean_improvement",
+  "kind": "+f1",
+  "value": 1.7093055555555554,
+  "text": "+1.7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.mixed.lo": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=mixed]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": -2.4561215277777775,
+  "text": "-2.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.mixed.hi": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=mixed]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 5.946170138888886,
+  "text": "+5.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.mixed.wl_prev": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=mixed]/workload_mae_previous",
+  "kind": "i",
+  "value": 150.43055555555554,
+  "text": "150",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.mixed.wl_model": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=mixed]/workload_mae_model",
+  "kind": "i",
+  "value": 133.65611111111113,
+  "text": "134",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.opener.n": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=opener]/n",
+  "kind": "i",
+  "value": 4,
+  "text": "4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.opener.A": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=opener]/mae_A",
+  "kind": "f1",
+  "value": 27.5,
+  "text": "27.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.opener.D": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=opener]/mae_D",
+  "kind": "f1",
+  "value": 13.700000000000001,
+  "text": "13.7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.opener.imp": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=opener]/mean_improvement",
+  "kind": "+f1",
+  "value": 13.799999999999999,
+  "text": "+13.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.opener.lo": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=opener]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": -2.422500000000003,
+  "text": "-2.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.opener.hi": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=opener]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 33.4625,
+  "text": "+33.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.opener.wl_prev": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=opener]/workload_mae_previous",
+  "kind": "i",
+  "value": 121.5,
+  "text": "122",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "role.opener.wl_model": {
+  "source": "results/evaluation.json#test_2026/by_role/[role=opener]/workload_mae_model",
+  "kind": "i",
+  "value": 62.190000000000005,
+  "text": "62",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.100-299BF.n": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=100-299 BF]/n",
+  "kind": "i",
+  "value": 176,
+  "text": "176",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.100-299BF.A": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=100-299 BF]/mae_A",
+  "kind": "f1",
+  "value": 25.5625,
+  "text": "25.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.100-299BF.D": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=100-299 BF]/mae_D",
+  "kind": "f1",
+  "value": 25.365170454545456,
+  "text": "25.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.100-299BF.imp": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=100-299 BF]/mean_improvement",
+  "kind": "+f1",
+  "value": 0.19732954545454573,
+  "text": "+0.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.100-299BF.lo": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=100-299 BF]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": -1.3417627840909083,
+  "text": "-1.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.100-299BF.hi": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=100-299 BF]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 1.7467684659090903,
+  "text": "+1.7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.100-299BF.wl_prev": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=100-299 BF]/workload_mae_previous",
+  "kind": "i",
+  "value": 110.11363636363636,
+  "text": "110",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.100-299BF.wl_model": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=100-299 BF]/workload_mae_model",
+  "kind": "i",
+  "value": 105.43125,
+  "text": "105",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.300-999BF.n": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=300-999 BF]/n",
+  "kind": "i",
+  "value": 327,
+  "text": "327",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.300-999BF.A": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=300-999 BF]/mae_A",
+  "kind": "f1",
+  "value": 28.180428134556575,
+  "text": "28.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.300-999BF.D": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=300-999 BF]/mae_D",
+  "kind": "f1",
+  "value": 22.443669724770643,
+  "text": "22.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.300-999BF.imp": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=300-999 BF]/mean_improvement",
+  "kind": "+f1",
+  "value": 5.736758409785933,
+  "text": "+5.7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.300-999BF.lo": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=300-999 BF]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": 3.58338990825688,
+  "text": "+3.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.300-999BF.hi": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=300-999 BF]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 7.892429663608562,
+  "text": "+7.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.300-999BF.wl_prev": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=300-999 BF]/workload_mae_previous",
+  "kind": "i",
+  "value": 124.18348623853211,
+  "text": "124",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.300-999BF.wl_model": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=300-999 BF]/workload_mae_model",
+  "kind": "i",
+  "value": 98.21957186544343,
+  "text": "98",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.1000-2999BF.n": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=1,000-2,999 BF]/n",
+  "kind": "i",
+  "value": 256,
+  "text": "256",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.1000-2999BF.A": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=1,000-2,999 BF]/mae_A",
+  "kind": "f1",
+  "value": 32.34375,
+  "text": "32.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.1000-2999BF.D": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=1,000-2,999 BF]/mae_D",
+  "kind": "f1",
+  "value": 25.539375,
+  "text": "25.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.1000-2999BF.imp": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=1,000-2,999 BF]/mean_improvement",
+  "kind": "+f1",
+  "value": 6.804375,
+  "text": "+6.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.1000-2999BF.lo": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=1,000-2,999 BF]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": 4.368676757812499,
+  "text": "+4.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.1000-2999BF.hi": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=1,000-2,999 BF]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 9.422936523437501,
+  "text": "+9.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.1000-2999BF.wl_prev": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=1,000-2,999 BF]/workload_mae_previous",
+  "kind": "i",
+  "value": 136.2734375,
+  "text": "136",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.1000-2999BF.wl_model": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=1,000-2,999 BF]/workload_mae_model",
+  "kind": "i",
+  "value": 108.82375000000002,
+  "text": "109",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.3000+BF.n": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=3,000+ BF]/n",
+  "kind": "i",
+  "value": 116,
+  "text": "116",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.3000+BF.A": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=3,000+ BF]/mae_A",
+  "kind": "f1",
+  "value": 42.525862068965516,
+  "text": "42.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.3000+BF.D": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=3,000+ BF]/mae_D",
+  "kind": "f1",
+  "value": 31.678965517241377,
+  "text": "31.7",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.3000+BF.imp": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=3,000+ BF]/mean_improvement",
+  "kind": "+f1",
+  "value": 10.846896551724134,
+  "text": "+10.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.3000+BF.lo": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=3,000+ BF]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": 5.894068965517239,
+  "text": "+5.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.3000+BF.hi": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=3,000+ BF]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 15.83960344827586,
+  "text": "+15.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.3000+BF.wl_prev": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=3,000+ BF]/workload_mae_previous",
+  "kind": "i",
+  "value": 194.98275862068965,
+  "text": "195",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "exp.3000+BF.wl_model": {
+  "source": "results/evaluation.json#test_2026/by_experience/[experience_band=3,000+ BF]/workload_mae_model",
+  "kind": "i",
+  "value": 147.7004310344828,
+  "text": "148",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.n": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/n",
+  "kind": "i",
+  "value": 576,
+  "text": "576",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.A": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/mae_A",
+  "kind": "f1",
+  "value": 32.7969,
+  "text": "32.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.D": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/mae_D",
+  "kind": "f1",
+  "value": 31.7781,
+  "text": "31.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.imp4": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/mean_improvement",
+  "kind": "+f1",
+  "value": 1.0187,
+  "text": "+1.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.lo4": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": -0.4671,
+  "text": "-0.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.hi4": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 2.5084,
+  "text": "+2.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.wl_prev": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/workload_mae_previous",
+  "kind": "i",
+  "value": 135.0312,
+  "text": "135",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.played.wl_model": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=played]/workload_mae_model",
+  "kind": "i",
+  "value": 135.8285,
+  "text": "136",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.zero.n": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=verified_zero]/n",
+  "kind": "i",
+  "value": 299,
+  "text": "299",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.zero.imp4": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=verified_zero]/mean_improvement",
+  "kind": "+f1",
+  "value": 14.4616,
+  "text": "+14.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.zero.lo4": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=verified_zero]/improvement_ci95/0",
+  "kind": "+f1",
+  "value": 12.1712,
+  "text": "+12.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.zero.hi4": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=verified_zero]/improvement_ci95/1",
+  "kind": "+f1",
+  "value": 16.9949,
+  "text": "+17.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.zero.wl_prev": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=verified_zero]/workload_mae_previous",
+  "kind": "i",
+  "value": 132.8227,
+  "text": "133",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "out.zero.wl_model": {
+  "source": "web/public/data/summary.json#byOutcome/[target_status=verified_zero]/workload_mae_model",
+  "kind": "i",
+  "value": 58.2896,
+  "text": "58",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.t.rows": {
+  "source": "results/tables/interval_coverage.csv#period=2026 test/rows",
+  "kind": "i",
+  "value": 875,
+  "text": "875",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.t.cov": {
+  "source": "results/tables/interval_coverage.csv#period=2026 test/coverage",
+  "kind": "p1",
+  "value": 0.8046,
+  "text": "80.5%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.t.below": {
+  "source": "results/tables/interval_coverage.csv#period=2026 test/below",
+  "kind": "p1",
+  "value": 0.1074,
+  "text": "10.7%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.t.above": {
+  "source": "results/tables/interval_coverage.csv#period=2026 test/above",
+  "kind": "p1",
+  "value": 0.088,
+  "text": "8.8%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.t.width": {
+  "source": "results/tables/interval_coverage.csv#period=2026 test/mean_width",
+  "kind": "f1",
+  "value": 79.8827,
+  "text": "79.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "we.t.wl_prev": {
+  "source": "results/tables/workload_and_rate_error.csv#period=2026 test/workload_mae_previous_bf",
+  "kind": "f1",
+  "value": 134.2766,
+  "text": "134.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "we.t.wl_model": {
+  "source": "results/tables/workload_and_rate_error.csv#period=2026 test/workload_mae_model_bf",
+  "kind": "f1",
+  "value": 109.3324,
+  "text": "109.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "we.t.rate_prev": {
+  "source": "results/tables/workload_and_rate_error.csv#period=2026 test/rate_bf_weighted_mae_previous",
+  "kind": "r1",
+  "value": 0.0385,
+  "text": "3.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "we.t.rate_model": {
+  "source": "results/tables/workload_and_rate_error.csv#period=2026 test/rate_bf_weighted_mae_model",
+  "kind": "r1",
+  "value": 0.0322,
+  "text": "3.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.ho.rows": {
+  "source": "results/tables/interval_coverage.csv#period=2023-2025 earlier held-out/rows",
+  "kind": "i",
+  "value": 2625,
+  "text": "2,625",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.ho.cov": {
+  "source": "results/tables/interval_coverage.csv#period=2023-2025 earlier held-out/coverage",
+  "kind": "p1",
+  "value": 0.7893,
+  "text": "78.9%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.ho.below": {
+  "source": "results/tables/interval_coverage.csv#period=2023-2025 earlier held-out/below",
+  "kind": "p1",
+  "value": 0.1143,
+  "text": "11.4%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.ho.above": {
+  "source": "results/tables/interval_coverage.csv#period=2023-2025 earlier held-out/above",
+  "kind": "p1",
+  "value": 0.0964,
+  "text": "9.6%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ic.ho.width": {
+  "source": "results/tables/interval_coverage.csv#period=2023-2025 earlier held-out/mean_width",
+  "kind": "f1",
+  "value": 79.0779,
+  "text": "79.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "we.ho.wl_prev": {
+  "source": "results/tables/workload_and_rate_error.csv#period=2023-2025 earlier held-out/workload_mae_previous_bf",
+  "kind": "f1",
+  "value": 135.2922,
+  "text": "135.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "we.ho.wl_model": {
+  "source": "results/tables/workload_and_rate_error.csv#period=2023-2025 earlier held-out/workload_mae_model_bf",
+  "kind": "f1",
+  "value": 108.5836,
+  "text": "108.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "we.ho.rate_prev": {
+  "source": "results/tables/workload_and_rate_error.csv#period=2023-2025 earlier held-out/rate_bf_weighted_mae_previous",
+  "kind": "r1",
+  "value": 0.0364,
+  "text": "3.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "we.ho.rate_model": {
+  "source": "results/tables/workload_and_rate_error.csv#period=2023-2025 earlier held-out/rate_bf_weighted_mae_model",
+  "kind": "r1",
+  "value": 0.0297,
+  "text": "3.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "hs.2023.A": {
+  "source": "results/tables/mae_by_season_heldout_and_test.csv#season=2023/mae_A",
+  "kind": "f1",
+  "value": 29.8416,
+  "text": "29.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "hs.2023.D": {
+  "source": "results/tables/mae_by_season_heldout_and_test.csv#season=2023/mae_D",
+  "kind": "f1",
+  "value": 24.3278,
+  "text": "24.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "hs.2024.A": {
+  "source": "results/tables/mae_by_season_heldout_and_test.csv#season=2024/mae_A",
+  "kind": "f1",
+  "value": 31.125,
+  "text": "31.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "hs.2024.D": {
+  "source": "results/tables/mae_by_season_heldout_and_test.csv#season=2024/mae_D",
+  "kind": "f1",
+  "value": 25.4836,
+  "text": "25.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "hs.2025.A": {
+  "source": "results/tables/mae_by_season_heldout_and_test.csv#season=2025/mae_A",
+  "kind": "f1",
+  "value": 31.6014,
+  "text": "31.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "hs.2025.D": {
+  "source": "results/tables/mae_by_season_heldout_and_test.csv#season=2025/mae_D",
+  "kind": "f1",
+  "value": 25.4942,
+  "text": "25.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.name": {
+  "source": "results/cases.json#presentation/starter/name",
+  "kind": "s",
+  "value": "Stephen Kolek",
+  "text": "Stephen Kolek",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.abs": {
+  "source": "results/cases.json#presentation/starter/abs_error",
+  "kind": "f1",
+  "value": 35.81999999999999,
+  "text": "35.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.A": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/A",
+  "kind": "i",
+  "value": 77.0,
+  "text": "77",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.bf_hat": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/bf_hat",
+  "kind": "i",
+  "value": 396.48,
+  "text": "396",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.rate_hat": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/rate_hat",
+  "kind": "r1",
+  "value": 0.17609,
+  "text": "17.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.D": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/D",
+  "kind": "f1",
+  "value": 69.82,
+  "text": "69.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.y_so": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/y_so",
+  "kind": "i",
+  "value": 34.0,
+  "text": "34",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.y_bf": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/y_bf",
+  "kind": "i",
+  "value": 224.0,
+  "text": "224",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.y_k_rate": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/y_k_rate",
+  "kind": "r1",
+  "value": 0.1518,
+  "text": "15.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.miss": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/miss",
+  "kind": "+f1",
+  "value": -35.82,
+  "text": "-35.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.miss_workload_part": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/miss_workload_part",
+  "kind": "+f1",
+  "value": -28.28,
+  "text": "-28.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.starter.miss_rate_part": {
+  "source": "results/predictions_2026_scored.csv#pid=663568/miss_rate_part",
+  "kind": "+f1",
+  "value": -7.54,
+  "text": "-7.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.name": {
+  "source": "results/cases.json#presentation/reliever/name",
+  "kind": "s",
+  "value": "Casey Legumina",
+  "text": "Casey Legumina",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.abs": {
+  "source": "results/cases.json#presentation/reliever/abs_error",
+  "kind": "f1",
+  "value": 18.11,
+  "text": "18.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.A": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/A",
+  "kind": "i",
+  "value": 55.0,
+  "text": "55",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.bf_hat": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/bf_hat",
+  "kind": "i",
+  "value": 157.49,
+  "text": "157",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.rate_hat": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/rate_hat",
+  "kind": "r1",
+  "value": 0.23423,
+  "text": "23.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.D": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/D",
+  "kind": "f1",
+  "value": 36.89,
+  "text": "36.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.y_so": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/y_so",
+  "kind": "i",
+  "value": 55.0,
+  "text": "55",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.y_bf": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/y_bf",
+  "kind": "i",
+  "value": 305.0,
+  "text": "305",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.y_k_rate": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/y_k_rate",
+  "kind": "r1",
+  "value": 0.1803,
+  "text": "18.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.miss": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/miss",
+  "kind": "+f1",
+  "value": 18.11,
+  "text": "+18.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.miss_workload_part": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/miss_workload_part",
+  "kind": "+f1",
+  "value": 30.58,
+  "text": "+30.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "case.reliever.miss_rate_part": {
+  "source": "results/predictions_2026_scored.csv#pid=668984/miss_rate_part",
+  "kind": "+f1",
+  "value": -12.46,
+  "text": "-12.5",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.paired.p_pratt": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/wilcoxon_pratt/p_value",
+  "kind": "sci",
+  "value": 7.002159540913452e-20,
+  "text": "7.0 \u00d7 10<sup>\u221220</sup>",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.paired.rbc": {
+  "source": "results/evaluation.json#test_2026/paired_vs_A/rank_biserial",
+  "kind": "f2",
+  "value": 0.35695682447552074,
+  "text": "0.36",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.fallback": {
+  "source": "results/evaluation.json#test_2026/fallback_rows",
+  "kind": "i",
+  "value": 173,
+  "text": "173",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.min": {
+  "source": "web/public/data/summary.json#largestMisses/minAbsMiss",
+  "kind": "f1",
+  "value": 80.9,
+  "text": "80.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.same": {
+  "source": "web/public/data/summary.json#largestMisses/sameRole",
+  "kind": "i",
+  "value": 31,
+  "text": "31",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.played": {
+  "source": "web/public/data/summary.json#largestMisses/played",
+  "kind": "i",
+  "value": 576,
+  "text": "576",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.played_change": {
+  "source": "web/public/data/summary.json#largestMisses/playedRoleChange",
+  "kind": "i",
+  "value": 131,
+  "text": "131",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.workload": {
+  "source": "web/public/data/summary.json#largestMisses/workloadLarger",
+  "kind": "i",
+  "value": 48,
+  "text": "48",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.under": {
+  "source": "web/public/data/summary.json#largestMisses/under",
+  "kind": "i",
+  "value": 35,
+  "text": "35",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.under_young": {
+  "source": "web/public/data/summary.json#largestMisses/underCareerBelow1000",
+  "kind": "i",
+  "value": 24,
+  "text": "24",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.over": {
+  "source": "web/public/data/summary.json#largestMisses/over",
+  "kind": "i",
+  "value": 15,
+  "text": "15",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "lm.over_est": {
+  "source": "web/public/data/summary.json#largestMisses/overCareer1000Plus",
+  "kind": "i",
+  "value": 13,
+  "text": "13",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "fig4.finding": {
+  "source": "results/figures_meta.json#[file=fig4_pred_vs_actual_2026]/finding",
+  "kind": "s",
+  "value": "On 875 eligible pitchers (576 pitched, 299 did not), the baseline's mean absolute error was 30.8 strikeouts with a bias of +11.6 (it overshoots), and the model's was 25.2 with a bias of -3.4. Large misses remain in both panels, mostly pitchers whose workload changed sharply.",
+  "text": "On 875 eligible pitchers (576 pitched, 299 did not), the baseline's mean absolute error was 30.8 strikeouts with a bias of +11.6 (it overshoots), and the model's was 25.2 with a bias of -3.4. Large misses remain in both panels, mostly pitchers whose workload changed sharply.",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "fig5.finding": {
+  "source": "results/figures_meta.json#[file=fig5_error_by_role]/finding",
+  "kind": "s",
+  "value": "The model was closer on average for relievers (n = 541: 21.9 \u2192 16.4 K, improvement 5.5 [4.2, 6.8]) and starters (n = 258: 49.3 \u2192 42.4, 6.9 [3.5, 10.4]). For pitchers with 100\u2013299 career batters faced (n = 176) the difference was +0.2 [-1.3, +1.7]: no evidence of a gain. Mixed-role pitchers and the four openers are too uncertain to call.",
+  "text": "The model was closer on average for relievers (n = 541: 21.9 \u2192 16.4 K, improvement 5.5 [4.2, 6.8]) and starters (n = 258: 49.3 \u2192 42.4, 6.9 [3.5, 10.4]). For pitchers with 100\u2013299 career batters faced (n = 176) the difference was +0.2 [-1.3, +1.7]: no evidence of a gain. Mixed-role pitchers and the four openers are too uncertain to call.",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "fig6.finding": {
+  "source": "results/figures_meta.json#[file=fig6_variants]/finding",
+  "kind": "s",
+  "value": "In every period, replacing last season's workload with the forecast workload (B) captures all of the improvement over the baseline; replacing only the rate (C) is no better than the baseline. In 2026, B (24.9) was slightly better than the full model D (25.2), as it was in 2023\u20132025, so the shrunk rate added nothing measurable to the season total even though it predicts the rate itself better.",
+  "text": "In every period, replacing last season's workload with the forecast workload (B) captures all of the improvement over the baseline; replacing only the rate (C) is no better than the baseline. In 2026, B (24.9) was slightly better than the full model D (25.2), as it was in 2023\u20132025, so the shrunk rate added nothing measurable to the season total even though it predicts the rate itself better.",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "excl.below": {
+  "source": "results/exclusions_2027.csv#count:reason=below threshold",
+  "kind": "i",
+  "value": 263,
+  "text": "263",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "excl.outside": {
+  "source": "results/exclusions_2027.csv#count:reason=outside pool",
+  "kind": "i",
+  "value": 988,
+  "text": "988",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ms.seasons": {
+  "source": "web/public/data/summary.json#missedSeason/seasons",
+  "kind": "s",
+  "value": "2010-2026",
+  "text": "2010-2026",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ms.share": {
+  "source": "web/public/data/summary.json#missedSeason/shareNoBf",
+  "kind": "p0",
+  "value": 0.7916,
+  "text": "79%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ms.n": {
+  "source": "web/public/data/summary.json#missedSeason/n",
+  "kind": "i",
+  "value": 2313,
+  "text": "2,313",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ms.share_big": {
+  "source": "web/public/data/summary.json#missedSeason/shareNoBfBig",
+  "kind": "p0",
+  "value": 0.6667,
+  "text": "67%",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ms.n_big": {
+  "source": "web/public/data/summary.json#missedSeason/nBig",
+  "kind": "i",
+  "value": 264,
+  "text": "264",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ho.A.mae": {
+  "source": "results/evaluation.json#earlier_heldout/pooled/A/mae",
+  "kind": "f1",
+  "value": 30.846476190476192,
+  "text": "30.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ho.D.mae": {
+  "source": "results/evaluation.json#earlier_heldout/pooled/D/mae",
+  "kind": "f1",
+  "value": 25.095219047619047,
+  "text": "25.1",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ho.n": {
+  "source": "results/evaluation.json#earlier_heldout/pooled/n",
+  "kind": "i",
+  "value": 2625,
+  "text": "2,625",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.C.mae": {
+  "source": "results/evaluation.json#test_2026/C/mae",
+  "kind": "f1",
+  "value": 31.195805714285715,
+  "text": "31.2",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.A.bias": {
+  "source": "results/evaluation.json#test_2026/A/bias",
+  "kind": "+f1",
+  "value": 11.587428571428571,
+  "text": "+11.6",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.D.bias": {
+  "source": "results/evaluation.json#test_2026/D/bias",
+  "kind": "+f1",
+  "value": -3.3977257142857145,
+  "text": "-3.4",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.wl.prev_bias": {
+  "source": "results/evaluation.json#test_2026/workload_mae_bf/previous_bias",
+  "kind": "f1",
+  "value": 53.78057142857143,
+  "text": "53.8",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "t.width": {
+  "source": "results/evaluation.json#test_2026/interval80/mean_width",
+  "kind": "f1",
+  "value": 79.88274285714287,
+  "text": "79.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "ho.B.mae": {
+  "source": "results/evaluation.json#earlier_heldout/pooled/B/mae",
+  "kind": "f1",
+  "value": 24.85477714285714,
+  "text": "24.9",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dev.B.mae": {
+  "source": "results/evaluation.json#development/pooled/B/mae",
+  "kind": "f1",
+  "value": 25.047703425514964,
+  "text": "25.0",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "dev.D.mae": {
+  "source": "results/evaluation.json#development/pooled/D/mae",
+  "kind": "f1",
+  "value": 25.298842608398772,
+  "text": "25.3",
+  "docs": [
+   "docs/report/report.md"
+  ]
+ },
+ "usab.name": {
+  "source": "results/forecasts_2027.csv#pid=695243/name",
+  "kind": "s",
+  "value": "Mason Miller",
+  "text": "Mason Miller",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.k": {
+  "source": "results/forecasts_2027.csv#pid=695243/projected_k",
+  "kind": "f1",
+  "value": 94.9,
+  "text": "94.9",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.lo": {
+  "source": "results/forecasts_2027.csv#pid=695243/pi80_lo",
+  "kind": "f1",
+  "value": 50.4,
+  "text": "50.4",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.hi": {
+  "source": "results/forecasts_2027.csv#pid=695243/pi80_hi",
+  "kind": "f1",
+  "value": 122.3,
+  "text": "122.3",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.bf": {
+  "source": "results/forecasts_2027.csv#pid=695243/projected_bf",
+  "kind": "i",
+  "value": 228.0,
+  "text": "228",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.rate": {
+  "source": "results/forecasts_2027.csv#pid=695243/projected_k_rate",
+  "kind": "r1",
+  "value": 0.4157,
+  "text": "41.6",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.2026.A": {
+  "source": "results/predictions_2026_scored.csv#pid=695243/A",
+  "kind": "i",
+  "value": 104.0,
+  "text": "104",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.2026.D": {
+  "source": "results/predictions_2026_scored.csv#pid=695243/D",
+  "kind": "f1",
+  "value": 78.03,
+  "text": "78.0",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.2026.y": {
+  "source": "results/predictions_2026_scored.csv#pid=695243/y_so",
+  "kind": "i",
+  "value": 129.0,
+  "text": "129",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.2026.lo": {
+  "source": "results/predictions_2026_scored.csv#pid=695243/pi80_lo",
+  "kind": "f1",
+  "value": 33.8,
+  "text": "33.8",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ },
+ "usab.2026.hi": {
+  "source": "results/predictions_2026_scored.csv#pid=695243/pi80_hi",
+  "kind": "f1",
+  "value": 105.1,
+  "text": "105.1",
+  "docs": [
+   "docs/usability/test_script.md"
+  ]
+ }
+}

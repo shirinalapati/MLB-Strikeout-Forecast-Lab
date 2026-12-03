@@ -157,6 +157,7 @@ export interface Summary {
   byRole: GroupRow[];
   byExperience: GroupRow[];
   byOutcome: GroupRow[];
+  largestMisses: { n: number; minAbsMiss: number; roleChange: number; didNotPitch: number; sameRole: number; workloadLarger: number; under: number; underCareerBelow1000: number; over: number; overCareer1000Plus: number; played: number; playedRoleChange: number };
   heldout: {
     pooled: { n: number; A: ErrorStats; B: ErrorStats; C: ErrorStats; D: ErrorStats; interval80: { rows: number; coverage: number; mean_width: number; below: number; above: number } };
     bySeason: Record<string, { n: number; A: ErrorStats; B: ErrorStats; C: ErrorStats; D: ErrorStats }>;

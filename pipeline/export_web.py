@@ -91,6 +91,30 @@ def workload_scale(st: pd.DataFrame) -> dict:
             "relieverQ": [float(rp["bf"].quantile(0.25)), float(rp["bf"].quantile(0.75))]}
 
 
+# Production address of the web app (verified signed-out after the first deployment on 2026-12-02).
+APP_URL = "https://mlb-strikeout-forecast-lab.vercel.app/"
+LARGEST_N = 50  # how many of the largest 2026 misses are summarized (the app lists the top 15)
+
+
+def largest_misses(s: pd.DataFrame, n: int = LARGEST_N) -> dict:
+    """Role changes and non-pitchers among the n largest absolute model misses in 2026.
+    A role change: the pitcher pitched in 2026 and his 2026 role (same rule) differs from his preseason role."""
+    s = s.assign(abs_miss=s["miss"].abs()).sort_values(["abs_miss", "name"], ascending=[False, True])
+    top = s.head(n)
+    played = s["target_status"] == "played"
+    changed = played & s["actual_role"].notna() & (s["actual_role"] != s["role"])
+    t_played = top["target_status"] == "played"
+    t_changed = changed.loc[top.index]
+    rate_part = top["miss_rate_part"].fillna(0).abs()
+    return {"n": int(len(top)), "minAbsMiss": float(top["abs_miss"].min()),
+            "roleChange": int(t_changed.sum()), "didNotPitch": int((~t_played).sum()),
+            "sameRole": int((t_played & ~t_changed).sum()),
+            "workloadLarger": int((top["miss_workload_part"].abs() > rate_part).sum()),
+            "under": int((top["miss"] > 0).sum()), "underCareerBelow1000": int(((top["miss"] > 0) & (top["career_bf_before"] < 1000)).sum()),
+            "over": int((top["miss"] < 0).sum()), "overCareer1000Plus": int(((top["miss"] < 0) & (top["career_bf_before"] >= 1000)).sum()),
+            "played": int(played.sum()), "playedRoleChange": int(changed.sum())}
+
+
 def main() -> None:
     full = pd.read_csv(C.DATA_PRIVATE / "pitcher_seasons_full.csv", dtype={"pid": str}, low_memory=False)
     st = pd.read_csv(C.DATA_PRIVATE / "season_table.csv", dtype={"pid": str}, low_memory=False)
@@ -150,6 +174,7 @@ def main() -> None:
         "byRole": t["by_role"], "byExperience": t["by_experience"],
         # Descriptive split by what happened in 2026 (known only after the season), same bootstrap seed as the protocol.
         "byOutcome": by_group(s, "target_status"),
+        "largestMisses": largest_misses(s),
         "heldout": {"pooled": {k: ev["earlier_heldout"]["pooled"][k] for k in ["n", "A", "B", "C", "D", "interval80"]},
                     "bySeason": {y: {k: v[k] for k in ["n", "A", "B", "C", "D"]} for y, v in ev["earlier_heldout"]["by_season"].items()}},
         "development": {"pooled": {k: ev["development"]["pooled"][k] for k in ["n", "A", "B", "C", "D"]},
@@ -175,6 +200,7 @@ def main() -> None:
         "lastCompletedSeason": C.LAST_COMPLETED_SEASON, "forecastSeason": C.FORECAST_SEASON,
         "eligibilityBf": C.ELIGIBILITY_BF,
         "bootstrapResamples": C.BOOTSTRAP_RESAMPLES, "bootstrapSeed": C.BOOTSTRAP_SEED,
+        "appUrl": APP_URL,
         "pool2027": int((full["target_season"] == C.FORECAST_SEASON).sum()),
         "rows": audit["rows"],
         "links": {"repo": "https://github.com/shirinalapati/MLB-Strikeout-Forecast-Lab",
