@@ -1,6 +1,6 @@
 // Presentation mode: six screens, arrow keys / buttons, progress, exit, direct links (#/present/3),
 // refresh-safe. N toggles speaker notes. No audience interaction is required.
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import type { Data } from "../data";
 import { go, parseHash } from "../router";
 import { longDate } from "../format";
@@ -17,7 +17,8 @@ export function Present({ data, n }: { data: Data; n: number }) {
     if (String(i) !== String(n)) go(`/present/${i}`);
   }, [i, n]);
 
-  useEffect(() => {
+  // A layout effect attaches the keys in the same commit that shows the slide, so no key press is lost on load.
+  useLayoutEffect(() => {
     // Read the current slide from the URL at key time, so fast key presses never act on a stale slide number.
     const current = () => {
       const v = Number(parseHash(window.location.hash)[1] ?? 1);
