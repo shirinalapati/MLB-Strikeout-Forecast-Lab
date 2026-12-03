@@ -152,4 +152,9 @@ Features are standardized using training rows only. Missing history is encoded a
 
 ## Changes after this commit
 
-None yet.
+1. **2026-12-02, after the 2026 predictions were frozen (commit 7f653b9), before any reporting:**
+   `pipeline/backtest.py` and `pipeline/score.py` now read the player key `pid` as text
+   (`dtype={"pid": str}`). Without it, pandas read the numeric MLBAM keys as integers, and the
+   scoring script's name lookups (which use text keys) reported Justin Steele as outside the pool.
+   This changed no prediction, metric or row: the frozen file `results/frozen/2026/predictions_2026.csv`
+   is byte-identical to the committed version, and the models never use `pid` as a feature.

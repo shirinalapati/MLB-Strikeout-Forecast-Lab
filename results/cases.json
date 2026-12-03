@@ -1,0 +1,151 @@
+{
+ "presentation": {
+  "starter": {
+   "rule": "2026 starter (preseason role, actual BF > 0) whose |D - actual| is closest to the starter median absolute error (35.8 K); ties go to more actual BF",
+   "pid": "663568",
+   "name": "Stephen Kolek",
+   "role_median_abs_error": 35.81999999999999,
+   "abs_error": 35.81999999999999
+  },
+  "reliever": {
+   "rule": "2026 reliever (preseason role, actual BF > 0) whose |D - actual| is closest to the reliever median absolute error (18.1 K); ties go to more actual BF",
+   "pid": "668984",
+   "name": "Casey Legumina",
+   "role_median_abs_error": 18.11,
+   "abs_error": 18.11
+  }
+ },
+ "data_checks": {
+  "long_career": {
+   "rule": "2027 eligible pitcher with the most career BF",
+   "pid": "434378",
+   "name": "Justin Verlander",
+   "target_season": 2027,
+   "career_bf_before": 14646,
+   "eligible": true,
+   "role": "starter",
+   "role_source": "T-1",
+   "baseline_fallback": false,
+   "bf_lag1": 39,
+   "bf_lag2": 662,
+   "target_status": "future"
+  },
+  "pure_reliever": {
+   "rule": "2027 eligible reliever with no starts in 2024-2026 and the most career BF",
+   "pid": "445926",
+   "name": "Jesse Chavez",
+   "target_season": 2027,
+   "career_bf_before": 4878,
+   "eligible": true,
+   "role": "reliever",
+   "role_source": "T-2 (no batters faced in T-1)",
+   "baseline_fallback": true,
+   "bf_lag1": 0,
+   "bf_lag2": 43,
+   "target_status": "future"
+  },
+  "boundary_included": {
+   "rule": "most recent pool pitcher with exactly 100 career BF before the target season",
+   "pid": "682052",
+   "name": "Jacob Lopez",
+   "target_season": 2025,
+   "career_bf_before": 100,
+   "eligible": true,
+   "role": "mixed",
+   "role_source": "T-1",
+   "baseline_fallback": false,
+   "bf_lag1": 46,
+   "bf_lag2": 54,
+   "target_status": "played"
+  },
+  "boundary_excluded": {
+   "rule": "most recent pool pitcher with exactly 99 career BF before the target season",
+   "pid": "693308",
+   "name": "Nick Frasso",
+   "target_season": 2027,
+   "career_bf_before": 99,
+   "eligible": false,
+   "role": "reliever",
+   "role_source": "T-1",
+   "baseline_fallback": false,
+   "bf_lag1": 99,
+   "bf_lag2": 0,
+   "target_status": "future"
+  },
+  "missed_previous_season": {
+   "rule": "2027 eligible pitcher with no 2026 BF and the most 2025 BF (baseline and role fall back to 2025)",
+   "pid": "621244",
+   "name": "Jose Berrios",
+   "target_season": 2027,
+   "career_bf_before": 6607,
+   "eligible": true,
+   "role": "starter",
+   "role_source": "T-2 (no batters faced in T-1)",
+   "baseline_fallback": true,
+   "bf_lag1": 0,
+   "bf_lag2": 698,
+   "target_status": "future"
+  }
+ },
+ "justin_steele": {
+  "lookup": "Chadwick register: first name Justin, last name Steele, born 1995",
+  "mlbam_id": 657006,
+  "recent_seasons": [
+   {
+    "season": 2021,
+    "g": 20,
+    "gs": 9,
+    "bf": 248,
+    "so": 59
+   },
+   {
+    "season": 2022,
+    "g": 24,
+    "gs": 24,
+    "bf": 512,
+    "so": 126
+   },
+   {
+    "season": 2023,
+    "g": 30,
+    "gs": 30,
+    "bf": 716,
+    "so": 176
+   },
+   {
+    "season": 2024,
+    "g": 24,
+    "gs": 24,
+    "bf": 555,
+    "so": 135
+   },
+   {
+    "season": 2025,
+    "g": 4,
+    "gs": 4,
+    "bf": 92,
+    "so": 21
+   }
+  ],
+  "status": {
+   "2026": {
+    "in_pool": true,
+    "career_bf_before": 2123.0,
+    "eligible": true,
+    "role": "starter",
+    "role_source": "T-1",
+    "baseline_fallback": false,
+    "target_status": "verified_zero"
+   },
+   "2027": {
+    "in_pool": true,
+    "career_bf_before": 2123.0,
+    "eligible": true,
+    "role": "starter",
+    "role_source": "T-2 (no batters faced in T-1)",
+    "baseline_fallback": true,
+    "target_status": "future"
+   }
+  }
+ }
+}

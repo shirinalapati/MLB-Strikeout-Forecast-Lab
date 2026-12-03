@@ -1,0 +1,1582 @@
+{
+ "run_id": "02a2a13748d5",
+ "frozen_file": "results/frozen/2026/predictions_2026.csv",
+ "variants": {
+  "A": "Baseline: previous-season strikeouts",
+  "B": "New workload x previous rate",
+  "C": "Previous workload x new rate",
+  "D": "Full model: new workload x new rate"
+ },
+ "test_2026": {
+  "n": 875,
+  "n_played": 576,
+  "n_verified_zero": 299,
+  "actual_mean_k": 39.384,
+  "A": {
+   "mae": 30.773714285714284,
+   "median_ae": 22.0,
+   "bias": 11.587428571428571,
+   "rmse": 42.939066461340644
+  },
+  "A0": {
+   "mae": 27.189714285714285,
+   "median_ae": 18.0,
+   "bias": 5.992,
+   "rmse": 41.06386663305275
+  },
+  "B": {
+   "mae": 24.87121142857143,
+   "median_ae": 15.17,
+   "bias": -3.2775885714285717,
+   "rmse": 38.741153830446066
+  },
+  "C": {
+   "mae": 31.195805714285715,
+   "median_ae": 23.1,
+   "bias": 11.76954285714286,
+   "rmse": 43.13251002864809
+  },
+  "D": {
+   "mae": 25.161360000000002,
+   "median_ae": 15.629999999999995,
+   "bias": -3.3977257142857145,
+   "rmse": 39.030569155104935
+  },
+  "workload_mae_bf": {
+   "model": 109.33237714285713,
+   "previous_season": 134.27657142857143,
+   "model_bias": -16.62152,
+   "previous_bias": 53.78057142857143
+  },
+  "rate_error": {
+   "rows_with_bf": 576,
+   "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+   "model_bf_weighted_mae": 0.03216370661626197,
+   "previous_bf_weighted_mae": 0.03852531416922561,
+   "model_median_ae": 0.03254,
+   "previous_median_ae": 0.03865000000000002
+  },
+  "interval80": {
+   "rows": 875,
+   "coverage": 0.8045714285714286,
+   "mean_width": 79.88274285714287,
+   "below": 0.10742857142857143,
+   "above": 0.088
+  },
+  "unresolved_rows_excluded": 0,
+  "paired_vs_A": {
+   "n": 875,
+   "mean_improvement_k": 5.612354285714285,
+   "bootstrap95": [
+    4.262873999999999,
+    6.977215714285712
+   ],
+   "median_difference_k": 4.62,
+   "model_closer": 571,
+   "ties": 8,
+   "baseline_closer": 296,
+   "definition": "d = |A - actual| - |D - actual| in strikeouts; positive means the full model was closer",
+   "wilcoxon_wilcox": {
+    "statistic": 120981.5,
+    "p_value": 8.624031681757143e-20,
+    "z": -9.105032872301667,
+    "n_used": 867
+   },
+   "wilcoxon_pratt": {
+    "statistic": 123349.5,
+    "p_value": 7.002159540913452e-20,
+    "z": -9.127620121131326,
+    "n_used": 875
+   },
+   "rank_biserial": 0.35695682447552074,
+   "sign_test_p": 6.292609338765589e-21,
+   "note": "The Wilcoxon signed-rank test asks whether the paired differences are distributed symmetrically around zero; it is not a test of the mean. The mean improvement and its bootstrap interval answer the 'how many strikeouts' question."
+  },
+  "paired_vs_A0_literal_zero": {
+   "n": 875,
+   "mean_improvement_k": 2.0283542857142858,
+   "bootstrap95": [
+    1.1806457142857145,
+    2.887237714285714
+   ],
+   "median_difference_k": 0.7200000000000002,
+   "model_closer": 461,
+   "ties": 79,
+   "baseline_closer": 335,
+   "definition": "d = |A0 - actual| - |D - actual| in strikeouts; positive means the full model was closer",
+   "wilcoxon_wilcox": {
+    "statistic": 124196.0,
+    "p_value": 1.1439303236721353e-07,
+    "z": -5.3022356692706065,
+    "n_used": 796
+   },
+   "wilcoxon_pratt": {
+    "statistic": 150661.0,
+    "p_value": 1.375240941759911e-07,
+    "z": -5.268525295260327,
+    "n_used": 875
+   },
+   "rank_biserial": 0.2169378889428321,
+   "sign_test_p": 9.02828275713597e-06,
+   "note": "The Wilcoxon signed-rank test asks whether the paired differences are distributed symmetrically around zero; it is not a test of the mean. The mean improvement and its bootstrap interval answer the 'how many strikeouts' question."
+  },
+  "fallback_rows": 173,
+  "by_role": [
+   {
+    "role": "mixed",
+    "n": 72,
+    "mae_A": 31.59722222222222,
+    "mae_D": 29.88791666666667,
+    "mae_B": 29.760416666666668,
+    "mae_C": 32.33833333333334,
+    "mean_improvement": 1.7093055555555554,
+    "improvement_ci95": [
+     -2.4561215277777775,
+     5.946170138888886
+    ],
+    "median_ae_D": 18.385,
+    "bias_D": -17.21236111111111,
+    "workload_mae_model": 133.65611111111113,
+    "workload_mae_previous": 150.43055555555554,
+    "verified_zero": 23,
+    "small_group": false
+   },
+   {
+    "role": "opener",
+    "n": 4,
+    "mae_A": 27.5,
+    "mae_D": 13.700000000000001,
+    "mae_B": 13.83,
+    "mae_C": 26.472500000000004,
+    "mean_improvement": 13.799999999999999,
+    "improvement_ci95": [
+     -2.422500000000003,
+     33.4625
+    ],
+    "median_ae_D": 10.760000000000002,
+    "bias_D": 9.475,
+    "workload_mae_model": 62.190000000000005,
+    "workload_mae_previous": 121.5,
+    "verified_zero": 1,
+    "small_group": true
+   },
+   {
+    "role": "reliever",
+    "n": 541,
+    "mae_A": 21.86506469500924,
+    "mae_D": 16.391719038817005,
+    "mae_B": 16.22338262476895,
+    "mae_C": 22.128354898336415,
+    "mean_improvement": 5.473345656192236,
+    "improvement_ci95": [
+     4.208482902033272,
+     6.778249999999999
+    ],
+    "median_ae_D": 10.75,
+    "bias_D": -2.2032162661737518,
+    "workload_mae_model": 69.0813493530499,
+    "workload_mae_previous": 93.43253234750462,
+    "verified_zero": 218,
+    "small_group": false
+   },
+   {
+    "role": "starter",
+    "n": 258,
+    "mae_A": 49.275193798449614,
+    "mae_D": 42.40906976744186,
+    "mae_B": 41.81158914728682,
+    "mae_C": 49.963720930232554,
+    "mean_improvement": 6.866124031007752,
+    "improvement_ci95": [
+     3.4871676356589147,
+     10.39431589147287
+    ],
+    "median_ae_D": 33.11,
+    "bias_D": -2.246821705426357,
+    "workload_mae_model": 187.6775968992248,
+    "workload_mae_previous": 215.6124031007752,
+    "verified_zero": 57,
+    "small_group": false
+   }
+  ],
+  "by_experience": [
+   {
+    "experience_band": "1,000-2,999 BF",
+    "n": 256,
+    "mae_A": 32.34375,
+    "mae_D": 25.539375,
+    "mae_B": 25.108476562499998,
+    "mae_C": 32.575,
+    "mean_improvement": 6.804375,
+    "improvement_ci95": [
+     4.368676757812499,
+     9.422936523437501
+    ],
+    "median_ae_D": 15.910000000000002,
+    "bias_D": 0.4668749999999995,
+    "workload_mae_model": 108.82375000000002,
+    "workload_mae_previous": 136.2734375,
+    "verified_zero": 75,
+    "small_group": false
+   },
+   {
+    "experience_band": "100-299 BF",
+    "n": 176,
+    "mae_A": 25.5625,
+    "mae_D": 25.365170454545456,
+    "mae_B": 24.954204545454548,
+    "mae_C": 26.458125,
+    "mean_improvement": 0.19732954545454573,
+    "improvement_ci95": [
+     -1.3417627840909083,
+     1.7467684659090903
+    ],
+    "median_ae_D": 13.7,
+    "bias_D": -16.774147727272727,
+    "workload_mae_model": 105.43125,
+    "workload_mae_previous": 110.11363636363636,
+    "verified_zero": 64,
+    "small_group": false
+   },
+   {
+    "experience_band": "3,000+ BF",
+    "n": 116,
+    "mae_A": 42.525862068965516,
+    "mae_D": 31.678965517241377,
+    "mae_B": 31.437758620689653,
+    "mae_C": 42.80870689655172,
+    "mean_improvement": 10.846896551724134,
+    "improvement_ci95": [
+     5.894068965517239,
+     15.83960344827586
+    ],
+    "median_ae_D": 19.545,
+    "bias_D": 8.029310344827586,
+    "workload_mae_model": 147.7004310344828,
+    "workload_mae_previous": 194.98275862068965,
+    "verified_zero": 41,
+    "small_group": false
+   },
+   {
+    "experience_band": "300-999 BF",
+    "n": 327,
+    "mae_A": 28.180428134556575,
+    "mae_D": 22.443669724770643,
+    "mae_B": 22.31137614678899,
+    "mae_C": 28.546452599388374,
+    "mean_improvement": 5.736758409785933,
+    "improvement_ci95": [
+     3.58338990825688,
+     7.892429663608562
+    ],
+    "median_ae_D": 14.49,
+    "bias_D": -3.277308868501529,
+    "workload_mae_model": 98.21957186544343,
+    "workload_mae_previous": 124.18348623853211,
+    "verified_zero": 119,
+    "small_group": false
+   }
+  ]
+ },
+ "earlier_heldout": {
+  "pooled": {
+   "n": 2625,
+   "n_played": 1687,
+   "n_verified_zero": 938,
+   "actual_mean_k": 39.16419047619048,
+   "A": {
+    "mae": 30.846476190476192,
+    "median_ae": 21.0,
+    "bias": 12.717714285714285,
+    "rmse": 43.48681683102637
+   },
+   "A0": {
+    "mae": 27.016761904761903,
+    "median_ae": 17.0,
+    "bias": 7.0556190476190475,
+    "rmse": 41.504335975436405
+   },
+   "B": {
+    "mae": 24.85477714285714,
+    "median_ae": 14.270000000000003,
+    "bias": -2.2789142857142854,
+    "rmse": 38.73952698533655
+   },
+   "C": {
+    "mae": 31.183546666666665,
+    "median_ae": 21.81,
+    "bias": 13.065786666666668,
+    "rmse": 43.57611953833255
+   },
+   "D": {
+    "mae": 25.095219047619047,
+    "median_ae": 14.39,
+    "bias": -2.304453333333334,
+    "rmse": 38.884847143965004
+   },
+   "workload_mae_bf": {
+    "model": 108.5835619047619,
+    "previous_season": 135.29219047619048,
+    "model_bias": -10.777580952380953,
+    "previous_bias": 59.49028571428571
+   },
+   "rate_error": {
+    "rows_with_bf": 1687,
+    "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+    "model_bf_weighted_mae": 0.029659543471572663,
+    "previous_bf_weighted_mae": 0.03637442790077933,
+    "model_median_ae": 0.02970999999999996,
+    "previous_median_ae": 0.03589999999999999
+   },
+   "interval80": {
+    "rows": 2625,
+    "coverage": 0.7893333333333333,
+    "mean_width": 79.07794285714286,
+    "below": 0.11428571428571428,
+    "above": 0.09638095238095239
+   }
+  },
+  "by_season": {
+   "2023": {
+    "n": 890,
+    "n_played": 556,
+    "n_verified_zero": 334,
+    "actual_mean_k": 38.76179775280899,
+    "A": {
+     "mae": 29.841573033707864,
+     "median_ae": 21.0,
+     "bias": 11.769662921348315,
+     "rmse": 41.81396734547607
+    },
+    "A0": {
+     "mae": 25.457303370786516,
+     "median_ae": 15.0,
+     "bias": 6.165168539325843,
+     "rmse": 39.346530192664346
+    },
+    "B": {
+     "mae": 23.897337078651688,
+     "median_ae": 13.96,
+     "bias": -2.9079662921348315,
+     "rmse": 37.21596292308094
+    },
+    "C": {
+     "mae": 30.414831460674158,
+     "median_ae": 21.184999999999995,
+     "bias": 12.385707865168538,
+     "rmse": 42.33208680225566
+    },
+    "D": {
+     "mae": 24.327797752808987,
+     "median_ae": 13.83,
+     "bias": -2.7180224719101123,
+     "rmse": 37.63497546136477
+    },
+    "workload_mae_bf": {
+     "model": 104.5670786516854,
+     "previous_season": 131.98314606741573,
+     "model_bias": -10.289685393258427,
+     "previous_bias": 59.02134831460674
+    },
+    "rate_error": {
+     "rows_with_bf": 556,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.02943037136997374,
+     "previous_bf_weighted_mae": 0.035618914549499295,
+     "model_median_ae": 0.028695,
+     "previous_median_ae": 0.032850000000000004
+    },
+    "interval80": {
+     "rows": 890,
+     "coverage": 0.7921348314606742,
+     "mean_width": 78.08280898876406,
+     "below": 0.11348314606741573,
+     "above": 0.09438202247191012
+    }
+   },
+   "2024": {
+    "n": 872,
+    "n_played": 567,
+    "n_verified_zero": 305,
+    "actual_mean_k": 39.428899082568805,
+    "A": {
+     "mae": 31.125,
+     "median_ae": 21.0,
+     "bias": 12.762614678899082,
+     "rmse": 44.54802325745542
+    },
+    "A0": {
+     "mae": 27.568807339449542,
+     "median_ae": 17.0,
+     "bias": 7.6880733944954125,
+     "rmse": 42.79238335725758
+    },
+    "B": {
+     "mae": 25.397878440366974,
+     "median_ae": 14.115000000000002,
+     "bias": -2.0131536697247707,
+     "rmse": 39.93224259016536
+    },
+    "C": {
+     "mae": 31.44866972477064,
+     "median_ae": 22.04,
+     "bias": 13.103119266055046,
+     "rmse": 44.590249255523624
+    },
+    "D": {
+     "mae": 25.4836123853211,
+     "median_ae": 14.215,
+     "bias": -2.106892201834863,
+     "rmse": 39.991703946173
+    },
+    "workload_mae_bf": {
+     "model": 109.79088302752292,
+     "previous_season": 135.0756880733945,
+     "model_bias": -10.584575688073395,
+     "previous_bias": 59.02981651376147
+    },
+    "rate_error": {
+     "rows_with_bf": 567,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.02957155782524838,
+     "previous_bf_weighted_mae": 0.0371042862729243,
+     "model_median_ae": 0.029090000000000032,
+     "previous_median_ae": 0.03739999999999999
+    },
+    "interval80": {
+     "rows": 872,
+     "coverage": 0.7729357798165137,
+     "mean_width": 78.40286697247707,
+     "below": 0.1158256880733945,
+     "above": 0.11123853211009174
+    }
+   },
+   "2025": {
+    "n": 863,
+    "n_played": 564,
+    "n_verified_zero": 299,
+    "actual_mean_k": 39.3117033603708,
+    "A": {
+     "mae": 31.60139049826188,
+     "median_ae": 21.0,
+     "bias": 13.650057937427578,
+     "rmse": 44.08929104859839
+    },
+    "A0": {
+     "mae": 28.06720741599073,
+     "median_ae": 17.0,
+     "bias": 7.334878331402086,
+     "rmse": 42.341682494645916
+    },
+    "B": {
+     "mae": 25.293406720741597,
+     "median_ae": 14.419999999999987,
+     "bias": -1.898713789107764,
+     "rmse": 39.05487081400932
+    },
+    "C": {
+     "mae": 31.70842410196987,
+     "median_ae": 22.099999999999994,
+     "bias": 13.729420625724218,
+     "rmse": 43.80353711835147
+    },
+    "D": {
+     "mae": 25.49420625724218,
+     "median_ae": 15.030000000000001,
+     "bias": -2.0775666280417147,
+     "rmse": 39.018559433957506
+    },
+    "workload_mae_bf": {
+     "model": 111.50579374275782,
+     "previous_season": 138.92352259559675,
+     "model_bias": -11.475758980301274,
+     "previous_bias": 60.439165701042874
+    },
+    "rate_error": {
+     "rows_with_bf": 564,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.029974150229774857,
+     "previous_bf_weighted_mae": 0.03639408734750554,
+     "model_median_ae": 0.030780000000000016,
+     "previous_median_ae": 0.036449999999999996
+    },
+    "interval80": {
+     "rows": 863,
+     "coverage": 0.8030127462340672,
+     "mean_width": 80.78632676709155,
+     "below": 0.11355735805330243,
+     "above": 0.08342989571263036
+    }
+   }
+  },
+  "paired_vs_A_pooled": {
+   "n": 2625,
+   "mean_improvement_k": 5.751257142857143,
+   "bootstrap95": [
+    5.0133456190476196,
+    6.484979904761905
+   ],
+   "median_difference_k": 4.22999999999999,
+   "model_closer": 1725,
+   "ties": 21,
+   "baseline_closer": 879,
+   "definition": "d = |A - actual| - |D - actual| in strikeouts; positive means the full model was closer",
+   "wilcoxon_wilcox": {
+    "statistic": 1072572.0,
+    "p_value": 2.4678791951765894e-59,
+    "z": -16.243884933769635,
+    "n_used": 2604
+   },
+   "wilcoxon_pratt": {
+    "statistic": 1091031.0,
+    "p_value": 1.4112778063710116e-59,
+    "z": -16.278124737287072,
+    "n_used": 2625
+   },
+   "rank_biserial": 0.3675331912221269,
+   "sign_test_p": 1.1149893546675343e-62,
+   "note": "The Wilcoxon signed-rank test asks whether the paired differences are distributed symmetrically around zero; it is not a test of the mean. The mean improvement and its bootstrap interval answer the 'how many strikeouts' question."
+  }
+ },
+ "development": {
+  "pooled": {
+   "n": 8787,
+   "n_played": 5894,
+   "n_verified_zero": 2893,
+   "actual_mean_k": 44.350973028337314,
+   "A": {
+    "mae": 29.516330943439172,
+    "median_ae": 20.0,
+    "bias": 8.224194833276432,
+    "rmse": 42.24895461880868
+   },
+   "A0": {
+    "mae": 26.17195857516786,
+    "median_ae": 16.0,
+    "bias": 3.33617844543075,
+    "rmse": 40.18202155239739
+   },
+   "B": {
+    "mae": 25.047703425514964,
+    "median_ae": 14.870000000000001,
+    "bias": -5.803356094230113,
+    "rmse": 39.362148524187496
+   },
+   "C": {
+    "mae": 29.92874815067714,
+    "median_ae": 20.960000000000008,
+    "bias": 8.280916126095368,
+    "rmse": 42.149380421696065
+   },
+   "D": {
+    "mae": 25.298842608398772,
+    "median_ae": 15.119999999999997,
+    "bias": -6.0982599294412205,
+    "rmse": 39.49080450910245
+   },
+   "workload_mae_bf": {
+    "model": 117.34446796403778,
+    "previous_season": 142.75566177307385,
+    "model_bias": -23.69699100944577,
+    "previous_bias": 50.058267895755094
+   },
+   "rate_error": {
+    "rows_with_bf": 5894,
+    "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+    "model_bf_weighted_mae": 0.029652439812912657,
+    "previous_bf_weighted_mae": 0.035331331785250164,
+    "model_median_ae": 0.029300000000000007,
+    "previous_median_ae": 0.0343
+   },
+   "interval80": {
+    "rows": 8079,
+    "coverage": 0.7544250526055205,
+    "mean_width": 70.08497338779551,
+    "below": 0.1040970417130833,
+    "above": 0.1414779056813962
+   }
+  },
+  "by_season": {
+   "2010": {
+    "n": 708,
+    "n_played": 458,
+    "n_verified_zero": 250,
+    "actual_mean_k": 42.440677966101696,
+    "A": {
+     "mae": 25.747175141242938,
+     "median_ae": 17.0,
+     "bias": 8.936440677966102,
+     "rmse": 36.522011782386365
+    },
+    "A0": {
+     "mae": 22.639830508474578,
+     "median_ae": 13.0,
+     "bias": 4.22457627118644,
+     "rmse": 34.7626130424156
+    },
+    "B": {
+     "mae": 21.228135593220337,
+     "median_ae": 12.740000000000004,
+     "bias": -4.046525423728814,
+     "rmse": 33.49410132738022
+    },
+    "C": {
+     "mae": 26.467683615819208,
+     "median_ae": 18.150000000000002,
+     "bias": 9.021610169491526,
+     "rmse": 36.40736908939314
+    },
+    "D": {
+     "mae": 21.51244350282486,
+     "median_ae": 13.305000000000001,
+     "bias": -4.321031073446328,
+     "rmse": 33.60010037271462
+    },
+    "workload_mae_bf": {
+     "model": 114.0004802259887,
+     "previous_season": 146.15677966101694,
+     "model_bias": -17.61104519774011,
+     "previous_bias": 62.21892655367232
+    },
+    "rate_error": {
+     "rows_with_bf": 458,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.026085435480485485,
+     "previous_bf_weighted_mae": 0.028407883592004045,
+     "model_median_ae": 0.023694999999999994,
+     "previous_median_ae": 0.02819999999999999
+    }
+   },
+   "2011": {
+    "n": 696,
+    "n_played": 454,
+    "n_verified_zero": 242,
+    "actual_mean_k": 42.45545977011494,
+    "A": {
+     "mae": 26.528735632183906,
+     "median_ae": 18.0,
+     "bias": 10.844827586206897,
+     "rmse": 37.35923772881563
+    },
+    "A0": {
+     "mae": 23.24137931034483,
+     "median_ae": 14.0,
+     "bias": 5.933908045977011,
+     "rmse": 35.82167679960881
+    },
+    "B": {
+     "mae": 21.40810344827586,
+     "median_ae": 12.645,
+     "bias": -1.4936206896551727,
+     "rmse": 33.49080026792741
+    },
+    "C": {
+     "mae": 26.83323275862069,
+     "median_ae": 18.689999999999998,
+     "bias": 10.971221264367816,
+     "rmse": 37.12242160441399
+    },
+    "D": {
+     "mae": 21.634439655172415,
+     "median_ae": 13.510000000000002,
+     "bias": -1.775359195402299,
+     "rmse": 33.34951804137436
+    },
+    "workload_mae_bf": {
+     "model": 114.83747126436782,
+     "previous_season": 143.66954022988506,
+     "model_bias": -9.164913793103448,
+     "previous_bias": 64.98563218390805
+    },
+    "rate_error": {
+     "rows_with_bf": 454,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.02560873054057271,
+     "previous_bf_weighted_mae": 0.03117933682898257,
+     "model_median_ae": 0.025894999999999987,
+     "previous_median_ae": 0.03040000000000001
+    },
+    "interval80": {
+     "rows": 696,
+     "coverage": 0.7528735632183908,
+     "mean_width": 53.99942528735633,
+     "below": 0.10632183908045977,
+     "above": 0.14080459770114942
+    }
+   },
+   "2012": {
+    "n": 685,
+    "n_played": 462,
+    "n_verified_zero": 223,
+    "actual_mean_k": 44.93576642335766,
+    "A": {
+     "mae": 29.024817518248174,
+     "median_ae": 19.0,
+     "bias": 9.386861313868613,
+     "rmse": 41.426603815056275
+    },
+    "A0": {
+     "mae": 26.096350364963502,
+     "median_ae": 16.0,
+     "bias": 4.449635036496351,
+     "rmse": 40.60024091115465
+    },
+    "B": {
+     "mae": 24.903445255474452,
+     "median_ae": 15.23,
+     "bias": -2.6635036496350364,
+     "rmse": 39.11286608933981
+    },
+    "C": {
+     "mae": 29.23846715328467,
+     "median_ae": 20.6,
+     "bias": 9.78897810218978,
+     "rmse": 41.24046880552245
+    },
+    "D": {
+     "mae": 24.877781021897807,
+     "median_ae": 14.840000000000003,
+     "bias": -2.621956204379562,
+     "rmse": 38.95559944196998
+    },
+    "workload_mae_bf": {
+     "model": 124.50426277372263,
+     "previous_season": 153.5065693430657,
+     "model_bias": -2.928905109489053,
+     "previous_bias": 67.77518248175183
+    },
+    "rate_error": {
+     "rows_with_bf": 462,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.0290499195185197,
+     "previous_bf_weighted_mae": 0.03169231552325768,
+     "model_median_ae": 0.027484999999999996,
+     "previous_median_ae": 0.03115000000000001
+    },
+    "interval80": {
+     "rows": 685,
+     "coverage": 0.7372262773722628,
+     "mean_width": 61.58715328467153,
+     "below": 0.13138686131386862,
+     "above": 0.13138686131386862
+    }
+   },
+   "2013": {
+    "n": 694,
+    "n_played": 469,
+    "n_verified_zero": 225,
+    "actual_mean_k": 45.01008645533141,
+    "A": {
+     "mae": 27.57348703170029,
+     "median_ae": 19.0,
+     "bias": 10.746397694524497,
+     "rmse": 38.96821286424171
+    },
+    "A0": {
+     "mae": 24.44956772334294,
+     "median_ae": 16.5,
+     "bias": 6.527377521613833,
+     "rmse": 36.65856167516968
+    },
+    "B": {
+     "mae": 23.17537463976945,
+     "median_ae": 15.790000000000001,
+     "bias": -2.140965417867435,
+     "rmse": 35.029916051682115
+    },
+    "C": {
+     "mae": 27.98525936599424,
+     "median_ae": 20.16,
+     "bias": 10.573818443804035,
+     "rmse": 38.941103616417365
+    },
+    "D": {
+     "mae": 23.495389048991353,
+     "median_ae": 15.77,
+     "bias": -2.695014409221902,
+     "rmse": 35.34727884312783
+    },
+    "workload_mae_bf": {
+     "model": 116.4798414985591,
+     "previous_season": 141.0907780979827,
+     "model_bias": -11.756412103746396,
+     "previous_bias": 59.73919308357349
+    },
+    "rate_error": {
+     "rows_with_bf": 469,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.0281534269029682,
+     "previous_bf_weighted_mae": 0.03423801988142469,
+     "model_median_ae": 0.030439999999999995,
+     "previous_median_ae": 0.0338
+    },
+    "interval80": {
+     "rows": 694,
+     "coverage": 0.7651296829971181,
+     "mean_width": 72.05259365994236,
+     "below": 0.10951008645533142,
+     "above": 0.12536023054755044
+    }
+   },
+   "2014": {
+    "n": 717,
+    "n_played": 474,
+    "n_verified_zero": 243,
+    "actual_mean_k": 45.20502092050209,
+    "A": {
+     "mae": 28.89539748953975,
+     "median_ae": 18.0,
+     "bias": 9.238493723849372,
+     "rmse": 42.71677018071761
+    },
+    "A0": {
+     "mae": 25.792189679218968,
+     "median_ae": 15.0,
+     "bias": 5.100418410041841,
+     "rmse": 41.54195002973935
+    },
+    "B": {
+     "mae": 24.308619246861923,
+     "median_ae": 12.5,
+     "bias": -3.4582984658298463,
+     "rmse": 40.34817858938829
+    },
+    "C": {
+     "mae": 29.303068340306837,
+     "median_ae": 19.61,
+     "bias": 9.487810320781032,
+     "rmse": 42.543331232486295
+    },
+    "D": {
+     "mae": 24.504490934449095,
+     "median_ae": 13.120000000000001,
+     "bias": -3.602900976290097,
+     "rmse": 40.295315179106645
+    },
+    "workload_mae_bf": {
+     "model": 116.7418828451883,
+     "previous_season": 141.96931659693166,
+     "model_bias": -12.904309623430962,
+     "previous_bias": 56.99023709902371
+    },
+    "rate_error": {
+     "rows_with_bf": 474,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.03012951926116035,
+     "previous_bf_weighted_mae": 0.03547681264776161,
+     "model_median_ae": 0.030639999999999987,
+     "previous_median_ae": 0.03235000000000002
+    },
+    "interval80": {
+     "rows": 717,
+     "coverage": 0.7782426778242678,
+     "mean_width": 71.9655509065551,
+     "below": 0.11157601115760112,
+     "above": 0.1101813110181311
+    }
+   },
+   "2015": {
+    "n": 704,
+    "n_played": 479,
+    "n_verified_zero": 225,
+    "actual_mean_k": 44.44602272727273,
+    "A": {
+     "mae": 29.132102272727273,
+     "median_ae": 19.0,
+     "bias": 13.424715909090908,
+     "rmse": 41.83250897111219
+    },
+    "A0": {
+     "mae": 25.484375,
+     "median_ae": 16.0,
+     "bias": 7.669034090909091,
+     "rmse": 39.184894613984746
+    },
+    "B": {
+     "mae": 23.52546875,
+     "median_ae": 14.295,
+     "bias": -0.708508522727273,
+     "rmse": 36.82256967733302
+    },
+    "C": {
+     "mae": 29.756590909090907,
+     "median_ae": 20.679999999999993,
+     "bias": 13.527926136363636,
+     "rmse": 42.06230895201784
+    },
+    "D": {
+     "mae": 23.90390625,
+     "median_ae": 14.149999999999997,
+     "bias": -1.0928267045454545,
+     "rmse": 37.076812538066896
+    },
+    "workload_mae_bf": {
+     "model": 111.46690340909093,
+     "previous_season": 143.21164772727272,
+     "model_bias": -3.7563920454545467,
+     "previous_bias": 72.68892045454545
+    },
+    "rate_error": {
+     "rows_with_bf": 479,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.028378151170577348,
+     "previous_bf_weighted_mae": 0.03169330873567142,
+     "model_median_ae": 0.029710000000000014,
+     "previous_median_ae": 0.03
+    },
+    "interval80": {
+     "rows": 704,
+     "coverage": 0.8068181818181818,
+     "mean_width": 74.37244318181818,
+     "below": 0.09232954545454546,
+     "above": 0.10085227272727272
+    }
+   },
+   "2016": {
+    "n": 735,
+    "n_played": 499,
+    "n_verified_zero": 236,
+    "actual_mean_k": 45.01768707482993,
+    "A": {
+     "mae": 29.37142857142857,
+     "median_ae": 20.0,
+     "bias": 9.131972789115647,
+     "rmse": 42.96317043242319
+    },
+    "A0": {
+     "mae": 26.131972789115647,
+     "median_ae": 17.0,
+     "bias": 4.85578231292517,
+     "rmse": 40.40036034054967
+    },
+    "B": {
+     "mae": 24.58639455782313,
+     "median_ae": 13.870000000000001,
+     "bias": -4.184816326530613,
+     "rmse": 38.91086698848945
+    },
+    "C": {
+     "mae": 29.756829931972785,
+     "median_ae": 20.38,
+     "bias": 9.376448979591837,
+     "rmse": 43.02198772278017
+    },
+    "D": {
+     "mae": 24.852775510204083,
+     "median_ae": 14.17,
+     "bias": -4.2851020408163265,
+     "rmse": 39.07490184092023
+    },
+    "workload_mae_bf": {
+     "model": 115.2895918367347,
+     "previous_season": 142.18231292517007,
+     "model_bias": -14.044149659863944,
+     "previous_bias": 55.53197278911565
+    },
+    "rate_error": {
+     "rows_with_bf": 499,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.028646767768860354,
+     "previous_bf_weighted_mae": 0.03361541316211878,
+     "model_median_ae": 0.02733000000000002,
+     "previous_median_ae": 0.034
+    },
+    "interval80": {
+     "rows": 735,
+     "coverage": 0.7714285714285715,
+     "mean_width": 72.7451700680272,
+     "below": 0.11564625850340136,
+     "above": 0.11292517006802721
+    }
+   },
+   "2017": {
+    "n": 748,
+    "n_played": 488,
+    "n_verified_zero": 260,
+    "actual_mean_k": 45.223262032085564,
+    "A": {
+     "mae": 29.53475935828877,
+     "median_ae": 21.0,
+     "bias": 10.240641711229946,
+     "rmse": 42.28860606840282
+    },
+    "A0": {
+     "mae": 25.774064171122994,
+     "median_ae": 17.0,
+     "bias": 5.744652406417113,
+     "rmse": 40.249273418226906
+    },
+    "B": {
+     "mae": 24.666176470588233,
+     "median_ae": 15.36,
+     "bias": -4.549010695187165,
+     "rmse": 38.727243554318555
+    },
+    "C": {
+     "mae": 29.734505347593586,
+     "median_ae": 21.79,
+     "bias": 10.336350267379679,
+     "rmse": 42.084853657259416
+    },
+    "D": {
+     "mae": 24.83926470588235,
+     "median_ae": 15.51,
+     "bias": -4.835735294117647,
+     "rmse": 38.66063611944878
+    },
+    "workload_mae_bf": {
+     "model": 109.46739304812834,
+     "previous_season": 137.6657754010695,
+     "model_bias": -15.521885026737966,
+     "previous_bias": 61.36631016042781
+    },
+    "rate_error": {
+     "rows_with_bf": 488,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.031581820579615755,
+     "previous_bf_weighted_mae": 0.036284304786714426,
+     "model_median_ae": 0.028395000000000004,
+     "previous_median_ae": 0.033850000000000005
+    },
+    "interval80": {
+     "rows": 748,
+     "coverage": 0.767379679144385,
+     "mean_width": 74.06831550802139,
+     "below": 0.10828877005347594,
+     "above": 0.12433155080213903
+    }
+   },
+   "2018": {
+    "n": 749,
+    "n_played": 493,
+    "n_verified_zero": 256,
+    "actual_mean_k": 44.895861148197596,
+    "A": {
+     "mae": 31.907877169559413,
+     "median_ae": 23.0,
+     "bias": 12.660881174899867,
+     "rmse": 45.09546319828737
+    },
+    "A0": {
+     "mae": 28.082777036048064,
+     "median_ae": 17.0,
+     "bias": 7.281708945260347,
+     "rmse": 41.942455333618106
+    },
+    "B": {
+     "mae": 26.382309746328442,
+     "median_ae": 15.700000000000003,
+     "bias": -3.6742990654205614,
+     "rmse": 39.804215590458455
+    },
+    "C": {
+     "mae": 31.87580774365821,
+     "median_ae": 22.759999999999998,
+     "bias": 12.404272363150866,
+     "rmse": 44.25775884999788
+    },
+    "D": {
+     "mae": 26.450387182910546,
+     "median_ae": 16.87,
+     "bias": -4.248357810413886,
+     "rmse": 39.55553645301056
+    },
+    "workload_mae_bf": {
+     "model": 113.50909212283044,
+     "previous_season": 141.49532710280374,
+     "model_bias": -11.499292389853137,
+     "previous_bias": 69.27369826435248
+    },
+    "rate_error": {
+     "rows_with_bf": 493,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.033593186537701006,
+     "previous_bf_weighted_mae": 0.03951882134502336,
+     "model_median_ae": 0.032159999999999994,
+     "previous_median_ae": 0.03889999999999999
+    },
+    "interval80": {
+     "rows": 749,
+     "coverage": 0.753004005340454,
+     "mean_width": 75.21481975967957,
+     "below": 0.11748998664886515,
+     "above": 0.1295060080106809
+    }
+   },
+   "2019": {
+    "n": 773,
+    "n_played": 524,
+    "n_verified_zero": 249,
+    "actual_mean_k": 45.85381630012937,
+    "A": {
+     "mae": 31.763260025873223,
+     "median_ae": 23.0,
+     "bias": 12.213454075032342,
+     "rmse": 44.3874363073662
+    },
+    "A0": {
+     "mae": 27.196636481241914,
+     "median_ae": 18.0,
+     "bias": 6.231565329883571,
+     "rmse": 40.75787529358721
+    },
+    "B": {
+     "mae": 25.946494178525224,
+     "median_ae": 15.86,
+     "bias": -5.86326002587322,
+     "rmse": 40.02909390507832
+    },
+    "C": {
+     "mae": 32.18824062095731,
+     "median_ae": 23.369999999999997,
+     "bias": 11.952535575679171,
+     "rmse": 44.135732510261285
+    },
+    "D": {
+     "mae": 26.35056921086675,
+     "median_ae": 16.61,
+     "bias": -6.354553686934023,
+     "rmse": 40.529257253639564
+    },
+    "workload_mae_bf": {
+     "model": 112.20178525226392,
+     "previous_season": 144.6261319534282,
+     "model_bias": -20.321940491591203,
+     "previous_bias": 67.04527813712808
+    },
+    "rate_error": {
+     "rows_with_bf": 524,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.030598654471544716,
+     "previous_bf_weighted_mae": 0.037301551271964335,
+     "model_median_ae": 0.028700000000000003,
+     "previous_median_ae": 0.036549999999999985
+    },
+    "interval80": {
+     "rows": 773,
+     "coverage": 0.7347994825355757,
+     "mean_width": 74.8464424320828,
+     "below": 0.11384217335058215,
+     "above": 0.15135834411384216
+    }
+   },
+   "2021": {
+    "n": 772,
+    "n_played": 549,
+    "n_verified_zero": 223,
+    "actual_mean_k": 44.612694300518136,
+    "A": {
+     "mae": 36.379533678756474,
+     "median_ae": 24.0,
+     "bias": -17.053108808290155,
+     "rmse": 51.751060663456414
+    },
+    "A0": {
+     "mae": 31.392487046632123,
+     "median_ae": 17.5,
+     "bias": -25.74481865284974,
+     "rmse": 48.99974886263231
+    },
+    "B": {
+     "mae": 35.17194300518135,
+     "median_ae": 18.645,
+     "bias": -32.21396373056995,
+     "rmse": 54.92855518172976
+    },
+    "C": {
+     "mae": 37.22204663212435,
+     "median_ae": 25.490000000000002,
+     "bias": -16.856243523316063,
+     "rmse": 52.16392887969428
+    },
+    "D": {
+     "mae": 35.53284974093264,
+     "median_ae": 19.1,
+     "bias": -32.42580310880829,
+     "rmse": 55.316245681259225
+    },
+    "workload_mae_bf": {
+     "model": 151.03717616580312,
+     "previous_season": 159.5699481865285,
+     "model_bias": -137.7376683937824,
+     "previous_bias": -67.25906735751295
+    },
+    "rate_error": {
+     "rows_with_bf": 549,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.032252558465631985,
+     "previous_bf_weighted_mae": 0.04678866187404667,
+     "model_median_ae": 0.031779999999999975,
+     "previous_median_ae": 0.043300000000000005
+    },
+    "interval80": {
+     "rows": 772,
+     "coverage": 0.6567357512953368,
+     "mean_width": 57.469818652849746,
+     "below": 0.023316062176165803,
+     "above": 0.31994818652849744
+    }
+   },
+   "2022": {
+    "n": 806,
+    "n_played": 545,
+    "n_verified_zero": 261,
+    "actual_mean_k": 42.14267990074442,
+    "A": {
+     "mae": 27.549627791563275,
+     "median_ae": 20.0,
+     "bias": 10.294044665012407,
+     "rmse": 38.44023107064093
+    },
+    "A0": {
+     "mae": 26.937965260545905,
+     "median_ae": 19.0,
+     "bias": 9.054590570719602,
+     "rmse": 38.456252738531695
+    },
+    "B": {
+     "mae": 24.242928039702235,
+     "median_ae": 16.145000000000003,
+     "bias": -2.6908684863523575,
+     "rmse": 35.728932205231864
+    },
+    "C": {
+     "mae": 27.984131513647643,
+     "median_ae": 19.985,
+     "bias": 10.211749379652606,
+     "rmse": 38.48370015078183
+    },
+    "D": {
+     "mae": 24.577109181141438,
+     "median_ae": 16.795,
+     "bias": -2.9503349875930525,
+     "rmse": 36.048928135619335
+    },
+    "workload_mae_bf": {
+     "model": 108.185,
+     "previous_season": 120.09553349875931,
+     "model_bias": -18.27269230769231,
+     "previous_bias": 39.89454094292804
+    },
+    "rate_error": {
+     "rows_with_bf": 545,
+     "denominator": "sum of actual batters faced over rows with actual BF > 0 (weighted); count of those rows (median)",
+     "model_bf_weighted_mae": 0.03245526529984897,
+     "previous_bf_weighted_mae": 0.039181129629382125,
+     "model_median_ae": 0.033940000000000026,
+     "previous_median_ae": 0.0383
+    },
+    "interval80": {
+     "rows": 806,
+     "coverage": 0.7803970223325062,
+     "mean_width": 80.71215880893301,
+     "below": 0.11910669975186104,
+     "above": 0.10049627791563276
+    }
+   }
+  },
+  "note": "Development seasons were used to choose the models; their errors are optimistic and are shown only for context."
+ },
+ "coverage": [
+  {
+   "target_season": 2006,
+   "pool": 776,
+   "league_k": 31655.0,
+   "pool_k_share": 0.8838730058442584,
+   "eligible_50": 709,
+   "pool_share_50": 0.913659793814433,
+   "k_share_50": 0.8579371347338494,
+   "eligible_100": 663,
+   "pool_share_100": 0.854381443298969,
+   "k_share_100": 0.8195229821513189,
+   "eligible_200": 602,
+   "pool_share_200": 0.7757731958762887,
+   "k_share_200": 0.7736534512715211
+  },
+  {
+   "target_season": 2007,
+   "pool": 778,
+   "league_k": 32189.0,
+   "pool_k_share": 0.8994066295939607,
+   "eligible_50": 727,
+   "pool_share_50": 0.9344473007712082,
+   "k_share_50": 0.8832520426232564,
+   "eligible_100": 670,
+   "pool_share_100": 0.8611825192802056,
+   "k_share_100": 0.8596725589487092,
+   "eligible_200": 606,
+   "pool_share_200": 0.7789203084832905,
+   "k_share_200": 0.8156823759669453
+  },
+  {
+   "target_season": 2008,
+   "pool": 813,
+   "league_k": 32884.0,
+   "pool_k_share": 0.9099562097068483,
+   "eligible_50": 742,
+   "pool_share_50": 0.9126691266912669,
+   "k_share_50": 0.8923184527429753,
+   "eligible_100": 684,
+   "pool_share_100": 0.8413284132841329,
+   "k_share_100": 0.8594757328792118,
+   "eligible_200": 611,
+   "pool_share_200": 0.7515375153751538,
+   "k_share_200": 0.8154725702469287
+  },
+  {
+   "target_season": 2009,
+   "pool": 838,
+   "league_k": 33591.0,
+   "pool_k_share": 0.8824685183531303,
+   "eligible_50": 761,
+   "pool_share_50": 0.9081145584725537,
+   "k_share_50": 0.8626417790479592,
+   "eligible_100": 708,
+   "pool_share_100": 0.8448687350835322,
+   "k_share_100": 0.8332886785150785,
+   "eligible_200": 621,
+   "pool_share_200": 0.7410501193317423,
+   "k_share_200": 0.7858057217707124
+  },
+  {
+   "target_season": 2010,
+   "pool": 829,
+   "league_k": 34306.0,
+   "pool_k_share": 0.9124934413805166,
+   "eligible_50": 761,
+   "pool_share_50": 0.9179734620024126,
+   "k_share_50": 0.8938086632076022,
+   "eligible_100": 708,
+   "pool_share_100": 0.8540410132689988,
+   "k_share_100": 0.8758817699527779,
+   "eligible_200": 636,
+   "pool_share_200": 0.767189384800965,
+   "k_share_200": 0.8423016381973999
+  },
+  {
+   "target_season": 2011,
+   "pool": 820,
+   "league_k": 34488.0,
+   "pool_k_share": 0.9051264207840408,
+   "eligible_50": 755,
+   "pool_share_50": 0.9207317073170732,
+   "k_share_50": 0.8951809324982603,
+   "eligible_100": 696,
+   "pool_share_100": 0.848780487804878,
+   "k_share_100": 0.8567907678032939,
+   "eligible_200": 624,
+   "pool_share_200": 0.7609756097560976,
+   "k_share_200": 0.8093829737879842
+  },
+  {
+   "target_season": 2012,
+   "pool": 825,
+   "league_k": 36426.0,
+   "pool_k_share": 0.9046285620161423,
+   "eligible_50": 736,
+   "pool_share_50": 0.8921212121212121,
+   "k_share_50": 0.8661395706363586,
+   "eligible_100": 685,
+   "pool_share_100": 0.8303030303030303,
+   "k_share_100": 0.8450282765057926,
+   "eligible_200": 607,
+   "pool_share_200": 0.7357575757575757,
+   "k_share_200": 0.7832592104540713
+  },
+  {
+   "target_season": 2013,
+   "pool": 825,
+   "league_k": 36710.0,
+   "pool_k_share": 0.9045764096976301,
+   "eligible_50": 752,
+   "pool_share_50": 0.9115151515151515,
+   "k_share_50": 0.8768727867066195,
+   "eligible_100": 694,
+   "pool_share_100": 0.8412121212121212,
+   "k_share_100": 0.8509125578861345,
+   "eligible_200": 610,
+   "pool_share_200": 0.7393939393939394,
+   "k_share_200": 0.7996731135930264
+  },
+  {
+   "target_season": 2014,
+   "pool": 842,
+   "league_k": 37441.0,
+   "pool_k_share": 0.9034480916642184,
+   "eligible_50": 769,
+   "pool_share_50": 0.9133016627078385,
+   "k_share_50": 0.8868619962073663,
+   "eligible_100": 717,
+   "pool_share_100": 0.8515439429928741,
+   "k_share_100": 0.8656820063566678,
+   "eligible_200": 637,
+   "pool_share_200": 0.7565320665083135,
+   "k_share_200": 0.8293581902192784
+  },
+  {
+   "target_season": 2015,
+   "pool": 865,
+   "league_k": 37446.0,
+   "pool_k_share": 0.8894140896223895,
+   "eligible_50": 754,
+   "pool_share_50": 0.8716763005780347,
+   "k_share_50": 0.85603268706938,
+   "eligible_100": 704,
+   "pool_share_100": 0.8138728323699422,
+   "k_share_100": 0.835603268706938,
+   "eligible_200": 630,
+   "pool_share_200": 0.7283236994219653,
+   "k_share_200": 0.7966137905250227
+  },
+  {
+   "target_season": 2016,
+   "pool": 909,
+   "league_k": 38982.0,
+   "pool_k_share": 0.8804576471191832,
+   "eligible_50": 798,
+   "pool_share_50": 0.8778877887788779,
+   "k_share_50": 0.8630393514955621,
+   "eligible_100": 735,
+   "pool_share_100": 0.8085808580858086,
+   "k_share_100": 0.8488020111846494,
+   "eligible_200": 646,
+   "pool_share_200": 0.7106710671067107,
+   "k_share_200": 0.7971371402185624
+  },
+  {
+   "target_season": 2017,
+   "pool": 951,
+   "league_k": 40104.0,
+   "pool_k_share": 0.8971424296828246,
+   "eligible_50": 826,
+   "pool_share_50": 0.868559411146162,
+   "k_share_50": 0.873753241571913,
+   "eligible_100": 748,
+   "pool_share_100": 0.786540483701367,
+   "k_share_100": 0.8434819469379613,
+   "eligible_200": 665,
+   "pool_share_200": 0.6992639327024185,
+   "k_share_200": 0.8041591861160982
+  },
+  {
+   "target_season": 2018,
+   "pool": 958,
+   "league_k": 41207.0,
+   "pool_k_share": 0.886548401970539,
+   "eligible_50": 831,
+   "pool_share_50": 0.8674321503131524,
+   "k_share_50": 0.8538112456621448,
+   "eligible_100": 749,
+   "pool_share_100": 0.7818371607515657,
+   "k_share_100": 0.8160506710024996,
+   "eligible_200": 668,
+   "pool_share_200": 0.697286012526096,
+   "k_share_200": 0.7789695925449559
+  },
+  {
+   "target_season": 2019,
+   "pool": 997,
+   "league_k": 42823.0,
+   "pool_k_share": 0.8880274618779628,
+   "eligible_50": 853,
+   "pool_share_50": 0.8555667001003009,
+   "k_share_50": 0.8606122877892721,
+   "eligible_100": 773,
+   "pool_share_100": 0.7753259779338014,
+   "k_share_100": 0.8277094084954347,
+   "eligible_200": 684,
+   "pool_share_200": 0.6860581745235708,
+   "k_share_200": 0.7838077668542606
+  },
+  {
+   "target_season": 2021,
+   "pool": 1017,
+   "league_k": 42145.0,
+   "pool_k_share": 0.8924190295408708,
+   "eligible_50": 849,
+   "pool_share_50": 0.8348082595870207,
+   "k_share_50": 0.8542650373709811,
+   "eligible_100": 772,
+   "pool_share_100": 0.7590953785644051,
+   "k_share_100": 0.8172025151263496,
+   "eligible_200": 647,
+   "pool_share_200": 0.6361848574237955,
+   "k_share_200": 0.7312373947087436
+  },
+  {
+   "target_season": 2022,
+   "pool": 1058,
+   "league_k": 40812.0,
+   "pool_k_share": 0.8911594629030677,
+   "eligible_50": 880,
+   "pool_share_50": 0.831758034026465,
+   "k_share_50": 0.8553856708811134,
+   "eligible_100": 806,
+   "pool_share_100": 0.7618147448015122,
+   "k_share_100": 0.8322797216504949,
+   "eligible_200": 687,
+   "pool_share_200": 0.6493383742911153,
+   "k_share_200": 0.7690140154856415
+  },
+  {
+   "target_season": 2023,
+   "pool": 1168,
+   "league_k": 41843.0,
+   "pool_k_share": 0.874363692851851,
+   "eligible_50": 958,
+   "pool_share_50": 0.8202054794520548,
+   "k_share_50": 0.854766627631862,
+   "eligible_100": 890,
+   "pool_share_100": 0.761986301369863,
+   "k_share_100": 0.8244628731209521,
+   "eligible_200": 763,
+   "pool_share_200": 0.6532534246575342,
+   "k_share_200": 0.7728174366082737
+  },
+  {
+   "target_season": 2024,
+   "pool": 1130,
+   "league_k": 41197.0,
+   "pool_k_share": 0.879699978153749,
+   "eligible_50": 923,
+   "pool_share_50": 0.8168141592920354,
+   "k_share_50": 0.8531203728426827,
+   "eligible_100": 872,
+   "pool_share_100": 0.7716814159292036,
+   "k_share_100": 0.8345753331553268,
+   "eligible_200": 760,
+   "pool_share_200": 0.672566371681416,
+   "k_share_200": 0.7820715100614123
+  },
+  {
+   "target_season": 2025,
+   "pool": 1107,
+   "league_k": 40645.0,
+   "pool_k_share": 0.8928281461434371,
+   "eligible_50": 925,
+   "pool_share_50": 0.8355916892502259,
+   "k_share_50": 0.8599335711649649,
+   "eligible_100": 863,
+   "pool_share_100": 0.7795844625112918,
+   "k_share_100": 0.8346906138516422,
+   "eligible_200": 761,
+   "pool_share_200": 0.6874435411020777,
+   "k_share_200": 0.7746832328699718
+  },
+  {
+   "target_season": 2026,
+   "pool": 1113,
+   "league_k": 40700.0,
+   "pool_k_share": 0.898058968058968,
+   "eligible_50": 941,
+   "pool_share_50": 0.8454627133872417,
+   "k_share_50": 0.8819410319410319,
+   "eligible_100": 875,
+   "pool_share_100": 0.7861635220125787,
+   "k_share_100": 0.8467076167076167,
+   "eligible_200": 775,
+   "pool_share_200": 0.6963162623539982,
+   "k_share_200": 0.7664864864864865
+  }
+ ]
+}

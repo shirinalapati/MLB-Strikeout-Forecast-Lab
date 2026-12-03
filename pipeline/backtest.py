@@ -29,8 +29,8 @@ RESOLVED = ["played", "verified_zero"]
 
 
 def load() -> tuple[pd.DataFrame, dict]:
-    df = pd.read_csv(C.DATA_PRIVATE / "pitcher_seasons_full.csv", low_memory=False)
-    st = pd.read_csv(C.DATA_PRIVATE / "season_table.csv", low_memory=False)
+    df = pd.read_csv(C.DATA_PRIVATE / "pitcher_seasons_full.csv", dtype={"pid": str}, low_memory=False)
+    st = pd.read_csv(C.DATA_PRIVATE / "season_table.csv", dtype={"pid": str}, low_memory=False)
     return df[df["eligible"]].copy(), league_rates(st)
 
 
