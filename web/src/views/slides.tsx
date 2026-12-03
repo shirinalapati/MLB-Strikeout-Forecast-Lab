@@ -19,6 +19,22 @@ export function buildSlides(data: Data): Slide[] {
   const p = s.paired;
   const st = data.accById.get(s.cases.starter.pid)!;
   const rl = data.accById.get(s.cases.reliever.pid)!;
+  const sel = data.summary.selection;
+  const CANDIDATE: Record<string, string> = {
+    W1: "a role-specific linear rule",
+    W2: "ridge regression",
+    W3: "a two-stage model (chance of pitching × batters faced if he pitches)",
+    W4: "median (least-absolute-error) regression",
+    R1: "the shrinkage estimate",
+    R2: "ridge regression",
+  };
+  const others = (c: { chosen: string; candidates?: { model: string }[] }) => {
+    const names = (c.candidates ?? []).map((x) => x.model).filter((m) => m !== c.chosen).map((m) => CANDIDATE[m] ?? m);
+    return names.length <= 1 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
+  };
+  const workloadMethod = (CANDIDATE[sel.workload.chosen] ?? sel.workload.chosen).replace(/^m/, "M");
+  const beatW = others(sel.workload);
+  const beatR = others(sel.rate);
   const st27 = data.fcById.get(s.cases.starter.pid);
   const rl27 = data.fcById.get(s.cases.reliever.pid);
   const cov = s.coverage[s.coverage.length - 1];
@@ -164,7 +180,7 @@ export function buildSlides(data: Data): Slide[] {
       title: "Baseline vs model",
       minutes: "2:00–3:20",
       body: (
-        <div className="vs">
+        <div className="vs vs-model">
           <div className="vs-card" style={{ borderColor: COLORS.A }}>
             <h3>
               <span className="dot dot-A" /> Baseline: repeat last season
@@ -179,17 +195,27 @@ export function buildSlides(data: Data): Slide[] {
               <span className="dot dot-D" /> Model: forecast chances × forecast rate
             </h3>
             <p>
-              <strong>Chances:</strong> median regression on the last three seasons' batters faced, games and starts, plus role, age and career length.
+              <strong>Chances (batters faced):</strong> {workloadMethod} on the last three seasons' batters faced, games and starts, plus role, starter share, age,
+              career length and missed seasons.
             </p>
             <p>
-              <strong>Rate:</strong> recent strikeout rate (latest season counts most), pulled toward the league average for his role.
+              <strong>Rate (strikeouts per batter):</strong> recent seasons, latest weighted most, shrunk toward his role's league rate
+              {sel.rate.spec.age ? ", then an age adjustment" : ""}:
+            </p>
+            <p className="formula" aria-label={`rate equals weighted strikeouts plus ${sel.rate.spec.m} times league rate, divided by weighted batters faced plus ${sel.rate.spec.m}`}>
+              <span>rate =</span>
+              <span className="frac">
+                <span>K<sub>1</sub> + {sel.rate.spec.w2}K<sub>2</sub> + {sel.rate.spec.w3}K<sub>3</sub> + {int(sel.rate.spec.m)} × league rate</span>
+                <span>BF<sub>1</sub> + {sel.rate.spec.w2}BF<sub>2</sub> + {sel.rate.spec.w3}BF<sub>3</sub> + {int(sel.rate.spec.m)}</span>
+              </span>
             </p>
             <p className="vs-example">
               {rl.name}, 2026 forecast: {int(rl.bfHat)} × {pct(rl.rateHat)} = <strong>{k1(rl.D)}</strong>
             </p>
           </div>
           <p className="slide-foot">
-            Settings chosen on 2010–2022 only. 2026 forecasts were saved before any 2026 result was scored.
+            Both beat the alternatives (ridge regression, a two-stage model, a simple rule) on 2010–2022. 2026 forecasts were saved before any 2026 result was
+            scored.
           </p>
         </div>
       ),
@@ -199,9 +225,15 @@ export function buildSlides(data: Data): Slide[] {
             "The baseline is what a casual fan would do: take last season's strikeouts. For {rl.name}, a reliever, that's {int(rl.A)}."
           </p>
           <p>
-            "The model forecasts the two parts. For chances, it looks at the last three seasons of batters faced, games and starts, plus role and age, and
-            predicts the middle outcome. For rate, it uses his recent strikeout rate but pulls it toward the league average for his role. The fewer
-            batters he has faced, the stronger the pull, because small samples are noisy."
+            "The model forecasts the two parts separately. For chances, I use median regression: a linear regression on the last three seasons of
+            batters faced, games and starts, plus role and age, that predicts the middle outcome instead of the average, so a few huge seasons don't drag
+            it around. For rate, I use a shrinkage estimate: his last three seasons, with the latest counting most, plus {int(sel.rate.spec.m)} batters'
+            worth of the league rate for his role. A pitcher with a few dozen batters faced ends up near the league average; a starter with 700 barely
+            moves. That's the formula on the slide."
+          </p>
+          <p>
+            "I didn't just pick these. I compared them against {beatW} for workload, and {beatR} for rate, on 2010 to 2022, and the
+            one-standard-error rule picked these."
           </p>
           <p>
             "For {rl.name}: {int(rl.bfHat)} batters times {pct(rl.rateHat)} is about {k1(rl.D)}. I chose every setting using seasons up to 2022, then saved the

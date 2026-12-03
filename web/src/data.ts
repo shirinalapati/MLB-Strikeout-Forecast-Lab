@@ -165,8 +165,8 @@ export interface Summary {
   development: { pooled: { n: number; A: ErrorStats; B: ErrorStats; C: ErrorStats; D: ErrorStats }; bySeason: Record<string, { n: number; A: ErrorStats; D: ErrorStats }>; note: string };
   coverage: { target_season: number; pool: number; league_k: number; pool_k_share: number; eligible_50: number; k_share_50: number; eligible_100: number; k_share_100: number; eligible_200: number; k_share_200: number }[];
   selection: {
-    rate: { chosen: string; spec: { age: boolean; m: number; w2: number; w3: number } };
-    workload: { chosen: string; spec: Record<string, number | string> };
+    rate: { chosen: string; spec: { age: boolean; m: number; w2: number; w3: number }; candidates?: { model: string }[] };
+    workload: { chosen: string; spec: Record<string, number | string>; candidates?: { model: string }[] };
     treatment2020: string;
   };
   cases: { starter: Case; reliever: Case };
