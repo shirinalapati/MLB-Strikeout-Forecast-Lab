@@ -1,0 +1,868 @@
+pid,mlbam_id,name,role,role_source,experience_band,career_bf_before,age,projected_k,projected_bf,projected_k_rate,pi80_lo,pi80_hi,pi80_group,baseline_fallback,forecast_cutoff,run_id
+694819,694819,Jacob Misiorowski,starter,T-1,300-999 BF,938,25.24,205.1,576.0,0.356,102.5,258.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+693645,693645,Cam Schlittler,starter,T-1,"1,000-2,999 BF",1065,26.4,200.1,664.0,0.3014,97.4,253.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+650911,650911,Cristopher Sanchez,starter,T-1,"3,000+ BF",3050,30.55,195.2,771.0,0.2532,92.6,248.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+668909,668909,Gavin Williams,starter,T-1,"1,000-2,999 BF",2127,27.93,191.0,650.0,0.294,88.3,244.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+656302,656302,Dylan Cease,starter,T-1,"3,000+ BF",4989,31.51,185.5,592.0,0.3131,82.8,238.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+666200,666200,Jesus Luzardo,starter,T-1,"3,000+ BF",3634,29.75,184.5,650.0,0.284,81.9,237.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+669302,669302,Logan Gilbert,starter,T-1,"3,000+ BF",4127,30.15,179.8,649.0,0.2768,77.1,233.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+672282,672282,Reid Detmers,starter,T-1,"1,000-2,999 BF",2681,27.98,179.6,640.0,0.2806,77.0,233.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+694973,694973,Paul Skenes,starter,T-1,"1,000-2,999 BF",1959,25.09,179.4,621.0,0.289,76.7,232.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+690997,690997,Nolan McLean,starter,T-1,300-999 BF,935,25.94,174.4,664.0,0.2627,71.8,227.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+671737,671737,Taj Bradley,starter,T-1,"1,000-2,999 BF",2391,26.28,171.2,668.0,0.2565,68.6,224.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+808967,808967,Yoshinobu Yamamoto,starter,T-1,"1,000-2,999 BF",1760,28.87,167.8,632.0,0.2653,65.1,221.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+800048,800048,Parker Messick,starter,T-1,300-999 BF,912,26.68,165.4,652.0,0.2537,62.8,218.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+519242,519242,Chris Sale,starter,T-1,"3,000+ BF",9037,38.25,162.1,554.0,0.2928,59.5,215.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+695505,695505,Chase Burns,starter,T-1,300-999 BF,818,24.45,161.5,544.0,0.2968,58.8,214.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+669373,669373,Tarik Skubal,starter,T-1,"3,000+ BF",3676,30.61,160.3,539.0,0.2974,57.7,213.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+676917,676917,Cade Cavalli,starter,T-1,300-999 BF,948,28.88,156.5,594.0,0.2634,53.8,209.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+693433,693433,Bryan Woo,starter,T-1,"1,000-2,999 BF",2284,27.42,155.7,625.0,0.2493,53.0,209.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+554430,554430,Zack Wheeler,starter,T-1,"3,000+ BF",7731,37.09,155.6,543.0,0.2868,53.0,209.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+669022,669022,MacKenzie Gore,starter,T-1,"3,000+ BF",3052,28.35,155.0,638.0,0.2428,52.3,208.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+691587,691587,Eury Pérez,starter,T-1,"1,000-2,999 BF",1419,24.21,153.2,585.0,0.2619,50.6,206.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+801139,801139,Payton Tolle,starter,T-1,300-999 BF,677,24.66,148.5,534.0,0.2783,58.1,209.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+594798,594798,Jacob deGrom,starter,T-1,"3,000+ BF",6713,39.03,148.0,544.0,0.2721,57.6,208.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+669358,669358,Shane Baz,starter,T-1,"1,000-2,999 BF",1965,28.04,147.9,686.0,0.2157,57.5,208.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+677952,677952,Braxton Ashcraft,starter,T-1,300-999 BF,959,27.74,147.8,584.0,0.253,57.3,208.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+642547,642547,Freddy Peralta,starter,T-1,"3,000+ BF",4583,31.07,147.4,623.0,0.2365,57.0,208.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+592332,592332,Kevin Gausman,starter,T-1,"3,000+ BF",8736,36.48,145.9,640.0,0.228,55.5,206.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+605400,605400,Aaron Nola,starter,T-1,"3,000+ BF",7783,34.07,143.4,625.0,0.2294,52.9,204.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+650633,650633,Mike King,starter,T-1,"1,000-2,999 BF",2826,32.1,143.3,650.0,0.2206,52.9,204.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+645261,645261,Sandy Alcantara,starter,T-1,"3,000+ BF",5319,31.81,142.4,813.0,0.1751,51.9,203.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+669923,669923,George Kirby,starter,T-1,"3,000+ BF",3342,29.4,142.2,656.0,0.2166,51.8,202.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+667755,667755,José Soriano,starter,T-1,"1,000-2,999 BF",2122,28.7,141.6,646.0,0.2192,51.2,202.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+676440,676440,Tanner Bibee,starter,T-1,"1,000-2,999 BF",2837,28.32,141.2,683.0,0.2067,50.8,202.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+676282,676282,Joey Cantillo,starter,T-1,"1,000-2,999 BF",1251,27.53,137.8,547.0,0.2517,47.3,198.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+680732,680732,Sean Burke,starter,T-1,"1,000-2,999 BF",1388,27.53,137.4,556.0,0.247,47.0,198.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+702070,702070,Noah Cameron,starter,T-1,"1,000-2,999 BF",1302,27.96,136.2,645.0,0.2111,45.8,196.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+657746,657746,Joe Ryan,starter,T-1,"3,000+ BF",3217,31.07,135.4,521.0,0.26,45.0,196.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+656876,656876,Drew Rasmussen,starter,T-1,"1,000-2,999 BF",2509,31.93,135.0,560.0,0.241,44.6,195.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+701542,701542,Will Warren,starter,T-1,"1,000-2,999 BF",1498,28.04,134.0,570.0,0.2352,43.6,194.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+543243,543243,Sonny Gray,starter,T-1,"3,000+ BF",8635,37.65,134.0,582.0,0.2302,43.6,194.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+684007,684007,Shota Imanaga,starter,T-1,"1,000-2,999 BF",1967,33.83,133.4,584.0,0.2284,43.0,194.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+669432,669432,Trevor Rogers,starter,T-1,"1,000-2,999 BF",2920,29.63,132.1,602.0,0.2194,41.7,192.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+656492,656492,Foster Griffin,starter,T-1,300-999 BF,759,31.93,131.3,613.0,0.2143,40.9,192.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+608379,608379,Michael Wacha,starter,T-1,"3,000+ BF",7658,36.0,131.2,716.0,0.1834,40.8,192.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+664285,664285,Framber Valdez,starter,T-1,"3,000+ BF",5241,33.61,129.9,660.0,0.1968,39.5,190.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+657277,657277,Logan Webb,starter,T-1,"3,000+ BF",5018,30.61,128.8,591.0,0.2178,38.4,189.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+680694,680694,Kyle Bradish,starter,T-1,"1,000-2,999 BF",2138,30.8,128.4,567.0,0.2266,37.9,189.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+700712,700712,Walbert Ureña,starter,T-1,300-999 BF,625,23.43,128.1,551.0,0.2325,37.7,188.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+593958,593958,Eduardo Rodriguez,starter,T-1,"3,000+ BF",6367,34.23,126.5,687.0,0.1842,36.1,187.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+663567,663567,Peter Lambert,starter,T-1,"1,000-2,999 BF",1769,30.2,126.4,566.0,0.2234,36.0,187.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+669461,669461,Matthew Liberatore,starter,T-1,"1,000-2,999 BF",2116,27.65,124.0,574.0,0.2162,33.6,184.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+696149,696149,Bubba Chandler,starter,T-1,300-999 BF,798,24.79,123.6,570.0,0.2168,33.2,184.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+671096,671096,Andrew Abbott,starter,T-1,"1,000-2,999 BF",2458,28.08,122.3,629.0,0.1943,31.9,183.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+663903,663903,Brady Singer,starter,T-1,"3,000+ BF",4375,30.9,121.7,626.0,0.1944,31.2,182.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+694738,694738,Landen Roupp,starter,T-1,"1,000-2,999 BF",1350,28.8,121.2,561.0,0.2162,30.8,182.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+592662,592662,Robbie Ray,starter,T-1,"3,000+ BF",6799,35.75,120.6,576.0,0.2093,30.1,181.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+677960,677960,Ryan Weathers,starter,T-1,"1,000-2,999 BF",1780,27.54,118.1,488.0,0.2423,27.7,178.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+543135,543135,Nathan Eovaldi,starter,T-1,"3,000+ BF",7737,37.38,117.2,515.0,0.2275,26.7,177.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+687064,687064,Brandon Young,starter,T-1,300-999 BF,925,28.87,115.3,582.0,0.1981,24.9,176.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+607625,607625,Seth Lugo,starter,T-1,"3,000+ BF",4849,37.62,115.3,638.0,0.1806,24.9,176.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+624133,624133,Ranger Suarez,starter,T-1,"3,000+ BF",3809,31.85,114.0,508.0,0.2244,23.6,174.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+669160,669160,Dustin May,starter,T-1,"1,000-2,999 BF",1977,29.82,111.0,499.0,0.2224,20.6,171.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+693821,693821,Bryce Elder,starter,T-1,"1,000-2,999 BF",2497,28.12,109.2,560.0,0.1949,18.8,170.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+690986,690986,Kyle Harrison,starter,T-1,"1,000-2,999 BF",1340,25.88,108.9,415.0,0.2622,18.4,169.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+641816,641816,Tyler Mahle,starter,T-1,"3,000+ BF",3736,32.75,107.8,514.0,0.2098,17.4,168.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+677958,677958,Kumar Rocker,starter,T-1,300-999 BF,987,27.61,107.0,502.0,0.213,16.6,167.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+669372,669372,J. T. Ginn,starter,T-1,"1,000-2,999 BF",1114,28.11,107.0,488.0,0.2192,16.5,167.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+805673,805673,Zebby Matthews,starter,T-1,"1,000-2,999 BF",1076,27.11,106.8,477.0,0.2239,16.4,167.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+687570,687570,Connor Prielipp,starter,T-1,300-999 BF,535,26.47,106.3,446.0,0.2385,15.9,167.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+693855,693855,Ian Seymour,mixed,T-1,300-999 BF,793,28.55,106.1,391.0,0.2714,15.7,166.7,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+680736,680736,Justin Wrobleski,starter,T-1,"1,000-2,999 BF",1012,26.96,105.8,487.0,0.217,15.3,166.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+686218,686218,Emmet Sheehan,starter,T-1,"1,000-2,999 BF",1011,27.62,105.6,381.0,0.2774,15.2,166.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+640455,640455,Sean Manaea,mixed,T-1,"3,000+ BF",5849,35.41,105.5,476.0,0.2218,15.1,166.1,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+518876,518876,Merrill Kelly,starter,T-1,"3,000+ BF",4847,38.71,104.6,605.0,0.173,14.2,165.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+808963,808963,Roki Sasaki,starter,T-1,300-999 BF,683,25.66,103.8,452.0,0.2297,13.4,164.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+641743,641743,Anthony Kay,starter,T-1,"1,000-2,999 BF",1103,32.28,103.5,572.0,0.181,13.1,164.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+686613,686613,Hunter Brown,starter,T-1,"1,000-2,999 BF",2637,28.84,103.5,387.0,0.2677,13.1,164.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+543037,543037,Gerrit Cole,starter,T-1,"3,000+ BF",8380,36.81,103.4,437.0,0.2368,13.0,164.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+681035,681035,Christian Scott,starter,T-1,300-999 BF,671,28.04,102.7,386.0,0.2662,12.3,163.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+656550,656550,Grant Holmes,starter,T-1,"1,000-2,999 BF",1416,31.27,102.1,511.0,0.1999,11.7,162.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+681517,681517,Kyle Leahy,starter,T-1,"1,000-2,999 BF",1165,30.07,102.0,472.0,0.2161,11.6,162.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+700241,700241,Michael McGreevy,starter,T-1,"1,000-2,999 BF",1188,26.98,101.5,604.0,0.1681,11.0,162.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+656849,656849,David Peterson,mixed,T-1,"3,000+ BF",3334,31.82,100.5,501.0,0.2005,10.1,161.1,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+678022,678022,Jack Perkins,mixed,T-1,300-999 BF,702,27.51,99.8,402.0,0.2482,45.0,188.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+691725,691725,Andrew Painter,starter,T-1,300-999 BF,552,24.22,99.7,463.0,0.2154,30.6,182.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+676106,676106,Emerson Hancock,starter,T-1,"1,000-2,999 BF",1266,28.08,99.2,483.0,0.2052,30.0,181.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+669467,669467,Andre Pallante,starter,T-1,"1,000-2,999 BF",2662,28.78,98.2,591.0,0.1661,29.0,180.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+676974,676974,Max Meyer,starter,T-1,"1,000-2,999 BF",1021,28.3,97.1,395.0,0.2458,27.9,179.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+682052,682052,Jacob Lopez,starter,T-1,"1,000-2,999 BF",1050,29.31,96.8,436.0,0.2218,27.6,179.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+621111,621111,Walker Buehler,starter,T-1,"3,000+ BF",4118,32.93,96.5,519.0,0.1857,27.3,179.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+683003,683003,Jared Jones,starter,T-1,300-999 BF,919,25.9,95.6,341.0,0.2807,26.4,178.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+607259,607259,Nick Martinez,starter,T-1,"3,000+ BF",4709,36.9,95.2,613.0,0.1553,26.0,177.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+695611,695611,Gage Jump,starter,T-1,300-999 BF,437,24.22,94.9,384.0,0.2474,25.8,177.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+695243,695243,Mason Miller,reliever,T-1,300-999 BF,894,28.85,94.9,228.0,0.4157,50.4,122.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+663436,663436,Davis Martin,starter,T-1,"1,000-2,999 BF",1707,30.49,94.8,498.0,0.1906,25.6,177.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+675660,675660,Shane Drohan,mixed,T-1,300-999 BF,528,28.48,93.0,404.0,0.2304,38.2,181.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+605488,605488,Jeffrey Springs,starter,T-1,"1,000-2,999 BF",2663,34.78,92.9,515.0,0.1804,23.7,175.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+622491,622491,Luis Castillo,starter,T-1,"3,000+ BF",6416,34.55,92.6,464.0,0.1995,23.4,175.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+682243,682243,Bryce Miller,starter,T-1,"1,000-2,999 BF",2118,28.85,92.4,402.0,0.2297,23.2,174.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+643377,643377,Griffin Jax,starter,T-1,"1,000-2,999 BF",1942,32.61,92.3,343.0,0.2687,23.1,174.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+647336,647336,Mike Soroka,starter,T-1,"1,000-2,999 BF",2215,29.91,92.1,386.0,0.2385,22.9,174.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+672456,672456,Keider Montero,starter,T-1,"1,000-2,999 BF",1426,26.98,92.1,507.0,0.1817,22.9,174.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+695076,695076,Rhett Lowder,starter,T-1,300-999 BF,731,25.31,91.8,506.0,0.1813,22.6,174.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+663554,663554,Casey Mize,starter,T-1,"1,000-2,999 BF",2418,30.17,91.5,451.0,0.2028,22.3,174.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+701656,701656,Logan Henderson,starter,T-1,300-999 BF,470,25.33,90.2,312.0,0.2892,21.1,172.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+641927,641927,Bailey Ober,starter,T-1,"3,000+ BF",3077,31.97,90.1,471.0,0.1912,20.9,172.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+607536,607536,Kyle Freeland,starter,T-1,"3,000+ BF",6079,34.13,89.6,523.0,0.1713,20.4,172.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+681293,681293,Spencer Arrighetti,starter,T-1,"1,000-2,999 BF",1280,27.49,89.3,396.0,0.2258,20.1,171.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+694297,694297,Brandon Pfaadt,starter,T-1,"1,000-2,999 BF",2510,28.71,87.4,460.0,0.19,18.2,170.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+666157,666157,Nick Lodolo,starter,T-1,"1,000-2,999 BF",2228,29.4,85.9,418.0,0.2056,16.7,168.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+813349,813349,Connelly Early,starter,T-1,300-999 BF,479,25.24,85.6,348.0,0.2459,16.4,168.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+677944,677944,Slade Cecconi,starter,T-1,"1,000-2,999 BF",1522,28.02,84.7,435.0,0.1946,15.5,167.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+675512,675512,Troy Melton,starter,T-1,300-999 BF,650,26.57,84.6,412.0,0.2052,15.4,167.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663556,663556,Shane McClanahan,starter,T-1,"1,000-2,999 BF",2114,30.17,84.4,392.0,0.2155,15.3,167.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+682254,682254,Mason Montgomery,opener,T-1,300-999 BF,524,27.04,84.0,256.0,0.3283,27.6,143.6,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+571510,571510,Matt Boyd,starter,T-1,"3,000+ BF",5134,36.41,83.9,438.0,0.1915,14.8,166.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+656427,656427,Jack Flaherty,starter,T-1,"3,000+ BF",4516,31.71,83.1,316.0,0.2631,13.9,165.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+702056,702056,Trey Yesavage,starter,T-1,300-999 BF,463,23.93,82.8,339.0,0.2444,13.6,165.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+671922,671922,Cade Smith,reliever,T-1,300-999 BF,884,28.15,82.5,246.0,0.336,38.0,109.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+656605,656605,Mitch Keller,starter,T-1,"3,000+ BF",4321,31.24,81.4,428.0,0.1902,12.3,164.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+608331,608331,Max Fried,starter,T-1,"3,000+ BF",4849,33.45,81.1,355.0,0.2284,12.0,163.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+688107,688107,Robert Gasser,starter,T-1,300-999 BF,606,28.08,81.0,373.0,0.2172,11.8,163.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+527048,527048,Martin Perez,starter,T-1,"3,000+ BF",7666,36.24,80.7,476.0,0.1698,11.6,163.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+687562,687562,Jake Bennett,starter,T-1,300-999 BF,455,26.58,80.6,392.0,0.2058,11.5,163.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+674841,674841,Andrew Alvarez,mixed,T-1,300-999 BF,571,28.05,80.5,348.0,0.2316,25.8,169.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+547179,547179,Michael Lorenzen,starter,T-1,"3,000+ BF",4833,35.49,80.4,493.0,0.1631,11.2,163.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+680570,680570,Grayson Rodriguez,starter,T-1,"1,000-2,999 BF",1450,27.62,79.5,379.0,0.21,10.3,162.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+676879,676879,Aaron Ashby,reliever,T-1,"1,000-2,999 BF",1380,29.1,78.3,276.0,0.2842,33.8,105.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+608372,608372,Tomoyuki Sugano,starter,T-1,"1,000-2,999 BF",1331,37.72,78.3,545.0,0.1438,9.1,160.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+660271,660271,Shohei Ohtani,starter,T-1,"1,000-2,999 BF",2479,32.99,78.0,288.0,0.2709,8.8,160.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+687396,687396,Brent Headrick,reliever,T-1,300-999 BF,548,29.54,77.3,270.0,0.2863,32.8,104.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+687075,687075,Brandon Sproat,starter,T-1,300-999 BF,506,26.78,77.0,328.0,0.2351,7.9,159.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+670970,670970,Adrian Morejon,reliever,T-1,"1,000-2,999 BF",1236,28.34,76.1,277.0,0.2749,31.7,103.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+681347,681347,Mike Burrows,starter,T-1,300-999 BF,839,27.64,75.3,374.0,0.2014,6.1,157.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+663372,663372,Ryan Feltner,starter,T-1,"1,000-2,999 BF",2037,30.83,75.2,423.0,0.1777,6.0,157.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+607067,607067,Colin Rea,mixed,T-1,"3,000+ BF",3153,37.0,74.5,436.0,0.1706,19.7,163.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+663623,663623,Jake Irvin,starter,T-1,"1,000-2,999 BF",2556,30.36,72.9,367.0,0.1987,3.7,155.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+676083,676083,Janson Junk,starter,T-1,"1,000-2,999 BF",1159,31.46,72.1,419.0,0.1721,2.9,154.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+800311,800311,Didier Fuentes,reliever,T-1,300-999 BF,366,22.04,72.0,250.0,0.2878,27.6,99.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+656546,656546,Jeff Hoffman,reliever,T-1,"1,000-2,999 BF",2634,34.48,71.9,235.0,0.3056,27.4,99.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+668678,668678,Zac Gallen,starter,T-1,"3,000+ BF",4614,31.91,71.7,393.0,0.1824,2.5,154.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+696270,696270,Ryan Johnson,starter,T-1,300-999 BF,509,24.9,71.6,368.0,0.1946,2.5,154.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+683004,683004,Jack Leiter,starter,T-1,"1,000-2,999 BF",1174,27.19,71.6,313.0,0.2287,2.5,154.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+623454,623454,Drew Anderson,mixed,T-1,300-999 BF,660,33.28,71.2,304.0,0.2342,16.4,160.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+662253,662253,Andres Munoz,reliever,T-1,"1,000-2,999 BF",1286,28.45,69.0,210.0,0.3281,24.6,96.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+607192,607192,Tyler Glasnow,starter,T-1,"3,000+ BF",3373,33.85,68.9,230.0,0.299,0.0,151.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+681911,681911,Alex Vesia,reliever,T-1,"1,000-2,999 BF",1369,31.22,68.4,228.0,0.2999,23.9,95.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+607074,607074,Carlos Rodon,starter,T-1,"3,000+ BF",5718,34.55,68.0,272.0,0.25,0.0,150.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+650556,650556,Bryan Abreu,reliever,T-1,"1,000-2,999 BF",1637,30.19,67.9,226.0,0.3002,23.4,95.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+650644,650644,Aaron Civale,mixed,T-1,"3,000+ BF",3565,32.05,67.6,355.0,0.1904,12.8,156.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+686973,686973,Louie Varland,reliever,T-1,"1,000-2,999 BF",1230,29.56,67.4,246.0,0.2738,23.0,94.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+663969,663969,Tyler Phillips,mixed,T-1,"1,000-2,999 BF",1011,29.68,67.2,368.0,0.1824,12.5,156.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+681190,681190,Randy Vásquez,starter,T-1,"1,000-2,999 BF",1754,28.66,66.7,442.0,0.1507,0.0,149.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+605135,605135,Chris Bassitt,starter,T-1,"3,000+ BF",5870,38.35,66.7,362.0,0.1843,0.0,149.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+691799,691799,Grant Taylor,reliever,T-1,300-999 BF,493,25.11,66.4,216.0,0.3066,21.9,93.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+694477,694477,Chad Patrick,mixed,T-1,300-999 BF,944,28.88,66.1,298.0,0.2216,11.4,155.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+665795,665795,Edward Cabrera,starter,T-1,"1,000-2,999 BF",2194,29.22,65.9,288.0,0.2291,0.0,148.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+666171,666171,Ryan Zeferjahn,reliever,T-1,300-999 BF,625,29.34,65.5,229.0,0.2859,21.0,92.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+605280,605280,Clay Holmes,starter,T-1,"1,000-2,999 BF",2587,34.26,65.2,353.0,0.1849,0.0,147.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+681217,681217,Chase Silseth,reliever,T-1,300-999 BF,708,27.12,64.7,246.0,0.2636,20.3,92.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+669387,669387,Carmen Mlodzinski,mixed,T-1,"1,000-2,999 BF",1317,28.36,63.9,333.0,0.1921,9.2,152.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+665152,665152,Dean Kremer,starter,T-1,"3,000+ BF",3200,31.48,63.8,297.0,0.215,0.0,146.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+689254,689254,Mason Fluharty,reliever,T-1,300-999 BF,478,25.88,63.2,254.0,0.2489,18.8,90.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+641778,641778,Eric Lauer,starter,T-1,"3,000+ BF",3469,32.08,63.2,349.0,0.181,0.0,145.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+669194,669194,Ryne Nelson,starter,T-1,"1,000-2,999 BF",2311,29.41,62.9,322.0,0.1955,0.0,145.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+805123,805123,AJ Blubaugh,reliever,T-1,300-999 BF,525,26.99,62.7,261.0,0.2399,18.2,90.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+669276,669276,Dylan Lee,reliever,T-1,"1,000-2,999 BF",1079,32.91,62.7,227.0,0.276,18.2,90.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663687,663687,Hogan Harris,reliever,T-1,"1,000-2,999 BF",1177,30.51,62.7,251.0,0.2501,18.2,90.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+670990,670990,Yohan Ramirez,reliever,T-1,"1,000-2,999 BF",1276,32.15,62.6,238.0,0.2626,18.1,90.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+661395,661395,Jhoan Duran,reliever,T-1,"1,000-2,999 BF",1272,29.48,62.3,206.0,0.3024,17.8,89.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+656945,656945,Tanner Scott,reliever,T-1,"1,000-2,999 BF",2087,32.94,62.1,222.0,0.2802,17.7,89.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+837227,837227,Tatsuya Imai,mixed,T-1,300-999 BF,338,29.14,61.8,232.0,0.2658,7.0,150.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+681870,681870,Erik Sabrowski,reliever,T-1,300-999 BF,371,29.66,61.5,187.0,0.3297,17.1,89.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+680755,680755,Braydon Fisher,opener,T-1,300-999 BF,512,26.93,61.4,249.0,0.2462,4.9,121.0,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+687473,687473,Ryan Gusto,starter,T-1,300-999 BF,845,28.31,61.2,305.0,0.201,0.0,143.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+666661,666661,Juan Morillo,reliever,T-1,300-999 BF,416,28.28,61.1,235.0,0.2605,16.6,88.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+699134,699134,Bradgley Rodriguez,reliever,T-1,300-999 BF,332,23.62,60.8,229.0,0.2658,16.3,88.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+678394,678394,Brayan Bello,mixed,T-1,"1,000-2,999 BF",2841,28.12,60.1,320.0,0.188,5.4,149.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+642397,642397,Gregory Soto,reliever,T-1,"1,000-2,999 BF",1971,32.38,59.2,232.0,0.2556,14.7,86.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+665622,665622,Luis Medina,reliever,T-1,300-999 BF,992,28.16,59.1,221.0,0.2677,14.6,86.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+804267,804267,Zac Thornton,starter,T-1,300-999 BF,337,25.45,58.7,296.0,0.1983,0.0,141.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+656271,656271,Brock Burke,reliever,T-1,"1,000-2,999 BF",1423,30.9,58.5,260.0,0.2252,14.0,85.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+656464,656464,Kevin Ginkel,reliever,T-1,"1,000-2,999 BF",1369,33.27,58.4,237.0,0.246,13.9,85.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+670280,670280,David Bednar,reliever,T-1,"1,000-2,999 BF",1597,32.72,58.0,217.0,0.2675,13.5,85.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+660825,660825,Eduard Bazardo,reliever,T-1,300-999 BF,862,31.83,57.8,241.0,0.2396,13.3,85.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+683618,683618,Edgardo Henriquez,reliever,T-1,300-999 BF,334,25.02,57.7,210.0,0.2745,13.2,85.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663776,663776,Patrick Sandoval,starter,T-1,"1,000-2,999 BF",2655,30.7,57.1,256.0,0.2231,0.0,139.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+670329,670329,Rico Garcia,reliever,T-1,300-999 BF,576,33.47,57.0,233.0,0.2446,12.5,84.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+682842,682842,Abner Uribe,reliever,T-1,300-999 BF,725,27.03,56.4,210.0,0.2681,11.9,83.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+702275,702275,JR Ritchie,mixed,T-1,300-999 BF,326,24.01,56.2,265.0,0.212,1.5,145.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+607200,607200,Erick Fedde,mixed,T-1,"3,000+ BF",3967,34.34,56.1,356.0,0.1577,1.4,145.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+666808,666808,Camilo Doval,reliever,T-1,"1,000-2,999 BF",1498,29.99,55.9,227.0,0.2463,11.4,83.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+689147,689147,Orion Kerkering,reliever,T-1,300-999 BF,805,26.24,55.7,228.0,0.2443,11.2,83.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+622554,622554,Seranthony Dominguez,reliever,T-1,"1,000-2,999 BF",1551,32.6,55.7,219.0,0.2543,11.2,83.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+669199,669199,Lake Bachar,opener,T-1,300-999 BF,694,32.08,55.6,228.0,0.2435,0.0,115.2,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+621237,621237,Jose Alvarado,reliever,T-1,"1,000-2,999 BF",1859,32.11,55.5,225.0,0.2464,11.0,82.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+676534,676534,Calvin Faucher,reliever,T-1,"1,000-2,999 BF",1005,31.77,55.5,233.0,0.2381,11.0,82.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+702273,702273,Noah Schultz,starter,T-1,300-999 BF,324,23.9,55.4,257.0,0.2157,0.0,137.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+518585,518585,Fernando Cruz,reliever,T-1,"1,000-2,999 BF",1065,37.26,55.0,190.0,0.2903,10.6,82.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+592791,592791,Jameson Taillon,starter,T-1,"3,000+ BF",5498,35.62,54.5,289.0,0.1886,0.0,137.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+685299,685299,Tanner Gordon,mixed,T-1,300-999 BF,970,29.68,54.5,302.0,0.1802,0.0,143.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+676263,676263,Jack Dreyer,reliever,T-1,300-999 BF,568,28.34,54.5,211.0,0.2576,10.0,81.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+656848,656848,Michael Petersen,reliever,T-1,300-999 BF,438,33.13,54.3,207.0,0.2619,9.9,81.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+579328,579328,Yusei Kikuchi,starter,T-1,"3,000+ BF",4548,36.04,54.3,243.0,0.223,0.0,136.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+656730,656730,Trevor Megill,reliever,T-1,"1,000-2,999 BF",1076,33.57,54.1,200.0,0.2703,9.6,81.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+666277,666277,George Soriano,reliever,T-1,300-999 BF,822,28.27,53.9,241.0,0.2236,9.5,81.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+683769,683769,Hunter Gaddis,reliever,T-1,"1,000-2,999 BF",1031,29.23,53.8,230.0,0.234,9.3,81.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+615698,615698,Cal Quantrill,mixed,T-1,"3,000+ BF",4020,32.39,53.7,313.0,0.1718,0.0,142.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+675848,675848,Juan Mejia,reliever,T-1,300-999 BF,584,26.99,53.5,240.0,0.2232,9.0,80.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+641329,641329,Bryan Baker,reliever,T-1,"1,000-2,999 BF",1092,32.58,53.2,207.0,0.2578,8.8,80.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+678906,678906,Kai-Wei Teng,mixed,T-1,300-999 BF,523,28.58,53.2,239.0,0.2224,0.0,142.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+641793,641793,Zack Littell,mixed,T-1,"3,000+ BF",3054,31.74,53.1,335.0,0.1584,0.0,142.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+656794,656794,Sean Newcomb,opener,T-1,"1,000-2,999 BF",2668,34.05,53.1,247.0,0.215,0.0,112.7,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+656288,656288,Griffin Canning,mixed,T-1,"1,000-2,999 BF",2893,31.14,53.0,260.0,0.2037,0.0,142.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+687330,687330,Kevin Kelly,reliever,T-1,"1,000-2,999 BF",1004,29.59,53.0,240.0,0.2208,8.5,80.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+595345,595345,Steven Okert,reliever,T-1,"1,000-2,999 BF",1510,35.98,52.8,210.0,0.2512,8.3,80.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+680742,680742,Jonathan Bowlan,reliever,T-1,300-999 BF,440,30.58,52.5,188.0,0.279,8.1,80.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+453286,453286,Max Scherzer,starter,T-1,"3,000+ BF",12351,42.93,52.5,282.0,0.1858,0.0,135.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+547973,547973,Aroldis Chapman,reliever,T-1,"3,000+ BF",3554,39.34,52.4,169.0,0.3111,8.0,79.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+657097,657097,Jacob Webb,reliever,T-1,"1,000-2,999 BF",1344,33.88,52.4,224.0,0.2338,7.9,79.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+693686,693686,Spencer Miles,mixed,T-1,300-999 BF,388,26.93,52.3,225.0,0.2331,0.0,141.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+656641,656641,Jake Latz,reliever,T-1,300-999 BF,852,31.23,52.0,204.0,0.2551,7.5,79.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+805299,805299,Brandyn Garcia,reliever,T-1,100-299 BF,258,27.09,51.8,187.0,0.2775,7.3,79.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+686790,686790,Trevor McDonald,starter,T-1,300-999 BF,380,26.34,51.8,262.0,0.1975,0.0,134.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+596133,596133,Luke Weaver,reliever,T-1,"3,000+ BF",3367,33.86,51.7,196.0,0.2633,7.2,79.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+702193,702193,Andrew Morris,reliever,T-1,300-999 BF,321,25.83,51.7,234.0,0.2209,7.2,79.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+678606,678606,Jose Ferrer,reliever,T-1,300-999 BF,890,27.33,51.6,256.0,0.2021,7.2,79.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+669062,669062,Erik Miller,reliever,T-1,300-999 BF,639,29.38,51.6,185.0,0.2786,7.1,79.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+592773,592773,Ryne Stanek,reliever,T-1,"1,000-2,999 BF",2223,35.93,51.5,223.0,0.2303,7.0,78.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+665660,665660,Elvis Alvarado,reliever,T-1,300-999 BF,412,28.35,51.2,191.0,0.2678,6.7,78.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+625643,625643,Reynaldo Lopez,mixed,T-1,"3,000+ BF",3805,33.49,51.2,241.0,0.2125,0.0,140.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+660853,660853,Enyel De Los Santos,reliever,T-1,"1,000-2,999 BF",1636,31.52,50.7,230.0,0.2202,6.2,78.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+672782,672782,Yoendrys Gómez,reliever,T-1,300-999 BF,636,27.71,50.6,233.0,0.2177,6.1,78.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+605288,605288,Adrian Houser,mixed,T-1,"3,000+ BF",3607,34.41,50.5,316.0,0.1596,0.0,139.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+820862,820862,José Fermin,reliever,T-1,300-999 BF,390,25.59,50.5,198.0,0.2551,6.0,77.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+689296,689296,Anthony Nunez,reliever,T-1,100-299 BF,255,25.97,50.2,199.0,0.2528,5.8,77.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+641302,641302,Tyler Alexander,opener,T-1,"1,000-2,999 BF",2636,32.96,50.1,266.0,0.1882,0.0,109.7,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+670036,670036,Matt Festa,reliever,T-1,"1,000-2,999 BF",1018,34.31,50.0,217.0,0.2304,5.5,77.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+682120,682120,Tim Herrin,reliever,T-1,300-999 BF,812,30.73,49.5,217.0,0.2284,14.8,82.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+687312,687312,Gabriel Hughes,starter,T-1,100-299 BF,283,25.86,48.8,236.0,0.207,11.6,152.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+676617,676617,Riley O'Brien,reliever,T-1,300-999 BF,535,32.4,48.0,214.0,0.2243,13.3,80.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+664991,664991,Grant Wolfram,reliever,T-1,300-999 BF,359,30.55,47.9,192.0,0.2496,13.2,80.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+663542,663542,Bryan Hudson,opener,T-1,300-999 BF,632,30.15,47.9,222.0,0.2152,12.8,102.1,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+676477,676477,Garrett Whitlock,reliever,T-1,"1,000-2,999 BF",1479,31.05,47.8,171.0,0.2799,13.2,80.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+679883,679883,Luinder Avila,mixed,T-1,300-999 BF,365,25.86,47.7,231.0,0.2066,17.4,137.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+628452,628452,Raisel Iglesias,reliever,T-1,"3,000+ BF",3201,37.49,47.2,190.0,0.2489,12.6,79.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+700669,700669,Gordon Graceffo,reliever,T-1,300-999 BF,550,27.29,47.0,231.0,0.2033,12.3,79.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+669330,669330,Tyler Wells,reliever,T-1,"1,000-2,999 BF",1543,32.85,46.4,194.0,0.2398,11.7,79.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+571578,571578,Patrick Corbin,starter,T-1,"3,000+ BF",9169,37.95,46.4,264.0,0.1756,9.2,150.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+676962,676962,Ben Brown,mixed,T-1,300-999 BF,959,27.81,46.2,188.0,0.2464,15.9,136.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663460,663460,Kris Bubic,starter,T-1,"1,000-2,999 BF",2256,29.86,46.2,190.0,0.2431,9.0,150.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+805427,805427,Drew Sommers,reliever,T-1,100-299 BF,188,26.88,45.7,147.0,0.3113,11.0,78.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+673513,673513,Yuki Matsui,reliever,T-1,300-999 BF,789,31.67,45.6,188.0,0.2425,10.9,78.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663738,663738,Daniel Lynch,mixed,T-1,"1,000-2,999 BF",1953,30.62,45.5,276.0,0.1648,15.2,135.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+669711,669711,Greg Weissert,reliever,T-1,300-999 BF,931,32.4,45.4,207.0,0.2189,10.7,77.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+641835,641835,Tim Mayza,opener,T-1,"1,000-2,999 BF",1615,35.46,45.4,220.0,0.206,10.3,99.6,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+665871,665871,Javier Assad,mixed,T-1,"1,000-2,999 BF",1784,29.92,44.8,258.0,0.1734,14.5,134.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+594580,594580,Sam Moll,reliever,T-1,"1,000-2,999 BF",1024,35.49,44.7,205.0,0.2181,10.0,77.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+677865,677865,Justin Bruihl,reliever,T-1,300-999 BF,732,30.01,44.7,256.0,0.1747,10.0,77.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+623352,623352,Josh Hader,reliever,T-1,"1,000-2,999 BF",2186,33.23,44.6,141.0,0.3163,9.9,77.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+666974,666974,Yennier Cano,reliever,T-1,"1,000-2,999 BF",1084,33.31,44.5,204.0,0.2178,9.8,77.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+622663,622663,Luis Severino,starter,T-1,"3,000+ BF",4759,33.36,44.5,222.0,0.2003,7.3,148.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+664076,664076,Garrett Cleavinger,reliever,T-1,300-999 BF,918,33.19,44.4,157.0,0.2822,9.7,76.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+674444,674444,Steven Cruz,reliever,T-1,300-999 BF,515,28.04,44.2,183.0,0.2422,9.5,76.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+573124,573124,Taylor Rogers,reliever,T-1,"1,000-2,999 BF",2532,36.54,44.0,213.0,0.2062,9.3,76.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+667297,667297,Tommy Nance,reliever,T-1,300-999 BF,800,36.28,44.0,183.0,0.2402,9.3,76.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+673540,673540,Kodai Senga,mixed,T-1,"1,000-2,999 BF",1479,34.41,43.8,188.0,0.2329,13.4,133.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+668984,668984,Casey Legumina,opener,T-1,300-999 BF,632,30.03,43.7,224.0,0.1956,8.7,98.0,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+642100,642100,Gabe Speier,reliever,T-1,300-999 BF,926,32.22,43.7,167.0,0.262,9.0,76.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+573204,573204,Caleb Thielbar,reliever,T-1,"1,000-2,999 BF",1758,40.41,43.5,178.0,0.2443,8.8,76.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+656638,656638,Alex Lange,reliever,T-1,"1,000-2,999 BF",1092,31.75,43.2,200.0,0.2161,8.5,75.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+670245,670245,Ryan Watson,reliever,T-1,300-999 BF,307,29.62,43.0,201.0,0.2136,8.3,75.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+623149,623149,Paul Sewald,reliever,T-1,"1,000-2,999 BF",1863,37.1,42.9,187.0,0.2289,8.2,75.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+670950,670950,Trevor Richards,reliever,T-1,"1,000-2,999 BF",2775,34.13,42.8,206.0,0.2071,8.1,75.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+663558,663558,Jovani Moran,reliever,T-1,300-999 BF,678,30.18,42.8,168.0,0.2544,8.1,75.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+680573,680573,Simeon Woods Richardson,mixed,T-1,"1,000-2,999 BF",1387,26.76,42.7,232.0,0.1846,12.4,132.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+663947,663947,Tyler Holton,reliever,T-1,"1,000-2,999 BF",1330,31.05,42.6,217.0,0.1959,7.9,75.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+641755,641755,Tyler Kinley,reliever,T-1,"1,000-2,999 BF",1670,36.41,42.6,199.0,0.2138,7.9,75.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+687911,687911,Bryan King,reliever,T-1,300-999 BF,662,30.65,42.3,201.0,0.2108,7.6,74.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+622088,622088,Tejay Antone,reliever,T-1,300-999 BF,535,33.57,42.2,183.0,0.2311,7.5,74.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+621112,621112,Paul Blackburn,reliever,T-1,"1,000-2,999 BF",2361,33.57,42.2,213.0,0.1977,7.5,74.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+623211,623211,Huascar Brazoban,opener,T-1,"1,000-2,999 BF",1144,37.71,41.9,210.0,0.1997,6.8,96.1,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+657514,657514,Brennan Bernardino,reliever,T-1,300-999 BF,946,35.46,41.8,219.0,0.1905,7.1,74.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+669713,669713,Hayden Wesneski,starter,T-1,"1,000-2,999 BF",1171,29.57,41.2,202.0,0.2041,4.0,145.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+668941,668941,JoJo Romero,reliever,T-1,"1,000-2,999 BF",1041,30.81,41.0,188.0,0.2187,6.3,73.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+695418,695418,Brad Lord,reliever,T-1,300-999 BF,903,27.38,41.0,194.0,0.2115,6.3,73.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+642701,642701,Dennis Santana,reliever,T-1,"1,000-2,999 BF",1468,31.22,41.0,196.0,0.2096,6.3,73.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+681982,681982,Grant Anderson,reliever,T-1,300-999 BF,808,30.03,40.9,179.0,0.2287,6.2,73.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+687273,687273,Quinn Mathews,starter,T-1,100-299 BF,211,26.74,40.8,185.0,0.2209,3.6,144.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+642207,642207,Devin Williams,reliever,T-1,"1,000-2,999 BF",1395,32.77,40.8,140.0,0.2906,6.1,73.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+686799,686799,Jack Kochanowicz,starter,T-1,"1,000-2,999 BF",1074,26.52,40.7,259.0,0.157,3.5,144.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+681892,681892,Kody Funderburk,reliever,T-1,300-999 BF,613,30.59,40.5,187.0,0.2165,5.8,73.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+668873,668873,Caleb Kilian,reliever,T-1,300-999 BF,346,30.08,40.2,162.0,0.2482,5.5,72.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+642528,642528,Jonathan Loaisiga,reliever,T-1,"1,000-2,999 BF",1318,32.66,40.1,214.0,0.1877,5.4,72.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+670167,670167,John Schreiber,reliever,T-1,"1,000-2,999 BF",1338,33.32,40.1,211.0,0.19,5.4,72.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+548384,548384,Brooks Raley,reliever,T-1,"1,000-2,999 BF",1269,39.0,40.0,183.0,0.2187,5.3,72.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+571927,571927,Steven Matz,mixed,T-1,"3,000+ BF",4625,36.09,40.0,230.0,0.1739,9.7,129.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+640448,640448,Kyle Finnegan,reliever,T-1,"1,000-2,999 BF",1727,35.82,39.9,207.0,0.193,5.2,72.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+690925,690925,Clayton Beeter,reliever,T-1,300-999 BF,328,28.73,39.8,166.0,0.239,5.1,72.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+669084,669084,DL Hall,reliever,T-1,300-999 BF,738,28.78,39.5,167.0,0.2369,4.8,72.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+695549,695549,Jackson Jobe,starter,T-1,300-999 BF,427,24.92,39.4,169.0,0.2336,2.2,143.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+689266,689266,Dylan Dodd,reliever,T-1,300-999 BF,503,29.07,39.3,158.0,0.2492,4.6,71.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+669165,669165,Kyle Hurt,reliever,T-1,100-299 BF,231,29.09,39.2,147.0,0.2661,4.5,71.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+682608,682608,Peyton Gray,reliever,T-1,100-299 BF,249,32.08,39.2,169.0,0.2319,4.5,71.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+608718,608718,Brent Suter,reliever,T-1,"1,000-2,999 BF",2864,37.84,39.1,206.0,0.1899,4.4,71.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+680767,680767,Victor Vodnik,reliever,T-1,300-999 BF,845,27.73,38.9,200.0,0.1946,4.2,71.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+664199,664199,Taylor Clarke,reliever,T-1,"1,000-2,999 BF",1709,34.13,38.9,222.0,0.1748,4.2,71.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+664299,664299,Cristian Javier,mixed,T-1,"1,000-2,999 BF",2493,30.26,38.8,188.0,0.206,8.5,128.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+660761,660761,Jose Suarez,reliever,T-1,"1,000-2,999 BF",2036,29.49,38.7,176.0,0.2196,4.0,71.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+669456,669456,Shane Bieber,starter,T-1,"3,000+ BF",3816,32.08,38.7,192.0,0.2019,1.5,142.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+593974,593974,Wandy Peralta,opener,T-1,"1,000-2,999 BF",2280,35.93,38.6,237.0,0.1628,3.6,92.9,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+701519,701519,Travis Adams,reliever,T-1,300-999 BF,405,27.45,37.9,161.0,0.2362,3.2,70.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+663855,663855,Jordan Hicks,reliever,T-1,"1,000-2,999 BF",2052,30.81,37.9,163.0,0.2319,3.2,70.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+669020,669020,Ryan Rolison,reliever,T-1,300-999 BF,449,29.97,37.8,192.0,0.1969,3.1,70.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+668390,668390,Cole Winn,reliever,T-1,300-999 BF,454,27.6,37.8,169.0,0.224,3.1,70.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+572955,572955,Pierce Johnson,reliever,T-1,"1,000-2,999 BF",1543,36.14,37.6,174.0,0.2164,2.9,70.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+670059,670059,Colin Holderman,reliever,T-1,300-999 BF,928,31.73,37.5,176.0,0.2127,2.8,70.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+571945,571945,Miles Mikolas,mixed,T-1,"3,000+ BF",5716,38.85,37.5,292.0,0.1283,7.2,127.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+445276,445276,Kenley Jansen,reliever,T-1,"3,000+ BF",3860,39.75,37.3,152.0,0.2454,2.6,69.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+694918,694918,Blade Tidwell,starter,T-1,300-999 BF,313,26.06,37.2,188.0,0.1982,0.0,141.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+552640,552640,Andrew Kittredge,reliever,T-1,"1,000-2,999 BF",1604,37.29,37.0,172.0,0.2155,2.3,69.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+677976,677976,Randy Dobnak,starter,T-1,300-999 BF,931,32.45,37.0,230.0,0.1604,0.0,141.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+664126,664126,Pete Fairbanks,reliever,T-1,"1,000-2,999 BF",1288,33.54,36.5,141.0,0.2593,1.8,69.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+676979,676979,Garrett Crochet,starter,T-1,"1,000-2,999 BF",1863,28.03,36.4,121.0,0.301,0.0,140.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+643511,643511,Tyler Rogers,reliever,T-1,"1,000-2,999 BF",2030,36.54,36.2,241.0,0.1504,1.5,68.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+815083,815083,Mitch Farris,reliever,T-1,300-999 BF,365,26.37,36.2,151.0,0.2398,1.5,68.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+663767,663767,Chase Shugart,reliever,T-1,300-999 BF,440,30.68,36.0,156.0,0.2315,1.3,68.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+696147,696147,Sam Bachman,reliever,T-1,300-999 BF,388,27.75,35.8,161.0,0.2223,1.1,68.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+489446,489446,Kirby Yates,reliever,T-1,"1,000-2,999 BF",2061,40.27,35.7,136.0,0.2631,1.0,68.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+695380,695380,Alex Hoppe,reliever,T-1,100-299 BF,192,28.54,35.0,147.0,0.2383,0.3,67.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+641941,641941,Emilio Pagan,reliever,T-1,"1,000-2,999 BF",2224,36.15,35.0,137.0,0.2553,0.3,67.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+669093,669093,Jeremiah Estrada,reliever,T-1,300-999 BF,763,28.66,34.9,111.0,0.3127,0.2,67.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+605483,605483,Blake Snell,starter,T-1,"3,000+ BF",4964,34.57,34.8,121.0,0.2876,0.0,138.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+642121,642121,Cole Sulser,reliever,T-1,300-999 BF,950,37.3,34.8,156.0,0.2231,0.1,67.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+681895,681895,Evan Sisk,reliever,T-1,100-299 BF,277,30.19,34.8,139.0,0.2502,0.1,67.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+677955,677955,Jaden Hill,reliever,T-1,300-999 BF,355,27.52,34.7,155.0,0.2243,0.0,67.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+688642,688642,Zach Agnos,reliever,T-1,300-999 BF,545,26.87,34.6,219.0,0.1582,0.0,67.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+690928,690928,Hunter Dobbins,mixed,T-1,300-999 BF,487,27.84,34.3,166.0,0.2062,4.0,124.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+703725,703725,Luis Gastelum,reliever,T-1,100-299 BF,152,25.76,34.3,128.0,0.268,0.0,66.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+681916,681916,Dylan Smith,reliever,T-1,100-299 BF,225,27.09,34.1,146.0,0.2331,0.0,66.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+686930,686930,Mason Barnett,mixed,T-1,300-999 BF,333,26.64,34.0,163.0,0.2093,3.7,123.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+656529,656529,Sam Hentges,reliever,T-1,"1,000-2,999 BF",1050,30.95,33.9,145.0,0.2346,0.0,66.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+694346,694346,Trey Gibson,starter,T-1,100-299 BF,185,25.12,33.9,160.0,0.2115,0.0,138.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+666142,666142,Cole Ragans,starter,T-1,"1,000-2,999 BF",1736,29.55,33.8,113.0,0.2996,0.0,137.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+686993,686993,Justin Sterner,reliever,T-1,300-999 BF,469,30.84,33.6,146.0,0.2305,0.0,66.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663574,663574,Tony Santillan,reliever,T-1,300-999 BF,918,30.21,33.5,148.0,0.2255,0.0,66.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+621345,621345,A. J. Minter,reliever,T-1,"1,000-2,999 BF",1668,33.83,33.4,148.0,0.2252,0.0,65.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+622608,622608,Antonio Senzatela,reliever,T-1,"3,000+ BF",3935,32.44,33.3,209.0,0.1592,0.0,65.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+675911,675911,Spencer Strider,starter,T-1,"1,000-2,999 BF",2046,28.67,33.3,133.0,0.2499,0.0,137.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+605540,605540,Brandon Woodruff,starter,T-1,"3,000+ BF",3158,34.38,33.0,124.0,0.2666,0.0,137.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+694335,694335,Matt Svanson,reliever,T-1,300-999 BF,441,28.41,32.8,143.0,0.2301,0.0,65.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+687377,687377,Orlando Ribalta,reliever,T-1,300-999 BF,321,29.32,32.4,144.0,0.2253,0.0,65.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+656234,656234,Jake Bird,reliever,T-1,"1,000-2,999 BF",1197,31.57,32.4,140.0,0.2317,0.0,65.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+668674,668674,Lucas Erceg,reliever,T-1,300-999 BF,981,32.17,32.4,174.0,0.1861,0.0,64.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+806188,806188,Cade Gibson,reliever,T-1,300-999 BF,451,29.36,32.3,161.0,0.2007,0.0,64.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+518886,518886,Craig Kimbrel,reliever,T-1,"3,000+ BF",3502,39.09,32.2,145.0,0.222,0.0,64.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+606996,606996,Kyle Hart,reliever,T-1,300-999 BF,514,34.6,32.0,152.0,0.2105,0.0,64.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+621121,621121,Lance McCullers,starter,T-1,"3,000+ BF",3486,33.74,31.8,141.0,0.2255,0.0,135.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+807739,807739,Kade Anderson,starter,T-1,100-299 BF,146,22.98,31.6,139.0,0.2269,0.0,135.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+682825,682825,Luis Mey,reliever,T-1,100-299 BF,261,26.02,31.5,117.0,0.2687,0.0,64.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+596001,596001,Jakob Junis,reliever,T-1,"3,000+ BF",3839,34.79,31.3,174.0,0.1802,0.0,63.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+663568,663568,Stephen Kolek,starter,T-1,300-999 BF,896,30.2,31.0,184.0,0.1691,0.0,135.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+623474,623474,Jimmy Herget,reliever,T-1,"1,000-2,999 BF",1220,33.81,31.0,147.0,0.2102,0.0,63.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+681810,681810,Austin Warren,reliever,T-1,300-999 BF,452,31.4,30.9,128.0,0.2402,0.0,63.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+676604,676604,Tyler Zuber,reliever,T-1,300-999 BF,471,32.04,30.8,134.0,0.2308,0.0,63.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+683352,683352,Mitch Bratt,starter,T-1,100-299 BF,194,23.99,30.8,168.0,0.1828,0.0,134.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+621074,621074,Michael Rucker,reliever,T-1,300-999 BF,717,33.18,30.7,124.0,0.2477,0.0,63.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+663978,663978,Chris Paddack,mixed,T-1,"1,000-2,999 BF",2708,31.48,30.6,185.0,0.1656,0.3,120.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+696519,696519,Samy Natera,reliever,T-1,100-299 BF,131,27.65,30.5,99.0,0.3069,0.0,63.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+702021,702021,Will Dion,reliever,T-1,100-299 BF,201,27.2,30.3,117.0,0.2595,0.0,62.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+695239,695239,Robby Ahlstrom,reliever,T-1,100-299 BF,164,28.04,30.3,141.0,0.2151,0.0,62.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+668881,668881,Hunter Greene,starter,T-1,"1,000-2,999 BF",2181,27.9,30.3,108.0,0.2801,0.0,134.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+592155,592155,Cam Booser,reliever,T-1,300-999 BF,478,35.16,30.2,121.0,0.2507,0.0,62.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+676760,676760,Ron Marinaccio,reliever,T-1,300-999 BF,787,32.0,30.2,151.0,0.1994,0.0,62.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+694361,694361,Will Klein,reliever,T-1,100-299 BF,297,27.59,30.2,119.0,0.2525,0.0,62.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+663878,663878,Nate Pearson,reliever,T-1,300-999 BF,894,30.86,29.7,144.0,0.2061,0.0,62.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+621381,621381,Matt Strahm,reliever,T-1,"1,000-2,999 BF",2291,35.63,29.0,126.0,0.2299,0.0,61.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+688158,688158,David Morgan,reliever,T-1,300-999 BF,355,27.68,28.7,118.0,0.2425,0.0,61.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+682227,682227,Brandon Williamson,starter,T-1,300-999 BF,781,29.25,28.7,164.0,0.1753,0.0,132.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+663423,663423,Trent Thornton,reliever,T-1,"1,000-2,999 BF",1910,33.75,28.7,154.0,0.1862,0.0,61.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+676775,676775,Keaton Winn,reliever,T-1,300-999 BF,628,29.36,28.6,143.0,0.201,0.0,61.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+684974,684974,Craig Yoho,reliever,T-1,100-299 BF,205,27.69,28.6,121.0,0.2369,0.0,61.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+800600,800600,Jackson Kent,starter,T-1,100-299 BF,170,24.39,28.6,145.0,0.198,0.0,132.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+685126,685126,Brandon Eisert,reliever,T-1,300-999 BF,521,29.45,28.1,116.0,0.2418,0.0,60.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+686580,686580,Justin Slaten,reliever,T-1,300-999 BF,498,29.79,27.8,114.0,0.2433,0.0,60.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+664875,664875,Justin Lawrence,reliever,T-1,"1,000-2,999 BF",1128,32.6,27.7,122.0,0.2262,0.0,60.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+689818,689818,David Sandlin,mixed,T-1,100-299 BF,167,26.35,27.7,122.0,0.2272,0.0,117.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+594027,594027,Tayron Guerrero,reliever,T-1,300-999 BF,659,36.47,27.7,121.0,0.2287,0.0,60.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+542888,542888,Shawn Armstrong,reliever,T-1,"1,000-2,999 BF",1941,36.8,27.4,123.0,0.2232,0.0,59.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+663893,663893,Brendon Little,reliever,T-1,300-999 BF,626,30.89,27.3,98.0,0.2798,0.0,59.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+694037,694037,Daniel Palencia,reliever,T-1,300-999 BF,526,27.4,27.2,108.0,0.2518,0.0,59.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+642232,642232,Ryan Yarbrough,reliever,T-1,"3,000+ BF",3740,35.5,27.2,149.0,0.1829,0.0,59.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+643410,643410,Mark Leiter,reliever,T-1,"1,000-2,999 BF",1688,36.3,27.1,108.0,0.2509,0.0,59.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+605447,605447,Jordan Romano,reliever,T-1,"1,000-2,999 BF",1293,34.19,26.9,114.0,0.2364,0.0,59.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+668933,668933,Graham Ashcraft,reliever,T-1,"1,000-2,999 BF",1873,29.38,26.9,119.0,0.2251,0.0,59.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+672335,672335,Cionel Perez,reliever,T-1,"1,000-2,999 BF",1255,31.19,26.5,125.0,0.2111,0.0,59.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+669622,669622,Anthony Bender,reliever,T-1,300-999 BF,897,32.41,26.4,108.0,0.2437,0.0,59.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+696146,696146,Hagen Smith,reliever,T-1,100-299 BF,110,23.87,26.1,84.0,0.3092,0.0,58.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+663992,663992,Richard Lovelady,opener,T-1,300-999 BF,656,31.98,26.0,142.0,0.1833,0.0,80.2,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+607455,607455,Anthony Banda,reliever,T-1,"1,000-2,999 BF",1181,33.89,25.9,120.0,0.2156,0.0,58.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+657044,657044,Ryan Thompson,reliever,T-1,"1,000-2,999 BF",1183,35.01,25.6,144.0,0.1783,0.0,58.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+676755,676755,Isaac Mattson,reliever,T-1,300-999 BF,420,31.96,25.6,121.0,0.2122,0.0,58.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+696062,696062,Wilber Dotel,reliever,T-1,100-299 BF,182,24.76,25.6,111.0,0.2305,0.0,58.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+657612,657612,Tim Hill,reliever,T-1,"1,000-2,999 BF",1895,37.39,25.5,208.0,0.1227,0.0,58.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+669438,669438,Mason Englert,mixed,T-1,300-999 BF,710,27.66,25.5,120.0,0.2134,0.0,115.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+679358,679358,Eric Orze,reliever,T-1,300-999 BF,378,29.86,25.5,124.0,0.2052,0.0,58.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+608566,608566,German Marquez,starter,T-1,"3,000+ BF",5143,32.35,25.3,165.0,0.1536,0.0,129.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+667463,667463,John King,reliever,T-1,"1,000-2,999 BF",1290,32.79,25.3,156.0,0.1624,0.0,57.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+700249,700249,Cade Povich,starter,T-1,"1,000-2,999 BF",1000,27.22,25.1,117.0,0.2146,0.0,129.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+605130,605130,Scott Barlow,reliever,T-1,"1,000-2,999 BF",2091,34.53,25.0,114.0,0.2206,0.0,57.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+682989,682989,Victor Mederos,reliever,T-1,100-299 BF,273,26.06,25.0,112.0,0.2228,0.0,57.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+804636,804636,Jonah Tong,mixed,T-1,100-299 BF,221,24.03,25.0,104.0,0.2397,0.0,114.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+683175,683175,Connor Phillips,reliever,T-1,300-999 BF,339,26.16,25.0,107.0,0.233,12.5,62.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+670062,670062,Julian Garcia,reliever,T-1,100-299 BF,179,32.13,24.8,111.0,0.2232,12.3,62.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+671936,671936,Adam Macko,reliever,T-1,100-299 BF,145,26.5,24.7,109.0,0.2256,12.2,62.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+664141,664141,JT Brubaker,reliever,T-1,"1,000-2,999 BF",1756,33.62,24.6,144.0,0.1708,12.1,62.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+668964,668964,Tobias Myers,reliever,T-1,"1,000-2,999 BF",1019,28.9,24.4,125.0,0.1955,11.9,62.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+656986,656986,Bennett Sousa,reliever,T-1,300-999 BF,470,32.24,24.4,101.0,0.242,11.9,62.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+601713,601713,Nick Pivetta,starter,T-1,"3,000+ BF",5247,34.37,24.4,93.0,0.2615,12.5,114.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+595014,595014,Blake Treinen,reliever,T-1,"1,000-2,999 BF",2516,39.0,24.3,102.0,0.2375,11.8,61.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+664208,664208,Phil Maton,reliever,T-1,"1,000-2,999 BF",2154,34.27,24.2,98.0,0.2482,11.7,61.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+571948,571948,Hoby Milner,reliever,T-1,"1,000-2,999 BF",1614,36.46,24.2,136.0,0.1781,11.7,61.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+687931,687931,Carson Whisenhunt,starter,T-1,100-299 BF,266,26.69,24.2,134.0,0.1801,12.3,113.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+592094,592094,Jason Adam,reliever,T-1,"1,000-2,999 BF",1494,35.91,24.1,113.0,0.2132,11.6,61.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+641745,641745,Brad Keller,reliever,T-1,"3,000+ BF",3551,31.93,24.1,103.0,0.233,11.6,61.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+657571,657571,Caleb Ferguson,reliever,T-1,"1,000-2,999 BF",1562,31.0,23.9,113.0,0.2108,11.4,61.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+681402,681402,Gus Varland,reliever,T-1,300-999 BF,373,30.65,23.8,112.0,0.2134,11.3,61.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+674003,674003,Cody Bradford,starter,T-1,300-999 BF,735,29.35,23.8,144.0,0.1649,11.9,113.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+646241,646241,Enmanuel De Jesus,reliever,T-1,100-299 BF,212,30.55,23.7,108.0,0.2189,11.2,61.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+690279,690279,Mason Adams,starter,T-1,100-299 BF,124,27.35,23.6,99.0,0.2383,11.8,113.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+680744,680744,Ty Madden,reliever,T-1,100-299 BF,290,27.36,23.6,101.0,0.2333,11.1,61.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+676254,676254,Ryan Walker,reliever,T-1,300-999 BF,992,31.59,23.6,111.0,0.2115,11.1,61.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+669270,669270,Joel Kuhnel,reliever,T-1,300-999 BF,609,32.36,23.6,146.0,0.1612,11.0,61.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+623465,623465,Evan Phillips,reliever,T-1,"1,000-2,999 BF",1149,32.8,23.5,88.0,0.2657,11.0,61.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+686751,686751,Seth Johnson,reliever,T-1,100-299 BF,230,28.78,23.5,96.0,0.2452,10.9,61.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+694795,694795,Josh Ekness,reliever,T-1,100-299 BF,134,25.39,23.4,115.0,0.2034,10.8,60.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+700363,700363,AJ Smith-Shawver,mixed,T-1,300-999 BF,459,24.61,23.3,114.0,0.205,10.0,85.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+695684,695684,Elmer Rodriguez,starter,T-1,100-299 BF,125,23.87,23.0,116.0,0.1974,11.2,112.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+500779,500779,Jose Quintana,starter,T-1,"3,000+ BF",9024,38.43,22.9,153.0,0.1493,11.1,112.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+691946,691946,George Klassen,starter,T-1,100-299 BF,125,25.43,22.7,109.0,0.2086,10.9,112.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+676742,676742,Cam Sanders,reliever,T-1,100-299 BF,165,30.56,22.5,87.0,0.2579,10.0,60.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+677053,677053,Andrew Nardi,reliever,T-1,300-999 BF,629,28.87,22.4,84.0,0.2664,9.9,60.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+801403,801403,Chase Dollander,mixed,T-1,300-999 BF,630,25.68,22.4,104.0,0.2152,9.1,84.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+621383,621383,Tanner Banks,reliever,T-1,"1,000-2,999 BF",1226,35.69,22.3,103.0,0.2173,9.8,59.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+678020,678020,Seth Halvorsen,reliever,T-1,300-999 BF,360,27.36,22.2,112.0,0.1986,9.7,59.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+699823,699823,Tyler Davis,reliever,T-1,100-299 BF,128,28.74,22.1,102.0,0.2174,9.6,59.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+681867,681867,Cooper Criswell,reliever,T-1,300-999 BF,850,30.93,21.8,122.0,0.1793,9.3,59.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+621097,621097,Jacob Waguespack,reliever,T-1,300-999 BF,659,33.65,21.7,110.0,0.1973,9.2,59.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+663158,663158,Robert Suarez,reliever,T-1,300-999 BF,956,36.33,21.6,96.0,0.2246,9.0,59.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+676428,676428,Brant Hurter,reliever,T-1,300-999 BF,595,28.82,21.5,102.0,0.2112,9.0,59.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+669684,669684,Chris Murphy,reliever,T-1,300-999 BF,510,29.07,21.4,96.0,0.2233,8.9,59.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+683627,683627,Anthony Molina,mixed,T-1,300-999 BF,560,25.46,21.1,108.0,0.1953,7.8,83.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+544150,544150,Albert Suarez,reliever,T-1,"1,000-2,999 BF",1361,37.73,20.6,115.0,0.1791,8.0,58.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663362,663362,Matt Waldron,mixed,T-1,"1,000-2,999 BF",1017,30.76,20.2,109.0,0.1862,6.9,82.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+687606,687606,Paxton Schultz,reliever,T-1,100-299 BF,263,29.48,20.2,91.0,0.2214,7.7,57.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+676684,676684,Will Vest,reliever,T-1,"1,000-2,999 BF",1316,32.07,20.1,86.0,0.2341,7.6,57.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+683000,683000,Riley Cornelio,reliever,T-1,100-299 BF,160,27.07,20.0,82.0,0.2427,7.5,57.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+621242,621242,Edwin Diaz,reliever,T-1,"1,000-2,999 BF",2201,33.28,19.9,64.0,0.3118,7.4,57.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+686560,686560,Gavin Collyer,reliever,T-1,100-299 BF,113,26.14,19.8,91.0,0.2174,7.3,57.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+677020,677020,Josh Walker,reliever,T-1,100-299 BF,254,32.58,19.6,87.0,0.226,7.1,57.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+676664,676664,JP Sears,starter,T-1,"1,000-2,999 BF",2507,31.36,19.4,103.0,0.1889,7.6,109.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+680916,680916,Franco Aleman,reliever,T-1,100-299 BF,103,27.01,19.4,77.0,0.2515,6.9,57.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+807743,807743,Sean Sullivan,starter,T-1,100-299 BF,114,24.94,19.3,106.0,0.1825,7.5,109.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+691951,691951,Sam Aldegheri,mixed,T-1,100-299 BF,291,25.78,19.0,112.0,0.1691,5.6,81.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+476594,476594,Robert Stock,starter,T-1,300-999 BF,491,37.61,18.5,97.0,0.1904,6.7,108.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+676571,676571,PJ Poulin,opener,T-1,100-299 BF,263,30.93,18.5,99.0,0.1863,5.9,65.3,forecast bin (pooled roles),False,2026-12-02,02a2a13748d5
+680730,680730,Mitchell Parker,reliever,T-1,"1,000-2,999 BF",1549,27.76,18.4,104.0,0.1768,5.9,56.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+656240,656240,Scott Blewett,reliever,T-1,300-999 BF,476,31.22,18.4,90.0,0.2041,5.9,56.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+703615,703615,Jose Cabrera,mixed,T-1,100-299 BF,129,25.09,18.4,103.0,0.1788,5.0,80.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+688297,688297,Chris Roycroft,reliever,T-1,300-999 BF,445,30.03,18.3,104.0,0.1759,5.8,55.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+677961,677961,Cole Wilcox,reliever,T-1,100-299 BF,135,27.96,18.2,81.0,0.224,5.7,55.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+650960,650960,Daniel Duarte,reliever,T-1,100-299 BF,277,30.57,18.1,74.0,0.2448,5.6,55.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+690978,690978,Dax Fulton,reliever,T-1,100-299 BF,122,25.71,18.0,76.0,0.2363,5.5,55.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+814490,814490,Ethan Pecko,mixed,T-1,100-299 BF,140,24.85,18.0,98.0,0.1836,4.7,80.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+657424,657424,Matt Gage,reliever,T-1,300-999 BF,340,34.38,18.0,95.0,0.1895,5.5,55.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+519141,519141,Drew Pomeranz,reliever,T-1,"3,000+ BF",4006,38.6,17.9,95.0,0.189,5.4,55.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+696070,696070,Kendry Rojas,mixed,T-1,100-299 BF,130,24.59,17.8,74.0,0.2396,4.4,80.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+669620,669620,Brady Basso,mixed,T-1,300-999 BF,349,29.73,17.6,105.0,0.168,4.3,80.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+690953,690953,Mick Abel,mixed,T-1,100-299 BF,267,25.87,17.4,77.0,0.2263,4.1,79.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+669854,669854,Ronel Blanco,mixed,T-1,"1,000-2,999 BF",1276,33.83,17.2,79.0,0.2163,3.9,79.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+661563,661563,Luis Gil,mixed,T-1,"1,000-2,999 BF",1153,29.08,17.2,87.0,0.1971,3.9,79.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+642048,642048,Tayler Saucedo,reliever,T-1,300-999 BF,650,34.03,17.0,72.0,0.2379,4.5,54.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+702752,702752,Jonathan Pintaro,reliever,T-1,100-299 BF,136,29.65,17.0,75.0,0.2266,4.4,54.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+656222,656222,Jalen Beeks,reliever,T-1,"1,000-2,999 BF",1866,33.97,16.8,87.0,0.1915,4.2,54.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+683363,683363,Matt Wilkinson,starter,T-1,100-299 BF,110,24.56,16.7,81.0,0.2054,4.9,106.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+679885,679885,Justin Martinez,reliever,T-1,300-999 BF,487,25.92,16.4,58.0,0.2835,3.9,54.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+592779,592779,Brock Stewart,reliever,T-1,300-999 BF,925,35.74,16.1,67.0,0.2398,3.5,53.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+669947,669947,Jesse Scholtens,mixed,T-1,300-999 BF,624,33.23,15.7,84.0,0.1854,2.3,78.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+695534,695534,Chase Petty,mixed,T-1,100-299 BF,179,24.24,15.6,102.0,0.1539,2.3,78.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+681676,681676,Ryan Fernandez,reliever,T-1,300-999 BF,525,29.05,15.6,63.0,0.2493,3.1,53.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+702885,702885,Cesar Perdomo,starter,T-1,100-299 BF,104,25.39,15.6,86.0,0.1808,3.7,105.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+621016,621016,Jose Cuas,reliever,T-1,300-999 BF,663,33.01,15.5,70.0,0.2209,3.0,53.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+702474,702474,Mike Paredes,mixed,T-1,100-299 BF,154,26.93,15.5,100.0,0.1552,2.2,78.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+693313,693313,Carson Seymour,reliever,T-1,100-299 BF,296,28.54,15.4,84.0,0.1842,2.9,53.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+666374,666374,Matt Brash,reliever,T-1,300-999 BF,793,29.14,15.3,61.0,0.252,2.8,52.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+608337,608337,Lucas Giolito,mixed,T-1,"3,000+ BF",5011,32.96,14.4,82.0,0.1745,1.0,76.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+664353,664353,Jose Urquidy,reliever,T-1,"1,000-2,999 BF",1840,32.17,14.2,73.0,0.1948,1.7,51.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+689225,689225,Beau Brieske,reliever,T-1,300-999 BF,978,29.24,14.2,64.0,0.2207,1.7,51.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+680723,680723,Drew Rom,reliever,T-1,100-299 BF,253,27.54,14.2,65.0,0.218,1.7,51.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+694360,694360,Beck Way,reliever,T-1,100-299 BF,105,27.9,14.1,66.0,0.2138,1.6,51.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+543056,543056,Danny Coulombe,reliever,T-1,"1,000-2,999 BF",1398,37.68,14.1,75.0,0.1877,1.6,51.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+683232,683232,Nick Mears,reliever,T-1,300-999 BF,788,30.73,14.0,64.0,0.2189,1.5,51.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+805074,805074,Yunior Marte,mixed,T-1,100-299 BF,103,23.89,14.0,78.0,0.1782,0.6,76.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+805326,805326,Tyler Schweitzer,reliever,T-1,100-299 BF,154,26.78,13.9,86.0,0.1622,1.4,51.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+669211,669211,Keegan Akin,reliever,T-1,"1,000-2,999 BF",1679,32.25,13.8,65.0,0.2139,1.3,51.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+669060,669060,Bryse Wilson,reliever,T-1,"1,000-2,999 BF",2161,29.53,13.8,75.0,0.1844,1.3,51.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+671212,671212,Joe Boyle,starter,T-1,300-999 BF,593,27.88,13.8,56.0,0.246,2.0,103.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+573009,573009,Joe Mantiply,reliever,T-1,"1,000-2,999 BF",1034,36.33,13.7,70.0,0.1953,1.2,51.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+671345,671345,Jason Foley,reliever,T-1,300-999 BF,944,31.66,13.7,80.0,0.1715,1.2,51.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+665665,665665,Reiver Sanmartin,reliever,T-1,300-999 BF,474,31.21,13.6,69.0,0.1978,1.1,51.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+681799,681799,Ethan Roberts,reliever,T-1,300-999 BF,305,29.99,13.5,72.0,0.1877,1.0,51.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+689546,689546,Nick Davila,reliever,T-1,100-299 BF,119,28.61,13.5,83.0,0.1626,1.0,51.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+676395,676395,Robert Garcia,reliever,T-1,300-999 BF,718,31.04,13.5,58.0,0.231,1.0,51.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+673929,673929,Jordan Leasure,reliever,T-1,300-999 BF,489,28.88,13.4,54.0,0.2511,0.9,51.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+657756,657756,Connor Seabold,reliever,T-1,300-999 BF,681,31.43,13.3,68.0,0.1955,0.7,50.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+683409,683409,Angel Chivilli,reliever,T-1,300-999 BF,481,24.93,13.1,65.0,0.1998,0.6,50.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+696131,696131,Mason Black,reliever,T-1,300-999 BF,330,27.56,13.0,73.0,0.1777,0.5,50.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+690829,690829,Ben Joyce,reliever,T-1,100-299 BF,271,26.78,13.0,54.0,0.2415,0.5,50.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+679775,679775,Kyle Backhus,reliever,T-1,100-299 BF,209,29.41,12.8,60.0,0.212,0.3,50.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+663765,663765,Jake Woodford,reliever,T-1,"1,000-2,999 BF",1259,30.67,12.5,70.0,0.1789,0.0,50.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+607481,607481,Aaron Bummer,reliever,T-1,"1,000-2,999 BF",1728,33.77,12.4,60.0,0.2067,0.0,50.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+671162,671162,Connor Thomas,reliever,T-1,100-299 BF,149,29.09,12.2,67.0,0.184,0.0,49.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+673380,673380,Dedniel Núñez,reliever,T-1,100-299 BF,248,31.07,12.2,46.0,0.2624,0.0,49.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+664854,664854,Ryan Helsley,reliever,T-1,"1,000-2,999 BF",1382,32.95,12.0,47.0,0.2571,0.0,49.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+642546,642546,Jonathan Hernandez,reliever,T-1,300-999 BF,782,30.98,12.0,58.0,0.2083,0.0,49.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+687941,687941,Alec Gamboa,reliever,T-1,100-299 BF,132,30.45,12.0,62.0,0.1942,0.0,49.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+806960,806960,Luis Morales,mixed,T-1,100-299 BF,289,24.77,12.0,62.0,0.1928,0.0,74.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+660604,660604,Alan Rangel,mixed,T-1,100-299 BF,169,29.86,11.9,56.0,0.2133,0.0,74.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+592836,592836,Taijuan Walker,starter,T-1,"3,000+ BF",5538,34.88,11.7,74.0,0.1579,0.0,101.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+621366,621366,Ryan Borucki,reliever,T-1,"1,000-2,999 BF",1189,33.25,11.6,61.0,0.1903,0.0,49.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+672841,672841,Carlos Vargas,reliever,T-1,300-999 BF,434,27.72,11.5,60.0,0.1931,0.0,49.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+685801,685801,Hunter Bigge,reliever,T-1,100-299 BF,218,29.05,11.4,55.0,0.2078,0.0,49.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+623437,623437,Justin Topa,reliever,T-1,300-999 BF,751,36.32,11.3,66.0,0.1716,0.0,48.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+680604,680604,Blas Castano,reliever,T-1,100-299 BF,127,28.81,11.2,56.0,0.2012,0.0,48.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+621053,621053,Tyler Ferguson,reliever,T-1,300-999 BF,531,33.74,11.1,47.0,0.2371,0.0,48.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+671111,671111,Sammy Peralta,reliever,T-1,300-999 BF,326,29.14,11.0,54.0,0.2037,0.0,48.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+691769,691769,Philip Abner,reliever,T-1,100-299 BF,104,25.16,10.9,59.0,0.1847,0.0,48.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+680802,680802,Ryan Weiss,mixed,T-1,100-299 BF,131,30.55,10.8,51.0,0.2134,0.0,73.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+660787,660787,Yerry De Los Santos,reliever,T-1,300-999 BF,470,29.55,10.7,55.0,0.1943,0.0,48.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+664129,664129,Geoff Hartlieb,reliever,T-1,300-999 BF,530,33.56,10.5,55.0,0.1912,0.0,48.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+689520,689520,Cody Laweryson,reliever,T-1,100-299 BF,104,29.14,10.4,45.0,0.2304,0.0,48.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+687209,687209,Zach Maxwell,reliever,T-1,100-299 BF,110,26.43,10.2,46.0,0.2211,0.0,47.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+694462,694462,Hurston Waldrep,mixed,T-1,300-999 BF,321,25.33,10.0,48.0,0.2086,0.0,72.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+669212,669212,Eli Morgan,reliever,T-1,"1,000-2,999 BF",1227,31.13,9.9,51.0,0.1928,0.0,47.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+677161,677161,Zack Kelly,reliever,T-1,300-999 BF,566,32.33,9.8,44.0,0.2206,0.0,47.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+669724,669724,Brenan Hanifee,reliever,T-1,300-999 BF,496,29.09,9.8,60.0,0.1644,0.0,47.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+676680,676680,Tom Cosgrove,reliever,T-1,300-999 BF,371,31.04,9.7,47.0,0.2052,0.0,47.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+668820,668820,Max Kranick,reliever,T-1,300-999 BF,443,29.94,9.6,56.0,0.1702,0.0,47.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+592866,592866,Trevor Williams,reliever,T-1,"3,000+ BF",4481,35.18,9.5,45.0,0.2112,0.0,47.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663485,663485,Cole Sands,reliever,T-1,300-999 BF,890,29.95,9.4,42.0,0.2274,0.0,47.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+672582,672582,Angel Zerpa,reliever,T-1,300-999 BF,815,27.76,9.4,46.0,0.2048,0.0,46.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+669371,669371,Cole Henry,reliever,T-1,300-999 BF,311,27.96,9.3,42.0,0.2196,0.0,46.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+641401,641401,Connor Brogdon,reliever,T-1,300-999 BF,882,32.42,9.1,41.0,0.224,0.0,46.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+681343,681343,Shane Smith,starter,T-1,300-999 BF,665,27.24,9.1,39.0,0.2323,0.0,98.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+605242,605242,Michael Fulmer,reliever,T-1,"1,000-2,999 BF",2911,34.29,8.8,37.0,0.2369,0.0,46.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+668970,668970,Gavin Hollowell,reliever,T-1,100-299 BF,299,29.65,8.7,40.0,0.2173,0.0,46.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+675540,675540,Xzavion Curry,reliever,T-1,300-999 BF,733,28.93,8.3,45.0,0.1836,0.0,45.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+671106,671106,Logan Allen,mixed,T-1,"1,000-2,999 BF",1726,28.82,8.2,44.0,0.1852,0.0,70.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+656756,656756,Jordan Montgomery,reliever,T-1,"3,000+ BF",3775,34.51,8.2,46.0,0.18,0.0,45.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+455119,455119,Chris Martin,reliever,T-1,"1,000-2,999 BF",1652,41.08,7.6,38.0,0.2036,0.0,45.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+664849,664849,Danny Young,reliever,T-1,300-999 BF,334,33.1,7.6,31.0,0.2438,0.0,45.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+686753,686753,Drey Jameson,reliever,T-1,300-999 BF,371,29.87,7.6,41.0,0.1835,0.0,45.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663941,663941,Tristan Beck,reliever,T-1,300-999 BF,736,31.02,7.3,42.0,0.1727,0.0,44.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+675989,675989,Cody Bolton,mixed,T-1,100-299 BF,295,29.03,7.2,34.0,0.2108,0.0,69.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+687849,687849,Zak Kent,reliever,T-1,100-299 BF,153,29.35,7.1,36.0,0.1972,0.0,44.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+669920,669920,Jason Alexander,mixed,T-1,300-999 BF,741,34.33,7.1,39.0,0.1808,0.0,69.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+681168,681168,Luis Curvelo,reliever,T-1,100-299 BF,139,26.69,7.0,35.0,0.1986,0.0,44.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+641312,641312,Shaun Anderson,reliever,T-1,300-999 BF,859,32.67,6.8,36.0,0.1911,0.0,44.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+687792,687792,DJ Herz,starter,T-1,300-999 BF,417,26.49,6.7,28.0,0.2392,0.0,96.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+472610,472610,Luis Garcia,reliever,T-1,"1,000-2,999 BF",2631,40.42,6.7,39.0,0.1702,0.0,44.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+674370,674370,Osvaldo Bido,reliever,T-1,300-999 BF,939,31.7,6.6,35.0,0.1907,0.0,44.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+694851,694851,Andrew Hoffmann,reliever,T-1,100-299 BF,120,27.41,6.6,30.0,0.216,0.0,44.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+687223,687223,Carson Palmquist,mixed,T-1,100-299 BF,253,26.7,6.6,36.0,0.1847,0.0,69.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+681151,681151,Jayden Murray,reliever,T-1,100-299 BF,126,30.22,6.1,31.0,0.1985,0.0,43.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+702674,702674,Caden Dana,mixed,T-2 (no batters faced in T-1),100-299 BF,193,23.54,6.0,28.0,0.2161,0.0,68.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+572143,572143,Burch Smith,reliever,T-1,"1,000-2,999 BF",1177,37.22,5.9,27.0,0.2206,0.0,43.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+608650,608650,Dietrich Enns,reliever,T-1,300-999 BF,379,36.13,5.9,28.0,0.2126,0.0,43.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+676467,676467,Colton Gordon,mixed,T-1,300-999 BF,449,28.53,5.6,30.0,0.1887,0.0,68.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+606303,606303,Joel Payamps,reliever,T-1,"1,000-2,999 BF",1151,33.23,5.5,24.0,0.2243,0.0,43.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+684320,684320,Yariel Rodríguez,reliever,T-1,300-999 BF,711,30.31,5.4,26.0,0.2121,0.0,43.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+701552,701552,Andre Granillo,reliever,T-1,100-299 BF,141,27.13,5.3,30.0,0.1791,0.0,42.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+696136,696136,Jordan Wicks,mixed,T-1,300-999 BF,476,27.83,5.3,28.0,0.1908,0.0,67.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+693312,693312,Kyle Nicolas,reliever,T-1,300-999 BF,478,28.35,5.2,25.0,0.211,0.0,42.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+663559,663559,Bailey Falter,mixed,T-1,"1,000-2,999 BF",2011,30.18,5.0,32.0,0.1585,0.0,67.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+668834,668834,Easton McGee,reliever,T-1,100-299 BF,150,29.51,5.0,24.0,0.2073,0.0,42.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+687863,687863,Porter Hodge,reliever,T-2 (no batters faced in T-1),300-999 BF,311,26.35,4.9,19.0,0.2623,0.0,42.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+680704,680704,Nick Sandlin,reliever,T-1,300-999 BF,915,30.47,4.9,22.0,0.2247,0.0,42.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+690990,690990,Cade Horton,starter,T-1,300-999 BF,502,25.86,4.8,23.0,0.208,0.0,94.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+666711,666711,Joel Peguero,reliever,T-1,100-299 BF,134,30.15,4.8,26.0,0.1872,0.0,42.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+806185,806185,Hayden Birdsong,mixed,T-2 (no batters faced in T-1),300-999 BF,613,25.83,4.7,20.0,0.235,0.0,67.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+695445,695445,Chase Lee,reliever,T-1,100-299 BF,190,28.88,4.7,22.0,0.2108,0.0,42.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+676661,676661,Max Lazar,reliever,T-1,100-299 BF,269,28.08,4.7,25.0,0.189,0.0,42.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+692230,692230,Carlos Rodriguez,reliever,T-1,100-299 BF,149,25.59,4.7,22.0,0.2158,0.0,42.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+678061,678061,Ray Kerr,reliever,T-1,300-999 BF,304,32.8,4.6,23.0,0.2051,0.0,42.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+678692,678692,Ronny Henriquez,reliever,T-2 (no batters faced in T-1),300-999 BF,435,27.03,4.5,16.0,0.279,0.0,42.1,role x forecast bin,True,2026-12-02,02a2a13748d5
+669203,669203,Corbin Burnes,starter,T-1,"3,000+ BF",3961,32.69,4.5,21.0,0.2187,0.0,94.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+675916,675916,James Karinchak,reliever,T-1,300-999 BF,734,31.77,4.5,21.0,0.2198,0.0,42.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+680885,680885,Spencer Schwellenbach,starter,T-2 (no batters faced in T-1),300-999 BF,934,27.08,4.3,18.0,0.2454,0.0,94.1,role x forecast bin,True,2026-12-02,02a2a13748d5
+681006,681006,Josh Simpson,reliever,T-1,100-299 BF,189,29.86,4.2,18.0,0.2354,0.0,41.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+608371,608371,Lucas Sims,reliever,T-1,"1,000-2,999 BF",1429,33.14,4.2,20.0,0.2119,0.0,41.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+434378,434378,Justin Verlander,starter,T-1,"3,000+ BF",14646,44.36,4.2,23.0,0.1827,0.0,94.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+686610,686610,Ken Waldichuk,reliever,T-1,300-999 BF,826,29.48,4.1,19.0,0.2164,0.0,41.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+687134,687134,Bradley Blalock,reliever,T-1,300-999 BF,470,26.51,4.1,24.0,0.1673,0.0,41.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+683155,683155,Joey Estes,mixed,T-1,300-999 BF,679,25.73,4.1,23.0,0.1748,0.0,66.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+543238,543238,Anthony Gose,reliever,T-1,100-299 BF,189,36.89,4.0,22.0,0.185,0.0,41.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+687765,687765,Mitch Spence,mixed,T-1,"1,000-2,999 BF",1082,29.15,3.9,22.0,0.1774,0.0,66.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+657649,657649,Jared Koenig,reliever,T-1,300-999 BF,751,33.43,3.9,17.0,0.2259,0.0,41.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+688138,688138,Logan Evans,starter,T-2 (no batters faced in T-1),300-999 BF,350,26.07,3.9,20.0,0.1905,0.0,93.7,role x forecast bin,True,2026-12-02,02a2a13748d5
+678495,678495,Randy Rodríguez,reliever,T-2 (no batters faced in T-1),300-999 BF,419,27.82,3.8,14.0,0.2738,0.0,41.4,role x forecast bin,True,2026-12-02,02a2a13748d5
+682990,682990,Quinn Priester,starter,T-2 (no batters faced in T-1),"1,000-2,999 BF",1108,26.79,3.7,18.0,0.2018,0.0,93.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+678024,678024,Mike Vasil,reliever,T-2 (no batters faced in T-1),300-999 BF,423,27.28,3.7,18.0,0.2057,0.0,41.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+676051,676051,Codi Heuer,reliever,T-1,300-999 BF,440,30.99,3.6,18.0,0.196,0.0,41.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+471911,471911,Carlos Carrasco,reliever,T-1,"3,000+ BF",7146,40.28,3.5,22.0,0.1605,0.0,41.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+682274,682274,Yaramil Hiraldo,reliever,T-1,100-299 BF,132,31.5,3.5,15.0,0.239,0.0,41.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+657265,657265,Peter Strzelecki,reliever,T-1,300-999 BF,419,32.68,3.4,19.0,0.1851,0.0,41.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+682847,682847,Luis Ortiz,starter,T-2 (no batters faced in T-1),"1,000-2,999 BF",1407,28.42,3.4,15.0,0.2249,0.0,93.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+700270,700270,Yilber Díaz,reliever,T-1,100-299 BF,168,26.86,3.4,17.0,0.2003,0.0,41.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+605452,605452,Joe Ross,reliever,T-1,"1,000-2,999 BF",2513,34.11,3.4,19.0,0.1793,0.0,41.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+686701,686701,Ryan Bergert,starter,T-2 (no batters faced in T-1),300-999 BF,323,27.31,3.4,15.0,0.2253,0.0,93.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+678368,678368,Valente Bellozo,reliever,T-1,300-999 BF,691,27.49,3.3,19.0,0.1745,0.0,40.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+672710,672710,Roansy Contreras,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1071,27.65,3.3,17.0,0.1994,0.0,40.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+694363,694363,Jared Shuster,reliever,T-1,300-999 BF,677,28.91,3.3,19.0,0.1752,0.0,40.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+665645,665645,Kervin Castro,reliever,T-1,100-299 BF,136,28.39,3.2,13.0,0.2498,0.0,40.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+661403,661403,Emmanuel Clase,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1417,29.29,3.2,14.0,0.2326,0.0,40.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+624522,624522,Keegan Thompson,reliever,T-1,"1,000-2,999 BF",1037,32.3,3.2,15.0,0.221,0.0,40.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+681857,681857,Reese Olson,starter,T-2 (no batters faced in T-1),"1,000-2,999 BF",1172,27.92,3.1,14.0,0.2229,0.0,92.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+666745,666745,Jhony Brito,reliever,T-1,300-999 BF,592,29.37,3.1,16.0,0.197,0.0,40.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+666129,666129,Braxton Garrett,mixed,T-1,"1,000-2,999 BF",1435,29.9,3.1,17.0,0.1855,0.0,65.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+678821,678821,Luis Peralta,reliever,T-2 (no batters faced in T-1),100-299 BF,150,26.48,3.0,14.0,0.2127,0.0,40.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+622694,622694,Elieser Hernandez,reliever,T-1,"1,000-2,999 BF",1363,32.16,3.0,14.0,0.2182,0.0,40.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+701581,701581,David Festa,starter,T-2 (no batters faced in T-1),300-999 BF,506,27.31,2.9,12.0,0.2403,0.0,92.7,role x forecast bin,True,2026-12-02,02a2a13748d5
+800049,800049,Adam Mazur,starter,T-2 (no batters faced in T-1),100-299 BF,297,26.2,2.8,16.0,0.1803,0.0,92.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+670955,670955,Edwin Uceta,reliever,T-2 (no batters faced in T-1),300-999 BF,656,29.47,2.8,10.0,0.293,0.0,40.4,role x forecast bin,True,2026-12-02,02a2a13748d5
+685326,685326,McCade Brown,starter,T-2 (no batters faced in T-1),100-299 BF,126,26.87,2.8,13.0,0.2081,0.0,92.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+686752,686752,Ryan Pepiot,starter,T-2 (no batters faced in T-1),"1,000-2,999 BF",1537,29.86,2.7,11.0,0.2434,0.0,92.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+666201,666201,Alek Manoah,reliever,T-1,"1,000-2,999 BF",1802,29.47,2.7,13.0,0.2062,0.0,40.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+686563,686563,Jonathan Cannon,reliever,T-1,"1,000-2,999 BF",1006,26.95,2.7,14.0,0.1936,0.0,40.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+689017,689017,Landon Knack,reliever,T-1,300-999 BF,521,29.96,2.6,12.0,0.2173,0.0,40.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+676508,676508,Ben Casparius,reliever,T-1,300-999 BF,393,28.38,2.6,12.0,0.218,0.0,40.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+680702,680702,Joey Gerber,reliever,T-1,100-299 BF,111,30.16,2.6,11.0,0.2289,0.0,40.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+682610,682610,Roddery Muñoz,reliever,T-1,300-999 BF,455,27.21,2.6,12.0,0.2183,0.0,40.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+663465,663465,Kolby Allard,reliever,T-1,"1,000-2,999 BF",1512,29.88,2.6,14.0,0.1881,0.0,40.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+656212,656212,Charlie Barnes,reliever,T-1,100-299 BF,238,31.75,2.6,15.0,0.1717,0.0,40.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+655889,655889,Manuel Rodriguez,reliever,T-1,300-999 BF,454,30.9,2.5,11.0,0.2251,0.0,40.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+676272,676272,Bobby Miller,reliever,T-1,300-999 BF,824,28.24,2.5,11.0,0.2233,0.0,40.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+666120,666120,Ian Anderson,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1217,29.16,2.4,11.0,0.212,0.0,40.0,role x forecast bin,True,2026-12-02,02a2a13748d5
+592454,592454,Tommy Kahnle,reliever,T-1,"1,000-2,999 BF",1876,37.9,2.4,13.0,0.1871,0.0,39.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+692285,692285,Luis Guerrero,reliever,T-2 (no batters faced in T-1),100-299 BF,108,26.9,2.2,11.0,0.2086,0.0,39.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+670174,670174,Josh Winckowski,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1071,29.01,2.2,11.0,0.2001,0.0,39.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+666214,666214,Joey Wentz,mixed,T-2 (no batters faced in T-1),"1,000-2,999 BF",1373,29.73,2.2,11.0,0.2101,0.0,64.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+606965,606965,Chris Devenski,reliever,T-1,"1,000-2,999 BF",1739,36.63,2.2,11.0,0.1916,0.0,39.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+680684,680684,Gunnar Hoglund,starter,T-2 (no batters faced in T-1),100-299 BF,139,27.54,2.1,11.0,0.1993,0.0,91.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+700187,700187,Troy Taylor,reliever,T-1,100-299 BF,133,25.81,2.0,10.0,0.2113,0.0,39.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+656686,656686,Corbin Martin,reliever,T-1,300-999 BF,393,31.51,2.0,9.0,0.2213,0.0,39.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+690916,690916,Richard Fitts,starter,T-2 (no batters faced in T-1),100-299 BF,280,27.54,1.9,10.0,0.2037,0.0,91.7,role x forecast bin,True,2026-12-02,02a2a13748d5
+656629,656629,Michael Kopech,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1770,31.17,1.9,8.0,0.2546,0.0,39.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+666168,666168,Mason Thompson,reliever,T-2 (no batters faced in T-1),300-999 BF,522,29.36,1.8,8.0,0.2158,0.0,39.4,role x forecast bin,True,2026-12-02,02a2a13748d5
+641154,641154,Pablo Lopez,starter,T-2 (no batters faced in T-1),"3,000+ BF",3995,31.32,1.8,8.0,0.2366,0.0,91.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+656786,656786,Parker Mushinski,reliever,T-1,100-299 BF,183,31.61,1.8,12.0,0.1559,0.0,39.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+650893,650893,Genesis Cabrera,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1382,30.72,1.8,9.0,0.1985,0.0,39.4,role x forecast bin,True,2026-12-02,02a2a13748d5
+702352,702352,Spencer Bivens,reliever,T-1,300-999 BF,587,33.01,1.7,9.0,0.1982,0.0,39.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+694646,694646,Chayce McDermott,reliever,T-1,100-299 BF,105,28.86,1.7,8.0,0.2039,0.0,39.3,role x forecast bin,False,2026-12-02,02a2a13748d5
+670090,670090,Wyatt Mills,reliever,T-1,100-299 BF,228,32.43,1.7,8.0,0.1985,0.0,39.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+663455,663455,Konnor Pilkington,reliever,T-2 (no batters faced in T-1),300-999 BF,389,29.8,1.7,7.0,0.244,0.0,39.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+669422,669422,Matt Sauer,reliever,T-2 (no batters faced in T-1),100-299 BF,213,28.44,1.6,8.0,0.1991,0.0,39.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+665625,665625,Elvis Peguero,reliever,T-2 (no batters faced in T-1),300-999 BF,620,30.28,1.6,8.0,0.2108,0.0,39.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+687924,687924,Julian Aguiar,reliever,T-1,100-299 BF,154,26.07,1.6,8.0,0.2008,0.0,39.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+663474,663474,Triston McKenzie,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1806,29.91,1.6,8.0,0.2139,0.0,39.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+686826,686826,Bryce Jarvis,reliever,T-2 (no batters faced in T-1),300-999 BF,448,29.51,1.5,8.0,0.1984,0.0,39.1,role x forecast bin,True,2026-12-02,02a2a13748d5
+571882,571882,Derek Law,reliever,T-1,"1,000-2,999 BF",1531,36.79,1.5,8.0,0.1962,0.0,39.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+675627,675627,Michael Grove,reliever,T-1,300-999 BF,679,30.53,1.5,6.0,0.229,0.0,39.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+608723,608723,Austin Voth,reliever,T-1,"1,000-2,999 BF",1608,35.01,1.5,8.0,0.179,0.0,39.1,role x forecast bin,False,2026-12-02,02a2a13748d5
+621244,621244,Jose Berrios,starter,T-2 (no batters faced in T-1),"3,000+ BF",6607,33.1,1.4,7.0,0.1938,0.0,91.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+674285,674285,Eduardo Salazar,reliever,T-2 (no batters faced in T-1),300-999 BF,344,29.16,1.4,7.0,0.1956,0.0,39.0,role x forecast bin,True,2026-12-02,02a2a13748d5
+664747,664747,Alexis Diaz,reliever,T-2 (no batters faced in T-1),300-999 BF,868,30.75,1.4,6.0,0.2183,0.0,39.0,role x forecast bin,True,2026-12-02,02a2a13748d5
+677651,677651,Luis Garcia,starter,T-2 (no batters faced in T-1),"1,000-2,999 BF",1468,30.55,1.4,6.0,0.222,0.0,91.1,role x forecast bin,True,2026-12-02,02a2a13748d5
+680686,680686,Josiah Gray,reliever,T-1,"1,000-2,999 BF",1713,29.52,1.3,6.0,0.2126,0.0,38.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+676130,676130,Jose Butto,reliever,T-1,300-999 BF,796,29.28,1.3,6.0,0.2292,0.0,38.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+666619,666619,Gregory Santos,reliever,T-1,300-999 BF,408,27.84,1.3,8.0,0.1714,0.0,38.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+829272,829272,Shinnosuke Ogasawara,reliever,T-2 (no batters faced in T-1),100-299 BF,173,29.73,1.3,6.0,0.2004,0.0,38.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+448179,448179,Rich Hill,starter,T-2 (no batters faced in T-1),"3,000+ BF",5997,47.3,1.3,7.0,0.1777,0.0,91.0,role x forecast bin,True,2026-12-02,02a2a13748d5
+647315,647315,Zach Pop,mixed,T-1,300-999 BF,738,30.78,1.2,7.0,0.173,0.0,63.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+701487,701487,Pierson Ohl,mixed,T-2 (no batters faced in T-1),100-299 BF,133,27.81,1.2,6.0,0.2019,0.0,63.7,role x forecast bin,True,2026-12-02,02a2a13748d5
+669308,669308,Sean Reynolds,reliever,T-2 (no batters faced in T-1),100-299 BF,166,29.2,1.1,5.0,0.2358,0.0,38.7,role x forecast bin,True,2026-12-02,02a2a13748d5
+674072,674072,Tommy Henry,reliever,T-2 (no batters faced in T-1),300-999 BF,794,29.92,1.1,5.0,0.2138,0.0,38.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+676105,676105,Jeff Criswell,reliever,T-1,100-299 BF,105,28.31,1.0,4.0,0.2324,0.0,38.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+450203,450203,Charlie Morton,starter,T-2 (no batters faced in T-1),"3,000+ BF",9755,43.63,1.0,5.0,0.2093,0.0,90.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+660896,660896,Jorge Alcala,reliever,T-2 (no batters faced in T-1),300-999 BF,907,31.93,1.0,4.0,0.2308,0.0,38.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+663432,663432,Tanner Rainey,reliever,T-1,300-999 BF,927,34.51,0.9,5.0,0.2048,0.0,38.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+670912,670912,Johan Oviedo,reliever,T-1,"1,000-2,999 BF",1611,29.33,0.9,4.0,0.2288,0.0,38.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+680735,680735,Austin Cox,reliever,T-2 (no batters faced in T-1),100-299 BF,251,30.26,0.9,4.0,0.2208,0.0,38.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+663804,663804,Jackson Kowar,reliever,T-2 (no batters faced in T-1),300-999 BF,444,30.74,0.8,4.0,0.22,0.0,38.4,role x forecast bin,True,2026-12-02,02a2a13748d5
+642152,642152,Lou Trivino,reliever,T-1,"1,000-2,999 BF",1464,35.75,0.8,4.0,0.1914,0.0,38.4,role x forecast bin,False,2026-12-02,02a2a13748d5
+657053,657053,Touki Toussaint,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1277,31.03,0.8,4.0,0.2245,0.0,38.4,role x forecast bin,True,2026-12-02,02a2a13748d5
+663773,663773,Bryan Hoeing,reliever,T-2 (no batters faced in T-1),300-999 BF,611,30.7,0.8,4.0,0.2078,0.0,38.4,role x forecast bin,True,2026-12-02,02a2a13748d5
+670102,670102,Bowden Francis,starter,T-2 (no batters faced in T-1),300-999 BF,835,31.19,0.7,4.0,0.2044,0.0,90.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+656731,656731,Tylor Megill,starter,T-2 (no batters faced in T-1),"1,000-2,999 BF",1788,31.93,0.7,3.0,0.2604,0.0,90.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+685107,685107,Anthony Veneziano,reliever,T-2 (no batters faced in T-1),100-299 BF,187,29.83,0.7,3.0,0.2218,0.0,38.3,role x forecast bin,True,2026-12-02,02a2a13748d5
+676969,676969,Brett de Geus,reliever,T-2 (no batters faced in T-1),300-999 BF,300,29.65,0.7,3.0,0.2058,0.0,38.3,role x forecast bin,True,2026-12-02,02a2a13748d5
+640462,640462,A. J. Puk,reliever,T-2 (no batters faced in T-1),300-999 BF,964,32.18,0.7,3.0,0.2604,0.0,38.3,role x forecast bin,True,2026-12-02,02a2a13748d5
+664294,664294,Dauri Moreta,reliever,T-2 (no batters faced in T-1),300-999 BF,481,31.21,0.7,3.0,0.2368,0.0,38.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+671305,671305,Michel Otañez,reliever,T-2 (no batters faced in T-1),100-299 BF,179,29.99,0.6,2.0,0.258,0.0,38.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+660730,660730,Elvin Rodriguez,mixed,T-2 (no batters faced in T-1),100-299 BF,243,29.25,0.6,3.0,0.1988,0.0,63.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+623167,623167,Chris Flexen,reliever,T-2 (no batters faced in T-1),"3,000+ BF",3025,33.0,0.6,4.0,0.1699,0.0,38.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+689690,689690,Alek Jacob,reliever,T-1,100-299 BF,243,29.04,0.6,3.0,0.2094,0.0,38.2,role x forecast bin,False,2026-12-02,02a2a13748d5
+669674,669674,Sam Long,reliever,T-2 (no batters faced in T-1),300-999 BF,921,31.98,0.6,3.0,0.2056,0.0,38.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+641540,641540,Dane Dunning,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2562,32.53,0.6,3.0,0.2158,0.0,38.1,role x forecast bin,True,2026-12-02,02a2a13748d5
+445926,445926,Jesse Chavez,reliever,T-2 (no batters faced in T-1),"3,000+ BF",4878,43.86,0.6,3.0,0.1954,0.0,38.1,role x forecast bin,True,2026-12-02,02a2a13748d5
+690544,690544,Bailey Horn,reliever,T-2 (no batters faced in T-1),100-299 BF,138,29.46,0.5,3.0,0.2092,0.0,38.1,role x forecast bin,True,2026-12-02,02a2a13748d5
+687888,687888,Brandon Walter,starter,T-2 (no batters faced in T-1),300-999 BF,318,30.81,0.5,2.0,0.2302,0.0,90.3,role x forecast bin,True,2026-12-02,02a2a13748d5
+641482,641482,Nestor Cortes,starter,T-2 (no batters faced in T-1),"1,000-2,999 BF",2490,32.56,0.5,2.0,0.2108,0.0,90.3,role x forecast bin,True,2026-12-02,02a2a13748d5
+614179,614179,Jose Ruiz,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1276,32.69,0.5,2.0,0.2173,0.0,38.1,role x forecast bin,True,2026-12-02,02a2a13748d5
+657006,657006,Justin Steele,starter,T-2 (no batters faced in T-1),"1,000-2,999 BF",2123,31.97,0.5,2.0,0.2281,0.0,90.2,role x forecast bin,True,2026-12-02,02a2a13748d5
+663562,663562,Noah Davis,reliever,T-2 (no batters faced in T-1),300-999 BF,314,30.19,0.4,2.0,0.2146,0.0,38.0,role x forecast bin,True,2026-12-02,02a2a13748d5
+681882,681882,Colin Selby,reliever,T-2 (no batters faced in T-1),100-299 BF,202,29.68,0.4,2.0,0.2244,0.0,38.0,role x forecast bin,True,2026-12-02,02a2a13748d5
+686730,686730,Carson Spiers,reliever,T-1,300-999 BF,558,29.63,0.4,2.0,0.2095,0.0,38.0,role x forecast bin,False,2026-12-02,02a2a13748d5
+600917,600917,Jose Leclerc,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1563,33.53,0.4,2.0,0.2442,0.0,38.0,role x forecast bin,True,2026-12-02,02a2a13748d5
+663546,663546,Sean Hjelle,mixed,T-2 (no batters faced in T-1),300-999 BF,664,30.15,0.4,2.0,0.1979,0.0,62.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+687424,687424,Anthony Maldonado,reliever,T-2 (no batters faced in T-1),100-299 BF,115,29.4,0.4,2.0,0.2101,0.0,38.0,role x forecast bin,True,2026-12-02,02a2a13748d5
+502085,502085,David Robertson,reliever,T-2 (no batters faced in T-1),"3,000+ BF",3690,42.23,0.4,1.0,0.2561,0.0,37.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+676092,676092,Collin Snider,reliever,T-2 (no batters faced in T-1),300-999 BF,534,31.72,0.4,2.0,0.2258,0.0,37.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+663671,663671,Nic Enright,reliever,T-2 (no batters faced in T-1),100-299 BF,127,30.48,0.3,1.0,0.2279,0.0,37.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+641656,641656,Ian Hamilton,reliever,T-1,300-999 BF,655,32.04,0.3,1.0,0.2299,0.0,37.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+687830,687830,Sawyer Gipson-Long,mixed,T-2 (no batters faced in T-1),100-299 BF,215,29.55,0.3,2.0,0.1966,0.0,62.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+543294,543294,Kyle Hendricks,starter,T-2 (no batters faced in T-1),"3,000+ BF",7213,37.56,0.3,2.0,0.1587,0.0,90.1,role x forecast bin,True,2026-12-02,02a2a13748d5
+691172,691172,Yosver Zulueta,reliever,T-2 (no batters faced in T-1),100-299 BF,101,29.43,0.3,1.0,0.2254,0.0,37.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+668716,668716,Noah Murdock,reliever,T-1,100-299 BF,113,28.86,0.3,1.0,0.2263,0.0,37.9,role x forecast bin,False,2026-12-02,02a2a13748d5
+620454,620454,Jose Castillo,reliever,T-2 (no batters faced in T-1),300-999 BF,314,31.47,0.3,1.0,0.212,0.0,37.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+663462,663462,Isaiah Campbell,reliever,T-2 (no batters faced in T-1),100-299 BF,192,29.88,0.2,1.0,0.201,0.0,37.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+621051,621051,Steven Wilson,reliever,T-2 (no batters faced in T-1),300-999 BF,837,32.85,0.2,1.0,0.211,0.0,37.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+685314,685314,Andrew Saalfrank,reliever,T-2 (no batters faced in T-1),100-299 BF,162,29.87,0.2,1.0,0.2013,0.0,37.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+680880,680880,Grant Holman,reliever,T-1,100-299 BF,183,27.08,0.2,1.0,0.2009,0.0,37.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+605347,605347,Jorge Lopez,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2454,34.38,0.2,1.0,0.2029,0.0,37.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+678226,678226,Daysbel Hernández,reliever,T-2 (no batters faced in T-1),100-299 BF,258,30.79,0.2,1.0,0.2247,0.0,37.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+612434,612434,Miguel Castro,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2028,32.52,0.2,1.0,0.2001,0.0,37.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+681432,681432,Luke Little,reliever,T-1,100-299 BF,159,26.83,0.2,1.0,0.2362,0.0,37.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+596295,596295,Austin Gomber,starter,T-2 (no batters faced in T-1),"3,000+ BF",3041,33.6,0.2,1.0,0.1589,0.0,90.0,role x forecast bin,True,2026-12-02,02a2a13748d5
+669459,669459,Kyle Nelson,reliever,T-2 (no batters faced in T-1),300-999 BF,498,30.98,0.2,1.0,0.2184,0.0,37.7,role x forecast bin,True,2026-12-02,02a2a13748d5
+671109,671109,Jake Eder,reliever,T-1,100-299 BF,102,28.73,0.1,1.0,0.2009,0.0,37.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+687362,687362,Connor Gillispie,starter,T-2 (no batters faced in T-1),100-299 BF,155,29.64,0.1,1.0,0.2084,0.0,89.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+542881,542881,Tyler Anderson,starter,T-2 (no batters faced in T-1),"3,000+ BF",5346,37.5,0.1,1.0,0.1732,0.0,89.9,role x forecast bin,True,2026-12-02,02a2a13748d5
+664192,664192,Joey Lucchesi,reliever,T-1,"1,000-2,999 BF",1853,34.07,0.1,1.0,0.194,0.0,37.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+571946,571946,Shelby Miller,reliever,T-2 (no batters faced in T-1),"3,000+ BF",3924,36.72,0.1,0.0,0.2374,0.0,37.7,role x forecast bin,True,2026-12-02,02a2a13748d5
+670810,670810,Logan Gillaspie,reliever,T-2 (no batters faced in T-1),100-299 BF,200,30.2,0.1,0.0,0.2049,0.0,37.7,role x forecast bin,True,2026-12-02,02a2a13748d5
+671131,671131,Jackson Rutledge,reliever,T-1,300-999 BF,464,28.25,0.1,0.0,0.2082,0.0,37.7,role x forecast bin,False,2026-12-02,02a2a13748d5
+672578,672578,Carlos Hernandez,reliever,T-1,"1,000-2,999 BF",1337,30.31,0.1,0.0,0.211,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+681869,681869,Shawn Dubin,reliever,T-2 (no batters faced in T-1),300-999 BF,394,31.82,0.0,0.0,0.2137,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+571760,571760,Andrew Heaney,starter,T-2 (no batters faced in T-1),"3,000+ BF",4865,36.07,0.0,0.0,0.1833,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+621107,621107,Zach Eflin,starter,T-1,"3,000+ BF",4518,33.23,0.0,0.0,0.1913,0.0,89.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+664074,664074,Cody Ponce,starter,T-1,100-299 BF,255,33.18,0.0,0.0,0.2221,0.0,89.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+664062,664062,Tony Gonsolin,reliever,T-1,"1,000-2,999 BF",1683,33.13,0.0,0.0,0.2351,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+606930,606930,Jacob Barnes,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1464,37.21,0.0,0.0,0.1964,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+681806,681806,Andrew Wantz,reliever,T-1,300-999 BF,510,31.72,0.0,0.0,0.1971,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+534910,534910,Jesse Hahn,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1367,37.92,0.0,0.0,0.2029,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+521230,521230,Liam Hendriks,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2766,38.38,0.0,0.0,0.2087,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+519326,519326,Hunter Strickland,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1967,38.77,0.0,0.0,0.1869,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+519151,519151,Ryan Pressly,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2856,38.54,0.0,0.0,0.1897,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+541640,541640,Erasmo Ramirez,reliever,T-2 (no batters faced in T-1),"3,000+ BF",3607,37.16,0.0,0.0,0.1921,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+605513,605513,Spencer Turnbull,mixed,T-2 (no batters faced in T-1),"1,000-2,999 BF",1568,34.78,0.0,0.0,0.2037,0.0,62.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+543101,543101,Anthony DeSclafani,mixed,T-2 (no batters faced in T-1),"3,000+ BF",4134,37.2,0.0,0.0,0.1942,0.0,62.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+623433,623433,Nick Anderson,reliever,T-2 (no batters faced in T-1),300-999 BF,701,36.99,0.0,0.0,0.1958,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+676961,676961,Caleb Boushley,reliever,T-2 (no batters faced in T-1),100-299 BF,223,33.75,0.0,0.0,0.2085,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+623381,623381,Thomas Pannone,starter,T-1,300-999 BF,534,33.17,0.0,0.0,0.2054,0.0,89.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+622786,622786,Jesus Tinoco,reliever,T-2 (no batters faced in T-1),300-999 BF,529,32.17,0.0,0.0,0.2067,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+543391,543391,Casey Kelly,reliever,T-2 (no batters faced in T-1),300-999 BF,425,37.74,0.0,0.0,0.207,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+543518,543518,Scott McGough,reliever,T-2 (no batters faced in T-1),300-999 BF,561,37.66,0.0,0.0,0.199,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+622780,622780,Angel Perdomo,reliever,T-2 (no batters faced in T-1),100-299 BF,231,33.15,0.0,0.0,0.2135,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+622503,622503,Nabil Crismatt,mixed,T-2 (no batters faced in T-1),300-999 BF,906,32.51,0.0,0.0,0.1802,0.0,62.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+543859,543859,Michael Tonkin,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1413,37.61,0.0,0.0,0.2138,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+663795,663795,Justin Hagenman,mixed,T-1,100-299 BF,132,30.73,0.0,0.0,0.1913,0.0,62.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+547001,547001,Cody Poteet,reliever,T-2 (no batters faced in T-1),300-999 BF,358,32.92,0.0,0.0,0.2003,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+547184,547184,Michael Kelly,reliever,T-1,300-999 BF,413,34.81,0.0,0.0,0.1886,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+554340,554340,Yimi Garcia,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1713,36.87,0.0,0.0,0.2478,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+664123,664123,Scott Effross,reliever,T-2 (no batters faced in T-1),300-999 BF,352,33.51,0.0,0.0,0.1966,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+650671,650671,Jose Quijada,reliever,T-2 (no batters faced in T-1),300-999 BF,576,31.64,0.0,0.0,0.2375,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+669169,669169,Jonathan Heasley,reliever,T-1,300-999 BF,635,30.42,0.0,0.0,0.2011,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+664139,664139,Ian Gibaut,reliever,T-2 (no batters faced in T-1),300-999 BF,748,33.61,0.0,0.0,0.1872,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+641585,641585,J. P. France,reliever,T-1,300-999 BF,749,32.24,0.0,0.0,0.2,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+680689,680689,Lyon Richardson,mixed,T-1,100-299 BF,274,27.45,0.0,0.0,0.1942,0.0,62.5,role x forecast bin,False,2026-12-02,02a2a13748d5
+641386,641386,Ben Bowden,reliever,T-1,100-299 BF,232,32.69,0.0,0.0,0.1938,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+642216,642216,Allan Winans,mixed,T-2 (no batters faced in T-1),100-299 BF,228,31.89,0.0,0.0,0.1755,0.0,62.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+642239,642239,Rob Zastryzny,reliever,T-2 (no batters faced in T-1),300-999 BF,389,35.26,0.0,0.0,0.2119,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+458677,458677,Justin Wilson,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2386,39.87,0.0,0.0,0.2348,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+657240,657240,Julian Merryweather,reliever,T-2 (no batters faced in T-1),300-999 BF,694,35.71,0.0,0.0,0.1978,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+642520,642520,Gerson Garabito,reliever,T-2 (no batters faced in T-1),100-299 BF,156,31.87,0.0,0.0,0.2113,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+642585,642585,Felix Bautista,reliever,T-1,300-999 BF,642,32.03,0.0,0.0,0.2753,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+643338,643338,Chad Green,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1973,36.1,0.0,0.0,0.1986,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+605507,605507,Zach Thompson,reliever,T-2 (no batters faced in T-1),300-999 BF,870,33.69,0.0,0.0,0.2217,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+640451,640451,Hunter Harvey,reliever,T-1,300-999 BF,767,32.56,0.0,0.0,0.2335,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+477132,477132,Clayton Kershaw,starter,T-2 (no batters faced in T-1),"3,000+ BF",11279,39.28,0.0,0.0,0.1776,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+643361,643361,Kevin Herget,reliever,T-1,100-299 BF,237,36.24,0.0,0.0,0.187,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+489119,489119,Wade Miley,mixed,T-2 (no batters faced in T-1),"3,000+ BF",7519,40.63,0.0,0.0,0.1617,0.0,62.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+493603,493603,Adam Ottavino,reliever,T-2 (no batters faced in T-1),"3,000+ BF",3167,41.6,0.0,0.0,0.2342,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+628708,628708,Yunior Marte,reliever,T-1,300-999 BF,529,32.41,0.0,0.0,0.2087,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+664948,664948,Anthony Misiewicz,reliever,T-2 (no batters faced in T-1),300-999 BF,524,32.66,0.0,0.0,0.2199,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+502043,502043,Kyle Gibson,starter,T-2 (no batters faced in T-1),"3,000+ BF",8069,39.69,0.0,0.0,0.1895,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+628317,628317,Kenta Maeda,reliever,T-2 (no batters faced in T-1),"3,000+ BF",4086,39.22,0.0,0.0,0.1945,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+646242,646242,Jhonathan Diaz,reliever,T-1,100-299 BF,225,30.8,0.0,0.0,0.215,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+506433,506433,Yu Darvish,starter,T-2 (no batters faced in T-1),"3,000+ BF",7305,40.87,0.0,0.0,0.2119,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+518397,518397,Scott Alexander,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1367,37.97,0.0,0.0,0.1782,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+518489,518489,Ryan Brasier,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1276,39.85,0.0,0.0,0.2013,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+519008,519008,T. J. McFarland,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2370,38.06,0.0,0.0,0.1709,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+622253,622253,Dillon Tate,reliever,T-2 (no batters faced in T-1),300-999 BF,934,33.17,0.0,0.0,0.2055,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+669145,669145,Bruce Zimmermann,reliever,T-1,300-999 BF,746,32.39,0.0,0.0,0.1816,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+554431,554431,Tyler Matzek,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1257,36.7,0.0,0.0,0.2109,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+621363,621363,Colin Poche,reliever,T-2 (no batters faced in T-1),300-999 BF,903,33.45,0.0,0.0,0.2153,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+621389,621389,Ty Blach,reliever,T-1,"1,000-2,999 BF",2289,36.7,0.0,0.0,0.165,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+656458,656458,Lucas Gilbreath,reliever,T-2 (no batters faced in T-1),300-999 BF,388,31.32,0.0,0.0,0.2222,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+661527,661527,Seth Martinez,reliever,T-1,300-999 BF,621,32.84,0.0,0.0,0.1924,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+656557,656557,Tanner Houck,starter,T-1,"1,000-2,999 BF",2017,31.0,0.0,0.0,0.1901,0.0,89.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+657024,657024,Erik Swanson,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1092,33.82,0.0,0.0,0.206,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+670766,670766,Darren McCaughan,reliever,T-2 (no batters faced in T-1),100-299 BF,284,31.29,0.0,0.0,0.2003,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+595897,595897,Nick Burdi,reliever,T-2 (no batters faced in T-1),100-299 BF,141,34.44,0.0,0.0,0.2239,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+595928,595928,John Curtiss,reliever,T-2 (no batters faced in T-1),300-999 BF,600,34.24,0.0,0.0,0.1938,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+596112,596112,Robert Stephenson,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1608,34.35,0.0,0.0,0.2213,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+596271,596271,Casey Lawrence,reliever,T-2 (no batters faced in T-1),300-999 BF,651,39.67,0.0,0.0,0.1724,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+605441,605441,Yacksel Rios,reliever,T-1,300-999 BF,453,34.01,0.0,0.0,0.2282,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+608717,608717,Chris Stratton,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2714,36.86,0.0,0.0,0.1955,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+608665,608665,Kendall Graveman,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2856,36.53,0.0,0.0,0.1823,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+686642,686642,Fraser Ellard,mixed,T-2 (no batters faced in T-1),100-299 BF,175,29.65,0.0,0.0,0.2294,0.0,62.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+686747,686747,Joe La Sorsa,reliever,T-1,100-299 BF,254,29.17,0.0,0.0,0.205,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+608344,608344,Cole Irvin,reliever,T-1,"1,000-2,999 BF",2570,33.41,0.0,0.0,0.1798,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+608334,608334,Carson Fulmer,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1154,33.55,0.0,0.0,0.2114,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+689981,689981,River Ryan,starter,T-1,100-299 BF,102,28.87,0.0,0.0,0.2302,0.0,89.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+605154,605154,John Brebbia,reliever,T-1,"1,000-2,999 BF",1636,37.09,0.0,0.0,0.2162,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+608032,608032,Carlos Estevez,reliever,T-1,"1,000-2,999 BF",2093,34.51,0.0,0.0,0.203,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+674944,674944,Sean Guenther,reliever,T-2 (no batters faced in T-1),100-299 BF,219,31.5,0.0,0.0,0.2086,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+657585,657585,Reed Garrett,reliever,T-2 (no batters faced in T-1),300-999 BF,698,34.49,0.0,0.0,0.2605,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+605156,605156,Aaron Brooks,reliever,T-1,300-999 BF,932,37.18,0.0,0.0,0.1808,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+605177,605177,Andrew Chafin,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2288,37.04,0.0,0.0,0.2383,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+605182,605182,Mike Clevinger,reliever,T-2 (no batters faced in T-1),"3,000+ BF",3349,36.53,0.0,0.0,0.1965,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+672391,672391,Kaleb Ort,reliever,T-2 (no batters faced in T-1),300-999 BF,531,35.4,0.0,0.0,0.2345,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+605218,605218,Carl Edwards,reliever,T-1,"1,000-2,999 BF",1217,35.82,0.0,0.0,0.2568,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+607179,607179,Jordan Weems,reliever,T-2 (no batters faced in T-1),300-999 BF,705,34.64,0.0,0.0,0.1878,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+657376,657376,Clarke Schmidt,reliever,T-1,"1,000-2,999 BF",1674,31.36,0.0,0.0,0.237,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+606160,606160,Rafael Montero,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2278,36.7,0.0,0.0,0.2037,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+594902,594902,Ben Lively,starter,T-2 (no batters faced in T-1),"1,000-2,999 BF",1716,35.32,0.0,0.0,0.1811,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+682171,682171,Penn Murfee,reliever,T-2 (no batters faced in T-1),300-999 BF,393,33.16,0.0,0.0,0.216,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+594835,594835,Marco Gonzales,reliever,T-1,"3,000+ BF",3949,35.37,0.0,0.0,0.1795,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+570632,570632,Jose Urena,mixed,T-2 (no batters faced in T-1),"3,000+ BF",4355,35.8,0.0,0.0,0.1511,0.0,62.5,role x forecast bin,True,2026-12-02,02a2a13748d5
+656186,656186,Dan Altavilla,reliever,T-2 (no batters faced in T-1),300-999 BF,635,34.81,0.0,0.0,0.2001,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+641672,641672,Thomas Hatch,reliever,T-2 (no batters faced in T-1),300-999 BF,461,32.75,0.0,0.0,0.1858,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+676702,676702,Hunter Stratton,reliever,T-1,300-999 BF,309,30.62,0.0,0.0,0.2078,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+621199,621199,Matthew Bowman,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1040,36.08,0.0,0.0,0.1883,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+605463,605463,Tayler Scott,reliever,T-2 (no batters faced in T-1),300-999 BF,656,35.08,0.0,0.0,0.2119,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+676596,676596,Josh Fleming,reliever,T-1,"1,000-2,999 BF",1124,31.12,0.0,0.0,0.1798,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+573186,573186,Marcus Stroman,starter,T-2 (no batters faced in T-1),"3,000+ BF",6273,36.17,0.0,0.0,0.1673,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+669704,669704,Kade Strowd,reliever,T-1,100-299 BF,119,29.79,0.0,0.0,0.2126,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+592254,592254,Jose De Leon,starter,T-2 (no batters faced in T-1),300-999 BF,340,34.9,0.0,0.0,0.2206,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+592288,592288,Kent Emanuel,starter,T-1,100-299 BF,173,35.07,0.0,0.0,0.1941,0.0,89.8,role x forecast bin,False,2026-12-02,02a2a13748d5
+687922,687922,Easton Lucas,starter,T-2 (no batters faced in T-1),100-299 BF,204,30.77,0.0,0.0,0.2102,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+592351,592351,Jon Gray,reliever,T-2 (no batters faced in T-1),"3,000+ BF",5235,35.65,0.0,0.0,0.1984,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+621114,621114,Ryan Burr,reliever,T-2 (no batters faced in T-1),300-999 BF,468,33.09,0.0,0.0,0.2526,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+592426,592426,Luke Jackson,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",1802,35.85,0.0,0.0,0.2004,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+656257,656257,Jeff Brigham,reliever,T-2 (no batters faced in T-1),300-999 BF,522,35.37,0.0,0.0,0.2132,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+669721,669721,Davis Daniel,starter,T-2 (no batters faced in T-1),100-299 BF,232,30.05,0.0,0.0,0.2125,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+621057,621057,Justin Garza,reliever,T-2 (no batters faced in T-1),100-299 BF,247,33.28,0.0,0.0,0.2061,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+656420,656420,J. P. Feyereisen,reliever,T-2 (no batters faced in T-1),300-999 BF,428,34.39,0.0,0.0,0.2106,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+663399,663399,Brandon Waddell,reliever,T-2 (no batters faced in T-1),100-299 BF,199,33.08,0.0,0.0,0.1957,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+694350,694350,Zach Brzykcy,reliever,T-1,100-299 BF,150,27.97,0.0,0.0,0.2172,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+592826,592826,Vince Velasquez,reliever,T-1,"3,000+ BF",3306,35.06,0.0,0.0,0.205,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+663321,663321,Nick Hernandez,reliever,T-2 (no batters faced in T-1),100-299 BF,104,32.5,0.0,0.0,0.223,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+656457,656457,Tyler Gilbert,reliever,T-1,300-999 BF,660,33.52,0.0,0.0,0.2027,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5
+593423,593423,Frankie Montas,starter,T-2 (no batters faced in T-1),"3,000+ BF",3358,34.28,0.0,0.0,0.2049,0.0,89.8,role x forecast bin,True,2026-12-02,02a2a13748d5
+593576,593576,Hector Neris,reliever,T-2 (no batters faced in T-1),"1,000-2,999 BF",2632,38.05,0.0,0.0,0.2348,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+593833,593833,Wander Suero,reliever,T-2 (no batters faced in T-1),300-999 BF,856,35.79,0.0,0.0,0.2159,0.0,37.6,role x forecast bin,True,2026-12-02,02a2a13748d5
+621139,621139,Brooks Kriske,reliever,T-1,100-299 BF,202,33.4,0.0,0.0,0.2109,0.0,37.6,role x forecast bin,False,2026-12-02,02a2a13748d5

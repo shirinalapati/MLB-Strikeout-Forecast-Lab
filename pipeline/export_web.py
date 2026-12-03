@@ -17,6 +17,7 @@ import pandas as pd
 from . import config as C
 from .backtest import RESOLVED, split
 from .models import RateR1, add_features, league_rates
+from .score import by_group
 
 OUT = C.WEB_PUBLIC / "data"
 
@@ -79,6 +80,17 @@ def missed_season_stats(full: pd.DataFrame) -> dict:
             "shareNoBfOther": float((e.loc[~e["baseline_fallback"].astype(bool), "y_bf"] == 0).mean())}
 
 
+def workload_scale(st: pd.DataFrame) -> dict:
+    """Typical full-season workloads in the last completed season, for the hypothetical slider's scale note."""
+    s = st[st["season"] == C.LAST_COMPLETED_SEASON]
+    sp = s[s["gs"] >= 28]
+    rp = s[(s["gs"] == 0) & (s["g"] >= 55)]
+    return {"season": C.LAST_COMPLETED_SEASON, "starterRule": "28+ starts", "nStarter": len(sp),
+            "starterQ": [float(sp["bf"].quantile(0.25)), float(sp["bf"].quantile(0.75))],
+            "relieverRule": "55+ games, no starts", "nReliever": len(rp),
+            "relieverQ": [float(rp["bf"].quantile(0.25)), float(rp["bf"].quantile(0.75))]}
+
+
 def main() -> None:
     full = pd.read_csv(C.DATA_PRIVATE / "pitcher_seasons_full.csv", dtype={"pid": str}, low_memory=False)
     st = pd.read_csv(C.DATA_PRIVATE / "season_table.csv", dtype={"pid": str}, low_memory=False)
@@ -136,9 +148,11 @@ def main() -> None:
                                        "rate_error", "interval80", "fallback_rows", "unresolved_rows_excluded"]},
         "paired": t["paired_vs_A"], "pairedLiteralZero": t["paired_vs_A0_literal_zero"],
         "byRole": t["by_role"], "byExperience": t["by_experience"],
+        # Descriptive split by what happened in 2026 (known only after the season), same bootstrap seed as the protocol.
+        "byOutcome": by_group(s, "target_status"),
         "heldout": {"pooled": {k: ev["earlier_heldout"]["pooled"][k] for k in ["n", "A", "B", "C", "D", "interval80"]},
                     "bySeason": {y: {k: v[k] for k in ["n", "A", "B", "C", "D"]} for y, v in ev["earlier_heldout"]["by_season"].items()}},
-        "development": {"pooled": {k: ev["development"]["pooled"][k] for k in ["n", "A", "D"]},
+        "development": {"pooled": {k: ev["development"]["pooled"][k] for k in ["n", "A", "B", "C", "D"]},
                         "bySeason": {y: {k: v[k] for k in ["n", "A", "D"]} for y, v in ev["development"]["by_season"].items()},
                         "note": ev["development"]["note"]},
         "coverage": ev["coverage"],
@@ -148,6 +162,7 @@ def main() -> None:
         "cases": cases["presentation"],
         "forecast2027": {"n": len(fc), "byRole": f.groupby("role")["D"].agg(["count", "median", "max"]).round(1).reset_index().to_dict("records")},
         "missedSeason": missed_season_stats(full),
+        "workloadScale": workload_scale(st),
     }
     dump("summary.json", summary)
 
@@ -159,6 +174,7 @@ def main() -> None:
         "frozenCommit": "7f653b9", "builtFromCommit": commit,
         "lastCompletedSeason": C.LAST_COMPLETED_SEASON, "forecastSeason": C.FORECAST_SEASON,
         "eligibilityBf": C.ELIGIBILITY_BF,
+        "bootstrapResamples": C.BOOTSTRAP_RESAMPLES, "bootstrapSeed": C.BOOTSTRAP_SEED,
         "pool2027": int((full["target_season"] == C.FORECAST_SEASON).sum()),
         "rows": audit["rows"],
         "links": {"repo": "https://github.com/shirinalapati/MLB-Strikeout-Forecast-Lab",

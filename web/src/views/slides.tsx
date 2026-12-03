@@ -1,0 +1,391 @@
+// The six presentation screens and their speaker notes. Every number is read from the data files;
+// the two worked cases were picked by the rule fixed in the evaluation protocol before scoring.
+import type { ReactNode } from "react";
+import type { Data } from "../data";
+import { k1, int, pct, signed, longDate } from "../format";
+import { COLORS, Dumbbell, RangeBar } from "../components/charts";
+
+export interface Slide {
+  id: string;
+  title: string;
+  minutes: string;
+  body: ReactNode;
+  notes: ReactNode;
+}
+
+export function buildSlides(data: Data): Slide[] {
+  const { summary: s, meta } = data;
+  const t = s.test2026;
+  const p = s.paired;
+  const st = data.accById.get(s.cases.starter.pid)!;
+  const rl = data.accById.get(s.cases.reliever.pid)!;
+  const st27 = data.fcById.get(s.cases.starter.pid);
+  const rl27 = data.fcById.get(s.cases.reliever.pid);
+  const cov = s.coverage[s.coverage.length - 1];
+  const below = data.exclusions.filter((e) => e.reason === "below threshold").length;
+  const top = [...data.forecasts].sort((a, b) => b.k - a.k).slice(0, 6);
+  const topRel = [...data.forecasts].filter((r) => r.role === "reliever").sort((a, b) => b.k - a.k).slice(0, 3);
+  const maxHi = Math.max(...top.map((r) => r.hi), ...topRel.map((r) => r.hi));
+  const roleRows = [...s.byRole].sort((a, b) => ["starter", "reliever", "mixed", "opener"].indexOf(a.role!) - ["starter", "reliever", "mixed", "opener"].indexOf(b.role!));
+  const nOpeners = s.byRole.find((g) => g.role === "opener")?.n ?? 0;
+  const pitched = s.byOutcome.find((g) => g.target_status === "played")!;
+  const dnp = s.byOutcome.find((g) => g.target_status === "verified_zero")!;
+  const pitchedCi = `${k1(pitched.improvement_ci95[0])} to ${k1(pitched.improvement_ci95[1])}`;
+
+  return [
+    {
+      id: "question",
+      title: "How many strikeouts will each MLB pitcher record in 2027?",
+      minutes: "0:00–0:50",
+      body: (
+        <div className="slide-center">
+          <div className="equation" aria-label="Strikeouts equals batters faced times strikeout rate">
+            <div>
+              <span className="eq-big">Strikeouts</span>
+            </div>
+            <div className="eq-op">=</div>
+            <div>
+              <span className="eq-big">Batters faced</span>
+              <span className="eq-cap">how many chances</span>
+            </div>
+            <div className="eq-op">×</div>
+            <div>
+              <span className="eq-big">K rate</span>
+              <span className="eq-cap">how often</span>
+            </div>
+          </div>
+          <table className="slide-table eq-table">
+            <caption className="slide-caption">The two pitchers used as examples throughout, in 2026</caption>
+            <thead>
+              <tr>
+                <th scope="col">Pitcher</th>
+                <th scope="col" className="num">
+                  Batters faced
+                </th>
+                <th scope="col" className="num">
+                  × K rate
+                </th>
+                <th scope="col" className="num">
+                  = Strikeouts
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {[st, rl].map((c) => (
+                <tr key={c.pid}>
+                  <td>
+                    {c.name} <span className="muted">({c.role} before 2026)</span>
+                  </td>
+                  <td className="num">{int(c.actualBf)}</td>
+                  <td className="num">{pct(c.actualRate)}</td>
+                  <td className="num">
+                    <strong>{int(c.actualK)}</strong>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="slide-kicker">Two numbers to forecast, not one. Does forecasting them separately beat repeating last season?</p>
+        </div>
+      ),
+      notes: (
+        <>
+          <p>
+            "My question is simple: how many strikeouts will each major-league pitcher record next season, in 2027? You don't need to follow baseball for
+            this. A season total is two things multiplied together."
+          </p>
+          <p>
+            "<strong>Batters faced</strong> is how many chances a pitcher gets: every batter he faces is one chance. The <strong>strikeout rate</strong>{" "}
+            is how often a chance ends in a strikeout: strikeouts divided by batters faced."
+          </p>
+          <p>
+            Point to the table: "{rl.name} faced {int(rl.actualBf)} batters and struck out {pct(rl.actualRate)} of them, so {int(rl.actualK)} strikeouts.{" "}
+            {st.name} faced {int(st.actualBf)} at {pct(st.actualRate)}: {int(st.actualK)}. So I forecast chances and rate separately, and I test whether that
+            beats the obvious shortcut: assume each pitcher repeats last season."
+          </p>
+        </>
+      ),
+    },
+    {
+      id: "data",
+      title: "Who gets a forecast?",
+      minutes: "0:50–2:00",
+      body: (
+        <div>
+          <div className="funnel">
+            <div className="funnel-step">
+              <span className="fn-num">{int(meta.pool2027)}</span>
+              <span className="fn-lab">pitchers faced at least one MLB batter in 2025 or 2026</span>
+            </div>
+            <div className="funnel-arrow" aria-hidden="true">
+              →
+            </div>
+            <div className="funnel-step strong">
+              <span className="fn-num">{int(s.forecast2027.n)}</span>
+              <span className="fn-lab">have 100+ career batters faced and get a 2027 forecast</span>
+            </div>
+            <div className="funnel-arrow" aria-hidden="true">
+              ·
+            </div>
+            <div className="funnel-step">
+              <span className="fn-num">{pct(cov.k_share_100, 0)}</span>
+              <span className="fn-lab">of all {int(cov.league_k)} strikeouts in 2026 were thrown by that year's eligible group</span>
+            </div>
+          </div>
+          <ul className="slide-list">
+            <li>
+              {int(below)} pitchers in the pool are below the threshold: too few batters faced to forecast. Debutants are not in the pool.
+            </li>
+            <li>Seasons through 2025: Lahman Baseball Database. 2026: MLB Stats API. Player IDs linked with the Chadwick register.</li>
+            <li>Lahman and the MLB Stats API agree exactly on 2002–2025 season totals, apart from two player-seasons in 2008.</li>
+            <li>Forecast cutoff {longDate(meta.forecastCutoff)}: only seasons before the target season are used.</li>
+          </ul>
+        </div>
+      ),
+      notes: (
+        <>
+          <p>
+            "Who is in? Anyone who faced at least one MLB batter in either of the last two seasons: {int(meta.pool2027)} pitchers. To get a forecast, a
+            pitcher also needs at least 100 career batters faced, so there is some track record. That leaves {int(s.forecast2027.n)}."
+          </p>
+          <p>
+            "That rule covers most of the league: in 2026, the eligible pitchers threw {pct(cov.k_share_100, 0)} of all strikeouts. The rest came from
+            newer pitchers under the threshold, debutants, and pitchers coming back after two or more years away."
+          </p>
+          <p>
+            "The data: history through 2025 from the Lahman database, which is openly licensed, and the 2026 season from MLB's stats service. Where both
+            cover the same seasons, the totals match exactly, apart from two player-seasons in 2008. I don't use roster or injury information."
+          </p>
+        </>
+      ),
+    },
+    {
+      id: "model",
+      title: "Baseline vs model",
+      minutes: "2:00–3:20",
+      body: (
+        <div className="vs">
+          <div className="vs-card" style={{ borderColor: COLORS.A }}>
+            <h3>
+              <span className="dot dot-A" /> Baseline: repeat last season
+            </h3>
+            <p>Forecast = strikeouts in the last active season.</p>
+            <p className="vs-example">
+              {rl.name}, 2026 forecast: <strong>{int(rl.A)}</strong> (his 2025 total)
+            </p>
+          </div>
+          <div className="vs-card" style={{ borderColor: COLORS.D }}>
+            <h3>
+              <span className="dot dot-D" /> Model: forecast chances × forecast rate
+            </h3>
+            <p>
+              <strong>Chances:</strong> median regression on the last three seasons' batters faced, games and starts, plus role, age and career length.
+            </p>
+            <p>
+              <strong>Rate:</strong> recent strikeout rate (latest season counts most), pulled toward the league average for his role.
+            </p>
+            <p className="vs-example">
+              {rl.name}, 2026 forecast: {int(rl.bfHat)} × {pct(rl.rateHat)} = <strong>{k1(rl.D)}</strong>
+            </p>
+          </div>
+          <p className="slide-foot">
+            Settings chosen on 2010–2022 only. 2026 forecasts were saved before any 2026 result was scored (commit {meta.frozenCommit}).
+          </p>
+        </div>
+      ),
+      notes: (
+        <>
+          <p>
+            "The baseline is what a casual fan would do: take last season's strikeouts. For {rl.name}, a reliever, that's {int(rl.A)}."
+          </p>
+          <p>
+            "The model forecasts the two parts. For chances, it looks at the last three seasons of batters faced, games and starts, plus role and age, and
+            predicts the middle outcome. For rate, it uses his recent strikeout rate but pulls it toward the league average for his role. The fewer
+            batters he has faced, the stronger the pull, because small samples are noisy."
+          </p>
+          <p>
+            "For {rl.name}: {int(rl.bfHat)} batters times {pct(rl.rateHat)} is about {k1(rl.D)}. I chose every setting using seasons up to 2022, then saved the
+            2026 forecasts before looking at any 2026 results. That's what makes the next slide a fair test."
+          </p>
+        </>
+      ),
+    },
+    {
+      id: "results",
+      title: "2026: frozen forecasts vs what happened",
+      minutes: "3:20–5:00",
+      body: (
+        <div className="results-grid">
+          <div>
+            <p className="slide-big">
+              Average miss: <span className="dot dot-D" /> model {k1(t.D.mae)} vs <span className="dot dot-A" /> baseline {k1(t.A.mae)} strikeouts
+            </p>
+            <p className="slide-mid">
+              {k1(p.mean_improvement_k)} fewer per pitcher (95% interval {k1(p.bootstrap95[0])}–{k1(p.bootstrap95[1])}), n = {int(t.n)}. Model closer for{" "}
+              {p.model_closer}, baseline for {p.baseline_closer}.
+            </p>
+            <p className="slide-small">
+              Most of the gain: the {int(dnp.n)} who did not pitch in 2026 (model {k1(dnp.mae_D)} vs baseline {k1(dnp.mae_A)}). For the {int(pitched.n)} who
+              pitched: {k1(pitched.mean_improvement)} closer, 95% interval {pitchedCi}.
+            </p>
+            <div className="case-row">
+              {[st, rl].map((c) => (
+                <div key={c.pid} className="case">
+                  <strong>{c.name}</strong> ({c.role})
+                  <br />
+                  forecast {k1(c.D)}, actual {int(c.actualK)}: miss {signed(c.miss)}
+                  <br />
+                  <span className="muted">
+                    = workload {signed(c.missWorkload)} + rate {c.missRate == null ? "n/a" : signed(c.missRate)}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="slide-chart">
+            <Dumbbell rows={roleRows} labelKey="role" big />
+          </div>
+        </div>
+      ),
+      notes: (
+        <>
+          <p>
+            "Here's the test. <strong>Mean absolute error</strong> is the average size of a miss in strikeouts, ignoring direction. Repeating last season
+            missed by {k1(t.A.mae)} strikeouts on average. The model missed by {k1(t.D.mae)}: about {k1(p.mean_improvement_k)} fewer per pitcher, and the 95%
+            interval, {k1(p.bootstrap95[0])} to {k1(p.bootstrap95[1])}, doesn't come close to zero. It was closer for {p.model_closer} of {int(t.n)} pitchers."
+          </p>
+          <p>
+            "The right side shows the gain by role: clear for starters and relievers, too uncertain to call for mixed roles, and only {nOpeners} openers."
+          </p>
+          <p>
+            "Where does the gain come from? Mostly from the {int(dnp.n)} eligible pitchers who didn't pitch at all in 2026. Repeating last season predicted
+            their usual totals; the model expected less playing time. For the {int(pitched.n)} who did pitch, the model was only {k1(pitched.mean_improvement)}{" "}
+            strikeouts closer, and that interval, {pitchedCi}, {pitched.improvement_ci95[0] <= 0 ? "includes zero" : "is above zero"}."
+          </p>
+          <p>
+            "Two typical cases, picked by a rule I fixed in advance: the starter and the reliever whose misses were closest to their role's median.{" "}
+            {st.name}'s forecast was {k1(st.D)}; he finished with {int(st.actualK)}. Most of that miss, {signed(st.missWorkload)}, came from facing fewer
+            batters than expected. {rl.name} went the other way: {signed(rl.missWorkload)} from extra workload, partly offset by a lower rate. Misses are
+            mostly about playing time."
+          </p>
+        </>
+      ),
+    },
+    {
+      id: "forecasts",
+      title: `2027 forecasts: ${int(s.forecast2027.n)} pitchers`,
+      minutes: "5:00–6:00",
+      body: (
+        <div className="results-grid">
+          <div>
+            <table className="slide-table">
+              <caption className="sr-only">Highest 2027 projections</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Highest projections</th>
+                  <th scope="col" className="num">
+                    K
+                  </th>
+                  <th scope="col">80% range</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[...top, ...topRel].map((r, i) => (
+                  <tr key={r.pid} className={i === top.length ? "sep" : undefined}>
+                    <td>
+                      {r.name} <span className="muted">({r.role})</span>
+                    </td>
+                    <td className="num">{k1(r.k)}</td>
+                    <td>
+                      <RangeBar lo={r.lo} hi={r.hi} mid={r.k} max={maxHi} width={180} />{" "}
+                      <span className="muted">
+                        {k1(r.lo)}–{k1(r.hi)}
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div className="slide-side">
+            <p>
+              Our two cases in 2027: {st.name} <strong>{st27 ? k1(st27.k) : "–"}</strong>
+              {st27 && ` (${k1(st27.lo)}–${k1(st27.hi)})`}; {rl.name} <strong>{rl27 ? k1(rl27.k) : "–"}</strong>
+              {rl27 && ` (${k1(rl27.lo)}–${k1(rl27.hi)})`}.
+            </p>
+            <p>
+              In 2026, the 80% ranges held <strong>{pct(t.interval80.coverage)}</strong> of actual totals, with no recalibration.
+            </p>
+            <p className="muted">Every eligible pitcher is searchable in the 2027 forecasts view; the full table downloads as CSV.</p>
+          </div>
+        </div>
+      ),
+      notes: (
+        <>
+          <p>
+            "Refit with 2026 included, the same method gives forecasts for {int(s.forecast2027.n)} pitchers. These are the highest projections: top
+            starters first, then the top relievers. Each comes with an 80% range."
+          </p>
+          <p>
+            "The ranges are honest about uncertainty: in the 2026 test, {pct(t.interval80.coverage)} of actual totals landed inside their 80% ranges. They
+            are also wide; the top projection's range spans {k1(top[0].hi - top[0].lo)} strikeouts."
+          </p>
+          <p>"Anyone can search a pitcher in the dashboard and see why the forecast is what it is." (If time allows, switch to the forecasts view and search one name.)</p>
+        </>
+      ),
+    },
+    {
+      id: "limits",
+      title: "What to trust, and what not to",
+      minutes: "6:00–7:00",
+      body: (
+        <div className="two-lists">
+          <div>
+            <h3>Limitations</h3>
+            <ul className="slide-list">
+              <li>
+                No injury, contract or roster data. Pitchers who missed 2026 get low middle forecasts: {pct(s.missedSeason.shareNoBf, 0)} of{" "}
+                {int(s.missedSeason.n)} such cases since 2010 did not pitch the next season.
+              </li>
+              <li>
+                For pitchers who did pitch in 2026, the gain was {k1(pitched.mean_improvement)} strikeouts (95% interval {pitchedCi}){pitched.improvement_ci95[0] <= 0 ? ": not clearly better than the baseline" : ""}.
+              </li>
+              <li>Ranges are wide: {k1(t.interval80.mean_width)} strikeouts on average.</li>
+              <li>No measurable gain for the least experienced pitchers (100–299 career batters faced).</li>
+              <li>2026 outcomes come from one source, checked internally.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Recommendation</h3>
+            <ul className="slide-list">
+              <li>
+                <strong>Forecast playing time instead of repeating last season's total.</strong> That is where the {k1(p.mean_improvement_k)}-strikeout gain
+                comes from.
+              </li>
+              <li>
+                The rate half added nothing to the total: forecast workload × last season's rate scored {k1(t.B.mae)} vs the full model's {k1(t.D.mae)} in
+                2026, and was as good in 2023–2025.
+              </li>
+              <li>Read every forecast with its range.</li>
+            </ul>
+          </div>
+        </div>
+      ),
+      notes: (
+        <>
+          <p>
+            "Limits. The model only sees past appearances, so it can't tell a pitcher rehabbing from surgery from one who has retired. Most pitchers who
+            miss a whole season don't come back the next year, {pct(s.missedSeason.shareNoBf, 0)} historically, so their middle forecasts are low, and their
+            ranges show what a comeback could look like. It doesn't help for very inexperienced pitchers. And for pitchers who did pitch, it was only{" "}
+            {k1(pitched.mean_improvement)} strikeouts closer than the baseline{pitched.improvement_ci95[0] <= 0 ? ", which is within the noise" : ""}."
+          </p>
+          <p>
+            "My recommendation: forecast playing time rather than repeating last season. That's where the gain is. A surprise: the fancier rate didn't
+            improve totals. Workload forecast times last season's rate did just as well. Thank you. The dashboard, report and code are linked on the
+            site."
+          </p>
+        </>
+      ),
+    },
+  ];
+}
