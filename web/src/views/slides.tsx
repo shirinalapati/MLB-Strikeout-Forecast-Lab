@@ -23,7 +23,7 @@ export function buildSlides(data: Data): Slide[] {
   const rl27 = data.fcById.get(s.cases.reliever.pid);
   const cov = s.coverage[s.coverage.length - 1];
   const below = data.exclusions.filter((e) => e.reason === "below threshold").length;
-  const top = [...data.forecasts].sort((a, b) => b.k - a.k).slice(0, 6);
+  const top = [...data.forecasts].filter((r) => r.role === "starter").sort((a, b) => b.k - a.k).slice(0, 6);
   const topRel = [...data.forecasts].filter((r) => r.role === "reliever").sort((a, b) => b.k - a.k).slice(0, 3);
   const maxHi = Math.max(...top.map((r) => r.hi), ...topRel.map((r) => r.hi));
   const roleRows = [...s.byRole].sort((a, b) => ["starter", "reliever", "mixed", "opener"].indexOf(a.role!) - ["starter", "reliever", "mixed", "opener"].indexOf(b.role!));
@@ -289,22 +289,30 @@ export function buildSlides(data: Data): Slide[] {
                   <th scope="col">80% range</th>
                 </tr>
               </thead>
-              <tbody>
-                {[...top, ...topRel].map((r, i) => (
-                  <tr key={r.pid} className={i === top.length ? "sep" : undefined}>
-                    <td>
-                      {r.name} <span className="muted">({r.role})</span>
-                    </td>
-                    <td className="num">{k1(r.k)}</td>
-                    <td>
-                      <RangeBar lo={r.lo} hi={r.hi} mid={r.k} max={maxHi} width={180} />{" "}
-                      <span className="muted">
-                        {k1(r.lo)}–{k1(r.hi)}
-                      </span>
-                    </td>
+              {[
+                { label: "Starters", rows: top },
+                { label: "Relievers", rows: topRel },
+              ].map((g) => (
+                <tbody key={g.label}>
+                  <tr className="group-row">
+                    <th scope="rowgroup" colSpan={3}>
+                      {g.label}
+                    </th>
                   </tr>
-                ))}
-              </tbody>
+                  {g.rows.map((r) => (
+                    <tr key={r.pid}>
+                      <td className="nowrap">{r.name}</td>
+                      <td className="num">{k1(r.k)}</td>
+                      <td className="nowrap">
+                        <RangeBar lo={r.lo} hi={r.hi} mid={r.k} max={maxHi} width={120} />{" "}
+                        <span className="muted">
+                          {k1(r.lo)}–{k1(r.hi)}
+                        </span>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              ))}
             </table>
           </div>
           <div className="slide-side">

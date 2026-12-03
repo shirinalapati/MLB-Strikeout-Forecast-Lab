@@ -66,3 +66,6 @@ data/private/
 # Playwright output
 web/test-results/
 web/playwright-report/
+
+# Vercel CLI link (project IDs)
+.vercel/

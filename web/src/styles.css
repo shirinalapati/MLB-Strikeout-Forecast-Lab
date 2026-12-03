@@ -922,6 +922,19 @@ table.plain th {
 .slide-table tr.sep td {
   border-top: 2px solid var(--ink);
 }
+.slide-table th {
+  font-size: 0.7em;
+}
+.slide-table tr.group-row th {
+  padding-top: 0.6em;
+  font-size: 0.7em;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink2);
+}
+.nowrap {
+  white-space: nowrap;
+}
 .slide-side p {
   font-size: 0.95em;
 }
