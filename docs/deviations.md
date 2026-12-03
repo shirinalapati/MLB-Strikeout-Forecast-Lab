@@ -6,7 +6,7 @@ built. It covers data, cleaning, modeling, evaluation and figures. The pre-regis
 were settled there, so each entry says whether it was decided **before fitting** (in the protocol) or **while building**
 (after the protocol, with the reason).
 
-Dashboard and presentation deviations are not assessed here (see the end of this file).
+Dashboard and presentation deviations are in the last section of this file.
 
 ## What did not change
 
@@ -91,15 +91,17 @@ Five figures were planned; six were made (figures.md). The questions are as plan
    hashes to its run ID `02a2a13748d5`, and a fresh refit reproduces it exactly (tests). It is recorded in the protocol's "Changes after this
    commit" section.
 
-## Not assessed here
+## Dashboard and presentation
 
-The proposal promised the following for the dashboard and presentation, and they should be checked against the finished app:
+Checked against the finished app (<https://mlb-strikeout-forecast-lab.vercel.app/>) on 2026-12-02.
 
-- the largest-misses list
-- the count of large misses that involved a role change
-- labeling forecasts differently from verified results
-- keyboard and contrast checks
-- the explanation shown when a searched pitcher is ineligible
-- peer usability sessions, recorded only if they actually happen
-
-The web app was still being built when this file was written.
+| Proposal | Built | Note |
+|---|---|---|
+| View 1 shows where the model missed most, by role and experience, plus a list of its largest misses | Built: charts by role and by experience, and a "Where did the model miss most?" panel that lists the 15 largest misses and summarizes the 50 largest | The panel also splits the 2026 result by whether the pitcher pitched. That split uses the outcome, so it is labelled as an explanation, not a forecasting rule. |
+| The accuracy view shows how many of the largest misses involved a role change | Built: 12 of the 50 largest misses involved a role change, 7 were pitchers who did not pitch (computed in `pipeline/export_web.py` and checked against the app by a unit test) | A role change means the 2026 role, from the same rule, differs from the preseason role. |
+| Only test seasons appear in View 1 | Mostly: the headline, charts and table are 2026 only. The variant comparison also shows the 2023–2025 held-out seasons and the development seasons | Development numbers are labelled "used to choose settings (optimistic)". |
+| Actual totals labelled as verified results with season and source; forecasts labelled differently | Built: "Verified 2026 result … MLB Stats API" on each pitcher page; the 2027 view says "Projected" in every column and carries a cutoff banner ("these are forecasts, not results") | — |
+| Searching for an ineligible pitcher explains why | Built: below the 100-batters-faced threshold, outside the pool (with the last season pitched), or not found | Covered by unit and browser tests. |
+| Keyboard use and contrast checked | Every control is a native button, link, select or input with a visible focus; presentation keys are tested in the browser tests. Text uses ink colours that meet WCAG AA; three of the four variant colours are below 3:1 on white, so every coloured mark also has a text label or a table | — |
+| Presentation mode: six screens, large type, arrow keys | Built as planned, with a progress bar, direct links that survive a refresh, speaker notes (N), full screen (F), exit (Esc), a printable notes page and a slide PDF | — |
+| Peer usability sessions, recorded only if they happen | Not run yet. The script, tasks and form are in `docs/usability/`; the revision log says "pending" | — |

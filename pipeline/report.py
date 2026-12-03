@@ -437,6 +437,12 @@ runs offline with `npm run build && npm run demo` in `web/`.
   notes and F toggles full screen. No audience interaction is required. Printable speaker notes (`#/notes`) and a PDF of the six
   slides are the offline fallback.
 
+**What the interaction adds.** The static figures answer fixed questions about groups. The app answers a reader's own question
+about one pitcher: search any eligible name (or learn why a name has no forecast), see how his forecast is built from workload and
+rate, and compare his frozen 2026 forecast with the verified result. The filters recompute the errors for any role, experience band
+or outcome group, the largest-misses list links each miss to its breakdown, and the hypothetical control shows how a total moves
+with workload while the issued forecast stays fixed.
+
 {screenshots(img_dir)}"""
 
 

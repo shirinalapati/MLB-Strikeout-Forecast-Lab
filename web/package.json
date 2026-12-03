@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Forecasting 2027 MLB Pitcher Strikeouts — CS 133 final project by Shirin Alapati (static React/TypeScript app)",
+  "description": "Forecasting 2027 MLB Pitcher Strikeouts \u2014 CS 133 final project by Shirin Alapati (static React/TypeScript app)",
   "license": "MIT",
   "scripts": {
     "dev": "vite",
@@ -26,5 +26,8 @@
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }

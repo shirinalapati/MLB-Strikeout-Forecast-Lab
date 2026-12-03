@@ -80,7 +80,8 @@ export default function AccuracyPitcher({ data, pid }: { data: Data; pid: string
           )}
         </section>
         <section className="card">
-          <h2>What happened in 2026</h2>
+          <h2>Verified 2026 result</h2>
+          <p className="muted small">2026 regular season, MLB Stats API (season totals, not a forecast).</p>
           {r.status === "verified_zero" ? (
             <p>
               <strong>Did not pitch in MLB in 2026</strong> (0 batters faced, 0 strikeouts; strikeout rate undefined). The data say only that he did not

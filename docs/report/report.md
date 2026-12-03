@@ -150,6 +150,12 @@ runs offline with `npm run build && npm run demo` in `web/`.
   notes and F toggles full screen. No audience interaction is required. Printable speaker notes (`#/notes`) and a PDF of the six
   slides are the offline fallback.
 
+**What the interaction adds.** The static figures answer fixed questions about groups. The app answers a reader's own question
+about one pitcher: search any eligible name (or learn why a name has no forecast), see how his forecast is built from workload and
+rate, and compare his frozen 2026 forecast with the verified result. The filters recompute the errors for any role, experience band
+or outcome group, the largest-misses list links each miss to its breakdown, and the hypothetical control shows how a total moves
+with workload while the issued forecast stays fixed.
+
 <div class="shots"><figure class="shot"><img src="img/accuracy.png" alt="Screenshot: View 1, 2026 accuracy: headline errors, filters, predicted-vs-actual chart and table."><figcaption>View 1, 2026 accuracy: headline errors, filters, predicted-vs-actual chart and table.</figcaption></figure><figure class="shot"><img src="img/forecasts.png" alt="Screenshot: View 2, 2027 forecasts: search, role filter and the sortable forecast list with 80% ranges."><figcaption>View 2, 2027 forecasts: search, role filter and the sortable forecast list with 80% ranges.</figcaption></figure><figure class="shot"><img src="img/pitcher.png" alt="Screenshot: Pitcher page: forecast, history trend and the labelled hypothetical workload control."><figcaption>Pitcher page: forecast, history trend and the labelled hypothetical workload control.</figcaption></figure><figure class="shot"><img src="img/present.png" alt="Screenshot: Presentation mode: one of six screens, with progress and controls."><figcaption>Presentation mode: one of six screens, with progress and controls.</figcaption></figure></div>
 
 ## 5. Evaluation
