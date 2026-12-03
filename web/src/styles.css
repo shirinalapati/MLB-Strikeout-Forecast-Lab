@@ -979,6 +979,29 @@ table.plain th {
   height: 100%;
   background: var(--ink);
 }
+.stopwatch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.stopwatch-time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.stopwatch-limit {
+  font-weight: 400;
+  color: var(--muted);
+}
+.stopwatch.behind .stopwatch-time {
+  background: #fff1d6;
+  color: #6b4a00;
+}
+.stopwatch.over .stopwatch-time {
+  background: #fde2e1;
+  color: #8a1c17;
+}
 .progress-text {
   font-variant-numeric: tabular-nums;
   min-width: 3.2em;

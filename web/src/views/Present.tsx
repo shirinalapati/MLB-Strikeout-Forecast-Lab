@@ -1,10 +1,11 @@
 // Presentation mode: six screens, arrow keys / buttons, progress, exit, direct links (#/present/3),
-// refresh-safe. N toggles speaker notes. No audience interaction is required.
+// refresh-safe. N toggles speaker notes, T starts/pauses the stopwatch. No audience interaction is required.
 import { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import type { Data } from "../data";
 import { go, parseHash } from "../router";
 import { longDate } from "../format";
 import { buildSlides } from "./slides";
+import { Stopwatch } from "../components/Stopwatch";
 
 export function Present({ data, n }: { data: Data; n: number }) {
   const slides = useMemo(() => buildSlides(data), [data]);
@@ -80,6 +81,7 @@ export function Present({ data, n }: { data: Data; n: number }) {
         <button type="button" onClick={() => go(`/present/${i + 1}`)} disabled={i === count} aria-label="Next slide">
           Next →
         </button>
+        <Stopwatch slideMinutes={slide.minutes} limitSec={7 * 60} />
         <button type="button" onClick={() => setNotes((v) => !v)} aria-pressed={notes}>
           Notes (N)
         </button>
@@ -101,7 +103,7 @@ export function Notes({ data }: { data: Data }) {
       <h1>Speaker notes: Forecasting 2027 MLB Pitcher Strikeouts</h1>
       <p>
         Seven minutes, six screens. Open presentation mode at <code>#/present/1</code>; arrow keys or the buttons move between screens, N shows these notes,
-        F toggles full screen, Esc exits. Forecast cutoff {longDate(data.meta.forecastCutoff)}.
+        T starts or pauses the stopwatch, F toggles full screen, Esc exits. Forecast cutoff {longDate(data.meta.forecastCutoff)}.
       </p>
       <h2>Plain definitions to use</h2>
       <ul>

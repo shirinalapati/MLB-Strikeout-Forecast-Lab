@@ -137,6 +137,28 @@ test.describe("phone", () => {
   }
 });
 
+test("presentation stopwatch: start, keeps running across slides and refresh, pause, reset", async ({ page }) => {
+  await page.goto("/#/present/1");
+  const time = page.getByTestId("stopwatch-time");
+  await expect(time).toContainText("0:00");
+  await page.keyboard.press("t");
+  await expect(page.getByTestId("stopwatch-toggle")).toHaveText("Pause (T)");
+  await page.waitForTimeout(1300);
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByTestId("progress")).toHaveText("2 / 6");
+  await expect(time).not.toContainText("0:00 ");
+  await page.reload();
+  await expect(page.getByTestId("stopwatch-toggle")).toHaveText("Pause (T)");
+  await page.keyboard.press("t");
+  await expect(page.getByTestId("stopwatch-toggle")).toHaveText("Resume (T)");
+  const paused = await time.textContent();
+  await page.waitForTimeout(1200);
+  await expect(time).toHaveText(paused!);
+  await page.getByRole("button", { name: "Reset stopwatch" }).click();
+  await expect(time).toContainText("0:00");
+  await expect(page.getByTestId("stopwatch-toggle")).toHaveText("Start (T)");
+});
+
 test("downloads: CSV, report and slides", async ({ page }) => {
   const fc: Json[] = await (await page.request.get("./data/forecasts_2027.json")).json();
   const csv = await page.request.get("./downloads/forecasts_2027.csv");

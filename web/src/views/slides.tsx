@@ -189,7 +189,7 @@ export function buildSlides(data: Data): Slide[] {
             </p>
           </div>
           <p className="slide-foot">
-            Settings chosen on 2010–2022 only. 2026 forecasts were saved before any 2026 result was scored (commit {meta.frozenCommit}).
+            Settings chosen on 2010–2022 only. 2026 forecasts were saved before any 2026 result was scored.
           </p>
         </div>
       ),
