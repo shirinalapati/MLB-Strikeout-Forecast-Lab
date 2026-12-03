@@ -1,0 +1,129 @@
+{
+ "rate": {
+  "best_by_score": "R1",
+  "chosen": "R1",
+  "chosen_spec": {
+   "age": true,
+   "m": 100,
+   "model": "R1",
+   "w2": 0.5,
+   "w3": 0.25
+  },
+  "candidates": [
+   {
+    "model": "R1",
+    "spec": {
+     "age": true,
+     "m": 100,
+     "model": "R1",
+     "w2": 0.5,
+     "w3": 0.25
+    },
+    "dev_score": 0.02965238684916712,
+    "mean_fold_diff_vs_best": 0.0,
+    "se_of_diff": 0.0,
+    "within_1se": true
+   },
+   {
+    "model": "R2",
+    "spec": {
+     "alpha": 100,
+     "model": "R2"
+    },
+    "dev_score": 0.030132086742702437,
+    "mean_fold_diff_vs_best": 0.0004838776715400701,
+    "se_of_diff": 0.00021517524823087933,
+    "within_1se": false
+   }
+  ]
+ },
+ "workload": {
+  "best_by_score": "W4",
+  "chosen": "W4",
+  "chosen_spec": {
+   "alpha": 0.0,
+   "model": "W4"
+  },
+  "candidates": [
+   {
+    "model": "W1",
+    "spec": {
+     "model": "W1"
+    },
+    "dev_score": 125.01208976960135,
+    "mean_fold_diff_vs_best": 7.835932051702698,
+    "se_of_diff": 2.195147713144094,
+    "within_1se": false
+   },
+   {
+    "model": "W2",
+    "spec": {
+     "alpha": 100,
+     "model": "W2"
+    },
+    "dev_score": 122.47504044146547,
+    "mean_fold_diff_vs_best": 5.301102251289856,
+    "se_of_diff": 2.3278013163845515,
+    "within_1se": false
+   },
+   {
+    "model": "W4",
+    "spec": {
+     "alpha": 0.0,
+     "model": "W4"
+    },
+    "dev_score": 117.3444212836331,
+    "mean_fold_diff_vs_best": 0.0,
+    "se_of_diff": 0.0,
+    "within_1se": true
+   },
+   {
+    "model": "W3",
+    "spec": {
+     "C": 10,
+     "alpha": 10,
+     "model": "W3"
+    },
+    "dev_score": 121.27631314356705,
+    "mean_fold_diff_vs_best": 4.0575982811056805,
+    "se_of_diff": 2.1871887769279597,
+    "within_1se": false
+   }
+  ]
+ },
+ "treatment_2020": {
+  "raw_mae_by_fold": {
+   "2021": 151.037,
+   "2022": 108.185
+  },
+  "scaled_mae_by_fold": {
+   "2021": 108.786,
+   "2022": 108.205
+  },
+  "mean_diff_scaled_minus_raw": -21.115758327116502,
+  "se": 21.135896190294734,
+  "chosen": "raw counts",
+  "scale2020": false
+ },
+ "rule": "best configuration per candidate on pooled development score; simplest candidate within one SE of the best (per-fold differences)",
+ "dev_years": [
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2021,
+  2022
+ ],
+ "heldout_years": [
+  2023,
+  2024,
+  2025
+ ],
+ "test_year": 2026
+}

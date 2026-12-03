@@ -1,0 +1,49 @@
+{
+ "rate_model": {
+  "age": true,
+  "m": 100,
+  "model": "R1",
+  "w2": 0.5,
+  "w3": 0.25
+ },
+ "workload_model": {
+  "alpha": 0.0,
+  "model": "W4"
+ },
+ "treatment_2020": "raw counts",
+ "interval": {
+  "level": 0.8,
+  "bins": [
+   0,
+   25,
+   50,
+   100,
+   150,
+   "inf"
+  ],
+  "min_group": 100,
+  "residual_seasons": [
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ]
+ },
+ "training_seasons": "2006-2025 (2020 never a target)",
+ "code_commit_at_run": "36af771e0d7d1edd36ab2afa0e70400d0eb32b5d",
+ "data_manifest_sha256": "274c19fa9ac560e27fdd2074f07ba01a38d4d905d1752eb069fa5c4ed84a89b8",
+ "rows": 875,
+ "created_utc": "2026-12-03T02:50:58Z",
+ "run_id": "02a2a13748d5"
+}
