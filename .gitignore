@@ -1,0 +1,61 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.netrc
+credentials*.json
+service-account*.json
+secrets.json
+secrets.toml
+.streamlit/secrets.toml
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# R, if used
+.Rhistory
+.RData
+.Rproj.user/
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+
+# Large raw downloads and intermediate data.
+# The manifest of raw downloads (URL, retrieval date, checksum) stays tracked.
+data/raw/*
+!data/raw/MANIFEST.csv
+!data/raw/README.md
+data/interim/
+*.zip
+*.7z
+*.tar
+*.gz
+*.mdb
+*.accdb
+*.sqlite
+*.db
+*.duckdb
+
+# CSV files are deliberately NOT ignored: data/clean/ holds the cleaned CSV deliverable.
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
