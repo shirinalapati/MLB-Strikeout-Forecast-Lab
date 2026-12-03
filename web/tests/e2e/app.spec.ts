@@ -96,15 +96,21 @@ test("2026 drill-down shows the frozen forecast, the actual total and the miss",
 test("presentation: keys, direct link, refresh, notes and exit", async ({ page }) => {
   await page.goto("./#/present/1");
   const present = page.getByTestId("present");
+  const progress = page.getByTestId("progress");
   await expect(present).toHaveAttribute("data-slide", "1");
   await page.keyboard.press("ArrowRight");
   await expect(page).toHaveURL(/#\/present\/2$/);
+  await expect(progress).toHaveText("2 / 6");
   await page.keyboard.press("End");
   await expect(page).toHaveURL(/#\/present\/6$/);
-  await page.keyboard.press("ArrowRight"); // stays on the last slide
-  await expect(page.getByTestId("progress")).toHaveText("6 / 6");
+  await page.keyboard.press("ArrowRight"); // pressed at once: must still stay on the last slide
+  await expect(progress).toHaveText("6 / 6");
+  await expect(page).toHaveURL(/#\/present\/6$/);
   await page.keyboard.press("Home");
   await expect(page).toHaveURL(/#\/present\/1$/);
+  await expect(progress).toHaveText("1 / 6");
+  for (let k = 0; k < 3; k++) await page.keyboard.press("ArrowRight"); // rapid presses advance one slide each
+  await expect(progress).toHaveText("4 / 6");
   await page.goto("./#/present/4");
   await page.reload();
   await expect(present).toHaveAttribute("data-slide", "4");

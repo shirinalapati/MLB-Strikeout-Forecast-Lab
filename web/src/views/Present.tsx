@@ -2,7 +2,7 @@
 // refresh-safe. N toggles speaker notes. No audience interaction is required.
 import { useEffect, useMemo, useState } from "react";
 import type { Data } from "../data";
-import { go } from "../router";
+import { go, parseHash } from "../router";
 import { longDate } from "../format";
 import { buildSlides } from "./slides";
 
@@ -18,14 +18,20 @@ export function Present({ data, n }: { data: Data; n: number }) {
   }, [i, n]);
 
   useEffect(() => {
+    // Read the current slide from the URL at key time, so fast key presses never act on a stale slide number.
+    const current = () => {
+      const v = Number(parseHash(window.location.hash)[1] ?? 1);
+      return Math.min(Math.max(1, Number.isFinite(v) ? v : 1), count);
+    };
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const cur = current();
       if (["ArrowRight", "PageDown", " "].includes(e.key)) {
         e.preventDefault();
-        if (i < count) go(`/present/${i + 1}`);
+        if (cur < count) go(`/present/${cur + 1}`);
       } else if (["ArrowLeft", "PageUp"].includes(e.key)) {
         e.preventDefault();
-        if (i > 1) go(`/present/${i - 1}`);
+        if (cur > 1) go(`/present/${cur - 1}`);
       } else if (e.key === "Home") go("/present/1");
       else if (e.key === "End") go(`/present/${count}`);
       else if (e.key === "Escape") go("/");
@@ -37,7 +43,7 @@ export function Present({ data, n }: { data: Data; n: number }) {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [i, count]);
+  }, [count]);
 
   useEffect(() => {
     document.title = `${i}/${count} · ${slide.title}`;
